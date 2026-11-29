@@ -1,6 +1,6 @@
 {
- "naam": "Avondbriefing",
- "datum": "2026-11-28",
+ "naam": "Ochtendbriefing",
+ "datum": "2026-11-29",
  "blokken": [
   {
    "id": "duiding",
@@ -9,45 +9,39 @@
    "items": [],
    "duiding": [
     {
-     "titel": "Roltrapongelukken in Amsterdam en Zwolle",
-     "tekst": "ProRail zet dit weekend uit voorzorg achttien roltrappen op vijf stations stil. Aanleiding is het ongeluk op station Bijlmer-Arena, waar een roltrap op hol sloeg. In Zwolle raakten deze week twee reizigers gewond op een roltrap. Twee dagen later lag er nog bloed, dat ProRail uit het zicht liet doordraaien. Welke vijf stations het zijn, staat er niet bij.",
+     "titel": "Chatbotgesprekken gaan onder de hamer",
+     "tekst": "Het Amerikaanse bedrijf achter chatbot Character.AI is failliet en wil dinsdag de gesprekken van 21 miljoen accounts veilen, met daarbij gegevens van zo'n twee miljoen kinderen. Het gaat om intieme gesprekken die gebruikers met de chatbot voerden. Nieuwsuur besteedde er gisteravond ook aandacht aan.",
      "verwijzingen": [
       {
-       "titel": "ProRail zet roltrappen stil op vijf stations na ongeluk in Amsterdam",
-       "link": "https://nos.nl/l/2641332",
+       "titel": "Intieme gesprekken van miljoenen chatbotgebruikers dreigen verkocht te worden",
+       "link": "https://nos.nl/l/2641455",
        "bron": "NOS",
-       "tijd": "01:27"
+       "tijd": "22:36"
       },
       {
-       "titel": "Nog altijd bloed op roltrap station Zwolle na ongeval: ‘We laten hem wel even een stukje doorrollen’",
-       "link": "https://www.destentor.nl/zwolle/nog-altijd-bloed-op-roltrap-station-zwolle-na-ongeval-we-laten-hem-wel-even-een-stukje-doorrollen~a59e2e09/",
-       "bron": "de Stentor",
-       "tijd": "19:16"
+       "titel": "28/11 in Nieuwsuur: Yesilgöz erkent fouten • Gesprekken met AI-chatbot in de verkoop • Spanje naar de stembus",
+       "link": "https://nos.nl/l/2641423",
+       "bron": "NOS",
+       "tijd": "18:35"
       }
      ],
      "geschreven": "07:00"
     },
     {
-     "titel": "Sinterklaas dicht bij huis",
-     "tekst": "Confetti maakt een aflevering in Kampen, waar Sint Nicolaas stadsheilige is en de Bovenkerk naar hem heet. Het koekblik van het Sinterklaasjournaal komt zaterdag naar Zwolle, waar kinderen hun theorieën kunnen vertellen. Trouw beschrijft intussen hoe speelgoed dat influencers aanprijzen meteen op het verlanglijstje belandt.",
+     "titel": "Yesilgöz erkent fouten, blijft zitten",
+     "tekst": "Op het VVD-congres in Den Bosch gaf Yesilgöz toe dat ze te fel is geweest en dat de kritiek haar raakt. Ze stapt niet op als partijleider en houdt haar dubbelfuncties. Nieuwsuur bracht het gisteravond ook.",
      "verwijzingen": [
       {
-       "titel": "Speelgoed dat de influencer aanprijst, belandt gelijk op de sinterklaaslijst",
-       "link": "https://www.trouw.nl/binnenland/speelgoed-dat-de-influencer-aanprijst-belandt-gelijk-op-de-sinterklaaslijst~b992670b/",
-       "bron": "Trouw",
-       "tijd": "22:00"
+       "titel": "28/11 in Nieuwsuur: Yesilgöz erkent fouten • Gesprekken met AI-chatbot in de verkoop • Spanje naar de stembus",
+       "link": "https://nos.nl/l/2641423",
+       "bron": "NOS",
+       "tijd": "18:35"
       },
       {
-       "titel": "Sinterklaas als een icoon bij Confetti",
-       "link": "https://1zwolle.nl/nieuws/217668/sinterklaas-als-een-icoon-bij-confetti.html",
-       "bron": "Weblog Zwolle",
-       "tijd": "15:01"
-      },
-      {
-       "titel": "Met je sinterklaastheorie op tv? Het koekblik komt naar Zwolle",
-       "link": "https://1zwolle.nl/nieuws/217623/met-je-sinterklaastheorie-op-tv-het-koekblik-komt-naar-zwolle.html",
-       "bron": "Weblog Zwolle",
-       "tijd": "13:08"
+       "titel": "Rijen sluiten zich bij VVD, Yesilgöz erkent fouten: 'Te fel geweest'",
+       "link": "https://nos.nl/l/2641401",
+       "bron": "NOS politiek",
+       "tijd": "15:39"
       }
      ],
      "geschreven": "07:00"
@@ -61,76 +55,67 @@
    "emoji": "🌍",
    "items": [
     {
-     "titel": "Aan de vooravond van de verkiezingen worstelt Spanje met de toekomst van zijn spoor",
-     "context": "Migratie, economie en wonen. Het zijn de gebruikelijke verkiezingsthema's die ook bij de Spaanse parlementsverkiezingen de boventoon gaan voeren. Maar de Spanjaarden, die morgen vervroegd naar de stembus gaan, zijn daarnaast met een heel ander onderwerp bezig: treinen. Eind vorige maand werd Spanje opgeschrikt door de tweede grote treinramp van dit jaar. Bij de twee ongelukken vielen in totaal 115",
+     "titel": "Georgiërs weer de straat op, twee jaar na opschorten gesprekken over EU-toetreding",
+     "context": "Twee jaar nadat de regering van Georgië de toetredingsgesprekken met de EU op de lange baan schoof zijn duizenden betogers de straat opgegaan om hun onvrede daarover te uiten. Met vlaggen van Georgië én de EU trokken ze gisteravond door de hoofdstad Tbilisi en kwamen ze samen op het Vrijheidsplein. De parlementsverkiezingen van twee jaar geleden vormden voor Georgië een keerpunt. De pro-Russische ",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2641418",
+     "link": "https://nos.nl/l/2641475",
      "bron": "NOS",
-     "tijd": "17:58",
-     "sorteer": "2026-11-28T17:58:42+01:00"
+     "tijd": "04:27",
+     "sorteer": "2026-11-29T04:27:49+01:00"
     },
     {
-     "titel": "Rellen bij protest tegen de regering in Albanië, elf mensen gewond geraakt",
-     "context": "Een demonstratie in Albanië tegen de regering is uitgelopen op gewelddadige confrontaties met de politie. De betogers eisen het aftreden van premier Edi Rama. Elf mensen zijn door het geweld gewond geraakt. Acht zijn naar het ziekenhuis gebracht, meldt het ministerie van Volksgezondheid in het land. Honderden demonstranten uit het hele land waren vanochtend, ondanks de stromende regen, op de Alban",
+     "titel": "Griekse kustwacht redt ruim 1000 migranten bij Kreta, ook lichamen geborgen",
+     "context": "De Griekse kustwacht heeft gisteren tijdens reddingsoperaties voor de kust van Kreta zo'n duizend migranten in veiligheid gebracht. Dat is een uitzonderlijk hoog aantal. Op het eiland Gavdos werden de lichamen van twee migranten geborgen. Het is niet duidelijk hoe de twee om het leven zijn gekomen. Vier andere migranten die op Gavdos werden aangetroffen, zijn voor medische behandeling overgebracht",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2641415",
+     "link": "https://nos.nl/l/2641474",
      "bron": "NOS",
-     "tijd": "17:52",
-     "sorteer": "2026-11-28T17:52:54+01:00"
+     "tijd": "04:10",
+     "sorteer": "2026-11-29T04:10:11+01:00"
     },
     {
-     "titel": "Koffers tjokvol wiet: twee Nederlanders opgepakt op luchthaven Boedapest",
-     "context": "Op de internationale luchthaven van Boedapest zijn woensdag twee Nederlandse mannen aangehouden, nadat zij waren betrapt met 72 kilo marihuana in hun koffer. Volgens de Hongaarse politie was het duo vanuit Bangkok via Doha in Boedapest aangekomen. De drugs zaten verstopt in vier grote koffers, verspreid over 125 vacuüm getrokken verpakkingen. De opsporingsdiensten op de luchthaven kwamen de mannen",
+     "titel": "Tientallen doden gemeld bij luchtaanvallen op markt en school in Myanmar",
+     "context": "In Myanmar zijn bij bombardementen door het leger tientallen doden gevallen, melden ooggetuigen en oppositiegroepen aan meerdere internationale media. In gebieden in handen van rebellen zouden de afgelopen dagen onder meer een school, markt en trouwlocatie zijn getroffen. Bij de luchtaanval op de trouwlocatie in het noordoostelijke dorp Moe Bye zouden zaterdagmiddag zeker 21 doden zijn gevallen, m",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2641409",
+     "link": "https://nos.nl/l/2641473",
      "bron": "NOS",
-     "tijd": "17:07",
-     "sorteer": "2026-11-28T17:07:03+01:00"
+     "tijd": "02:14",
+     "sorteer": "2026-11-29T02:14:42+01:00"
     },
     {
-     "titel": "Olieboringen bij Falklandeilanden mogen doorgaan, Argentijnse eis afgewezen",
-     "context": "Het Internationaal Zeerechttribunaal in Hamburg heeft een eis van Argentinië voor een tijdelijk verbod op het boren naar olie bij de Falklandeilanden afgewezen. Achttien rechters stemden tegen, drie stemden voor. De Falklands zijn sinds 1833 een Brits overzees gebiedsdeel. Het bestuur van de Falklands gaf een Brits-Israëlisch consortium toestemming om bijna 500 kilometer uit de kust naar olie te g",
+     "titel": "Intieme gesprekken van miljoenen chatbotgebruikers dreigen verkocht te worden",
+     "context": "Een opmerkelijke veiling staat dinsdag op het programma in Amerika: chatbot Character.AI wil de gesprekken van 21 miljoen accounts verkopen bij een veiling. Het bedrijf achter de chatbot heeft namelijk faillissement aangevraagd. Bij de verkoop zal ook data van zo'n twee miljoen kinderen aangeboden worden. De chatbot raakte eerder al in opspraak omdat het vaak ontspoorde en seksueel getinte gesprek",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2641396",
+     "link": "https://nos.nl/l/2641455",
      "bron": "NOS",
-     "tijd": "15:18",
-     "sorteer": "2026-11-28T15:18:14+01:00"
+     "tijd": "22:36",
+     "sorteer": "2026-11-28T22:36:39+01:00"
     },
     {
-     "titel": "Piraten van boord na kaping voor Somalische kust, bemanning heeft weer controle over schip",
-     "context": "Voor de kust van Somalië hebben vanochtend zes gewapende piraten een schip gekaapt. Dat meldt het Europese maritieme veiligheidscentrum voor de Indische Oceaan (MSCIO) . Niemand raakte gewond. De piraten zijn niet langer aan boord van het schip, meldt MSCIO in een update. De bemanning heeft inmiddels weer controle over het schip. Hoe dat is gelukt, is niet bekendgemaakt. Eerder trok de bemanning z",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2641390",
-     "bron": "NOS",
-     "tijd": "14:21",
-     "sorteer": "2026-11-28T14:21:33+01:00"
-    },
-    {
-     "titel": "Oekraïne valt oliedoelen aan in drie Russische regio’s",
+     "titel": "Israëlisch leger schiet Palestijn (57) dood bij inval in woning op Westelijke Jordaanoever",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/oekraine-valt-oliedoelen-aan-in-drie-russische-regio-s~b34eb585/",
+     "link": "https://www.volkskrant.nl/buitenland/israelisch-leger-schiet-palestijn-57-dood-bij-inval-in-woning-op-westelijke-jordaanoever~b7968ae6/",
      "bron": "de Volkskrant",
-     "tijd": "17:43",
-     "sorteer": "2026-11-28T16:43:00+00:00"
+     "tijd": "03:58",
+     "sorteer": "2026-11-29T02:58:00+00:00"
     },
     {
-     "titel": "Netanyahu: ik ben bereid premierschap eerst aan Eisenkot te gunnen in eenheidsregering",
+     "titel": "WHO-baas roept VS op sancties tegen Cuba op te heffen; zwaarste crisis in tientallen jaren",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/netanyahu-ik-ben-bereid-premierschap-eerst-aan-eisenkot-te-gunnen-in-eenheidsregering~b7968ae6/",
+     "link": "https://www.volkskrant.nl/buitenland/liveblog-politiek-vs-trump-amerika~be80fb9e/",
      "bron": "de Volkskrant",
-     "tijd": "17:39",
-     "sorteer": "2026-11-28T16:39:00+00:00"
+     "tijd": "02:35",
+     "sorteer": "2026-11-29T01:35:00+00:00"
     },
     {
-     "titel": "De Chilenen laten mijn fantasie op hol slaan: wat doet die 15-jarige met een zakmes in zijn groengeverfde haar?",
+     "titel": "Saoedi-Arabië onderschept meerdere raketten van Houthi-rebellen",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.trouw.nl/buitenland/de-chilenen-laten-mijn-fantasie-op-hol-slaan-wat-doet-die-15-jarige-met-een-zakmes-in-zijn-groengeverfde-haar~bd35cebc/",
+     "link": "https://www.trouw.nl/buitenland/live-oorlog-midden-oosten-saoedi-arabie-onderschept-meerdere-raketten-van-houthi-rebellen~b4cda6da/",
      "bron": "Trouw",
-     "tijd": "16:34",
-     "sorteer": "2026-11-28T15:34:00+00:00"
+     "tijd": "22:16",
+     "sorteer": "2026-11-28T21:16:00+00:00"
     }
    ]
   },
@@ -140,6 +125,33 @@
    "emoji": "🇳🇱",
    "items": [
     {
+     "titel": "Dieven verstoppen voor 10.000 euro aan gestolen boodschappen in vakantiehuisje",
+     "context": "Twee mannen zijn aangehouden nadat zij voor 10.000 euro aan boodschappen hadden gestolen uit meerdere supermarkten. De dieven stalden de tassen vol met verpakkingen Grana Padano, chocoladerepen en nootjes in een huisje op een vakantiepark in de gemeente Loon op Zand. Woensdag werden tijdens werkzaamheden in het vakantiehuisje de goed gevulde boodschappentassen aangetroffen, schrijft politie zaterd",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2641472",
+     "bron": "NOS",
+     "tijd": "01:06",
+     "sorteer": "2026-11-29T01:06:56+01:00"
+    },
+    {
+     "titel": "Utrecht betaalt uitvaart en overdracht van lichaam Mohammed (19) naar Syrië",
+     "context": "De gemeente Utrecht betaalt de uitvaart van de 19-jarige Mohammed, die dinsdag dood werd gevonden in een vrieskist op straat. Dat bevestigt een woordvoerder na berichtgeving door RTL Nieuws . Het lichaam van de 19-jarige man wordt maandag per vliegtuig naar zijn geboorteland Syrië gebracht. De gemeente bekostigt ook de overdracht van het stoffelijk overschot, maar niet de vliegtickets van familiel",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2641439",
+     "bron": "NOS",
+     "tijd": "20:06",
+     "sorteer": "2026-11-28T20:06:23+01:00"
+    },
+    {
+     "titel": "28/11 in Nieuwsuur: Yesilgöz erkent fouten • Gesprekken met AI-chatbot in de verkoop • Spanje naar de stembus",
+     "context": "Spanje naar de stembus In Spanje gaan ze morgen vervroegd naar de stembus na een turbulent jaar. Duizenden migranten die de stad Ceuta overliepen, enorme woningprotesten, twee grote treinrampen, maar ook sterke economische groei. Staat het land aan de vooravond van een politieke aardverschuiving? Gesprekken met AI-chatbot worden verkocht Je lief en leed delen met een zelfgemaakte AI-versie van jou",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2641423",
+     "bron": "NOS",
+     "tijd": "18:35",
+     "sorteer": "2026-11-28T18:35:37+01:00"
+    },
+    {
      "titel": "'Schaduwburgemeesters' van de stad nog steeds onmisbaar voor bruisend nachtleven",
      "context": "In een donker zaaltje in Amsterdam werd donderdag de nieuwe nachtburgemeester van de stad gekozen. Of beter gezegd, nachtburgemeesters: broers en ondernemers Diès en Taj Kroon nemen in het nieuwe jaar het stokje over van Freek Wallagh. \"Maandag gaan we al aan het werk\", zeiden de broers in hun overwinningsspeech. Wat doet een nachtburgemeester eigenlijk? Nachtburgemeesters vertegenwoordigen het na",
      "rubrieken": [],
@@ -147,42 +159,6 @@
      "bron": "NOS",
      "tijd": "16:55",
      "sorteer": "2026-11-28T16:55:48+01:00"
-    },
-    {
-     "titel": "Inval in bar Maarssen na tips over drugshandel en illegaal gokken",
-     "context": "De politie heeft gisteravond een inval gedaan in een bar in Maarssen, nadat er tips waren binnengekomen over drugshandel en illegale gokpraktijken. Bij de inval is een 54-jarige Utrechter aangehouden. In de stad Utrecht is een grote partij illegaal vuurwerk gevonden, de politie vermoedt dat er een verband is. De aangehouden man wordt verdacht van handel in verdovende middelen en vuurwerkbezit. De ",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2641385",
-     "bron": "NOS",
-     "tijd": "13:45",
-     "sorteer": "2026-11-28T13:45:16+01:00"
-    },
-    {
-     "titel": "Motorrijder schiet op rijdende auto op N11, gewonde naar ziekenhuis",
-     "context": "Op de N11 tussen Leiden en Alphen aan den Rijn was vanochtend een schietincident ter hoogte van Zoeterwoude. Dit gebeurde rond 09.30 uur, meldt de politie. Er zijn aanhoudingen verricht. Een motorrijder schoot op de N11 op een rijdende auto, waarin twee mensen zaten. Eén van hen raakte gewond. Diegene is naar het ziekenhuis gebracht. Tijdens het schietincident reed achter de motorrijder een Franse",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2641373",
-     "bron": "NOS",
-     "tijd": "11:49",
-     "sorteer": "2026-11-28T11:49:53+01:00"
-    },
-    {
-     "titel": "Zeker 36 ontheffingen voor afsteken vuurwerk verleend",
-     "context": "Een maand voor de jaarwisseling hebben gemeenten zeker 36 ontheffingen voor het afsteken van vuurwerk afgegeven. Dat blijkt uit een rondgang van het ANP. Niet alle gemeenten reageerden op vragen van het persbureau. Het werkelijke aantal ontheffingen kan dus hoger zijn. Dat geldt ook voor het aantal ontheffingen dat is aangevraagd. Dat zijn er volgens het ANP zeker 80. Bijna alle gemeenten die onth",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2641362",
-     "bron": "NOS",
-     "tijd": "10:47",
-     "sorteer": "2026-11-28T10:47:53+01:00"
-    },
-    {
-     "titel": "Nederlandse Hitler-bewonderaar in Duitsland veroordeeld wegens aanzetten tot haat",
-     "context": "De 59-jarige neonazi Stefan Wijkamp is in Duitsland veroordeeld tot een voorwaardelijke gevangenisstraf van 8 maanden wegens het verheerlijken van Adolf Hitler. De rechter in Münster acht hem schuldig aan het aanzetten tot haat. De Hitler-lookalike moet daarnaast 1000 euro betalen en opdraaien voor de proceskosten. Wijkamp, afkomstig uit Oosterbeek, verschijnt al langer in het openbaar met kenmerk",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2641344",
-     "bron": "NOS",
-     "tijd": "07:35",
-     "sorteer": "2026-11-28T07:35:03+01:00"
     },
     {
      "titel": "Rijen sluiten zich bij VVD, Yesilgöz erkent fouten: 'Te fel geweest'",
@@ -228,6 +204,33 @@
    "emoji": "📍",
    "items": [
     {
+     "titel": "Restafvalberg gemiddelde inwoner Zwolle in tien jaar tijd 120 kilo kleiner",
+     "context": "De gemiddelde inwoner van Zwolle heeft vorig jaar 138 kilo restafval weggegooid, blijkt uit nieuwe cijfers van het CBS. Dat is meer dan de 100 kilo restafval per inwoner die het Rijk als doel stelt. Wel gaat volgens het CBS 13 procent van dat restafval achteraf naar een sorteerinstallatie, waar het alsnog wordt gescheiden.",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/zwolle/restafvalberg-gemiddelde-inwoner-zwolle-in-tien-jaar-tijd-120-kilo-kleiner~ab77250d/",
+     "bron": "de Stentor",
+     "tijd": "06:08",
+     "sorteer": "2026-11-29T05:08:00+00:00"
+    },
+    {
+     "titel": "Stroomstoring op Akkerbergplein in Zwolle opgelost",
+     "context": "In Zwolle zijn zaterdag enkele tientallen huishoudens getroffen door een stroomstoring. Als gevolg hiervan zat de Akkerbergplein bijna een uur zonder stroom.",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/zwolle/stroomstoring-op-akkerbergplein-in-zwolle-opgelost~ad5e20e5/",
+     "bron": "de Stentor",
+     "tijd": "20:16",
+     "sorteer": "2026-11-28T19:16:10+00:00"
+    },
+    {
+     "titel": "Zwolse muzikant MICHA (26) maakte het campagnelied voor 3FM Serious Request: ‘Ik hoop dat mensen een sprankje hoop krijgen’",
+     "context": "Iedereen kent donkere tijden. Maar hoe vind je het licht? Die vraag inspireerde de Zwolse muzikant Micha Bartelds (26), ofwel MICHA, tot een lied, geschreven met zijn nicht in gedachten. Nu is het nummer ‘In The Dark’ uitgeroepen tot het campagnelied 3FM Serious Request van dit jaar.",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/zwolle/zwolse-muzikant-micha-26-maakte-het-campagnelied-voor-3fm-serious-request-ik-hoop-dat-mensen-een-sprankje-hoop-krijgen~ab4873f6/",
+     "bron": "de Stentor",
+     "tijd": "19:46",
+     "sorteer": "2026-11-28T18:46:00+00:00"
+    },
+    {
      "titel": "Bijna 11.000 corporatiehuizen in Zwolle slecht geïsoleerd",
      "context": "De huurders van minstens 10.655 corporatiehuizen in Zwolle wonen in een slecht geïsoleerd huis. Dat is 53 procent van alle huizen in deze gemeente in handen van de woningcorporatie, blijkt uit cijfers van de RVO, een overheidsinstantie die groene subsidies verstrekt, en het Kadaster.",
      "rubrieken": [],
@@ -246,31 +249,17 @@
      "sorteer": "2026-11-28T13:30:34+00:00"
     },
     {
-     "titel": "KIJK | We konden weer schaatsen op natuurijs! (al was de pret van korte duur)",
-     "context": "De koudste novembermaand in 28 jaar en een paar nachten flinke vorst. Daar wisten veel Nederlanders wel raad mee: schaatsen! Ook in onze regio.",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/steenwijkerland/kijk-we-konden-weer-schaatsen-op-natuurijs-al-was-de-pret-van-korte-duur~ad971cbbe/",
-     "bron": "de Stentor",
-     "tijd": "12:57",
-     "sorteer": "2026-11-28T11:57:00+00:00"
-    },
-    {
-     "titel": "De Zwolse favorieten van Berber (22): ‘Hier heb je de lekkerste koffies’",
-     "context": "Berber Klos (22) woont al haar hele leven in Zwolle. Eerst zes jaar in Zwolle-Zuid en daarna in Stadshagen. Vroeger dacht ze dat ze later naar een andere stad wilde verhuizen, maar inmiddels wordt ze steeds verliefder op Zwolle. Dit zijn de favorieten van Berber!",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/zwolle/de-zwolse-favorieten-van-berber-22-hier-heb-je-de-lekkerste-koffies~abb479f6/",
-     "bron": "de Stentor",
-     "tijd": "09:00",
-     "sorteer": "2026-11-28T08:00:52+00:00"
-    },
-    {
-     "titel": "PEC-verdediger (19) belandt alleen in een vreemd land en grijpt naar boeken over mentale gezondheid: ‘Dat was heel zwaar’",
-     "context": "De ene voetballer komt bij een nieuwe club en past zich moeiteloos aan. Dat geldt niet voor iedereen. De 19-jarige Jan Bürger, sinds deze zomer speler van PEC Zwolle, weet dat als geen ander. Hij vertelt over een lastige start en waarom zijn interesse in psychologie helpt.",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/pec-zwolle/pec-verdediger-19-belandt-alleen-in-een-vreemd-land-en-grijpt-naar-boeken-over-mentale-gezondheid-dat-was-heel-zwaar~a5aa8418/",
-     "bron": "de Stentor",
-     "tijd": "08:00",
-     "sorteer": "2026-11-28T07:00:09+00:00"
+     "titel": "Aanrijding met persoon op station",
+     "context": "Rond 01.00 uur vannacht heeft zich een aanrijding met een persoon voorgedaan op station Kampen. Meerdere hulpdiensten kwamen met spoed ter plaatse om hulp te ... Lees meer",
+     "rubrieken": [
+      "112",
+      "Kampen",
+      "Zwolle"
+     ],
+     "link": "https://1zwolle.nl/nieuws/217923/aanrijding-met-persoon-op-station.html",
+     "bron": "Weblog Zwolle",
+     "tijd": "02:16",
+     "sorteer": "2026-11-29T01:16:22+00:00"
     },
     {
      "titel": "Fraterhuis Academie belicht Russische regisseur met lezing en film Minotaur",
@@ -317,20 +306,6 @@
      "bron": "Weblog Zwolle",
      "tijd": "11:01",
      "sorteer": "2026-11-28T10:01:59+00:00"
-    },
-    {
-     "titel": "Stadspartij Zwolle wil opheldering over nieuwe vertraging AZC De Tippe",
-     "context": "De geplande opvanglocatie voor asielzoekers in De Tippe loopt opnieuw vertraging op. Volgens de nieuwste planning wordt het gebouw pas eind 2028 opgeleverd. Stadspartij Zwolle ... Lees meer",
-     "rubrieken": [
-      "Algemeen",
-      "Dossier: Azc De Tippe",
-      "Stadspartij Zwolle",
-      "Zwolle"
-     ],
-     "link": "https://1zwolle.nl/nieuws/217693/stadspartij-zwolle-wil-opheldering-over-nieuwe-vertraging-azc-de-tippe.html",
-     "bron": "Weblog Zwolle",
-     "tijd": "09:01",
-     "sorteer": "2026-11-28T08:01:00+00:00"
     }
    ]
   },
@@ -411,34 +386,79 @@
    "emoji": "⚽",
    "items": [],
    "voetbal": {
-    "bijgewerkt": "18:00",
+    "bijgewerkt": "07:00",
     "uitslagen": [
+     {
+      "thuis": "ADO Den Haag",
+      "uit": "FC Utrecht",
+      "score": "",
+      "tijd": "12:15",
+      "bezig": "Scheduled",
+      "pec": false,
+      "wanneer": "vandaag 12:15"
+     },
+     {
+      "thuis": "Feyenoord",
+      "uit": "Ajax",
+      "score": "",
+      "tijd": "14:30",
+      "bezig": "Scheduled",
+      "pec": false,
+      "wanneer": "vandaag 14:30"
+     },
+     {
+      "thuis": "Fortuna",
+      "uit": "Heerenveen",
+      "score": "",
+      "tijd": "14:30",
+      "bezig": "Scheduled",
+      "pec": false,
+      "wanneer": "vandaag 14:30"
+     },
+     {
+      "thuis": "PEC Zwolle",
+      "uit": "AZ Alkmaar",
+      "score": "",
+      "tijd": "16:45",
+      "bezig": "Scheduled",
+      "pec": true,
+      "wanneer": "vandaag 16:45"
+     },
+     {
+      "thuis": "NEC",
+      "uit": "FC Twente",
+      "score": "",
+      "tijd": "20:00",
+      "bezig": "Scheduled",
+      "pec": false,
+      "wanneer": "vandaag 20:00"
+     },
      {
       "thuis": "Excelsior",
       "uit": "Telstar",
-      "score": "0 - 0",
+      "score": "1 - 0",
       "tijd": "16:30",
-      "bezig": "70'",
+      "bezig": "",
       "pec": false,
-      "wanneer": "vandaag 16:30"
+      "wanneer": "gisteren 16:30"
      },
      {
       "thuis": "PSV",
       "uit": "Go Ahead Eagles",
-      "score": "",
+      "score": "4 - 0",
       "tijd": "18:45",
-      "bezig": "Scheduled",
+      "bezig": "",
       "pec": false,
-      "wanneer": "vandaag 18:45"
+      "wanneer": "gisteren 18:45"
      },
      {
       "thuis": "Cambuur",
       "uit": "Sparta",
-      "score": "",
+      "score": "2 - 2",
       "tijd": "21:00",
-      "bezig": "Scheduled",
+      "bezig": "",
       "pec": false,
-      "wanneer": "vandaag 21:00"
+      "wanneer": "gisteren 21:00"
      },
      {
       "thuis": "FC Groningen",
@@ -447,52 +467,16 @@
       "tijd": "20:00",
       "bezig": "",
       "pec": false,
-      "wanneer": "gisteren 20:00"
-     },
-     {
-      "thuis": "FC Twente",
-      "uit": "Willem II",
-      "score": "2 - 1",
-      "tijd": "12:15",
-      "bezig": "",
-      "pec": false,
-      "wanneer": "zondag 12:15"
-     },
-     {
-      "thuis": "Ajax",
-      "uit": "ADO Den Haag",
-      "score": "3 - 0",
-      "tijd": "14:30",
-      "bezig": "",
-      "pec": false,
-      "wanneer": "zondag 14:30"
-     },
-     {
-      "thuis": "Sparta",
-      "uit": "AZ Alkmaar",
-      "score": "1 - 5",
-      "tijd": "14:30",
-      "bezig": "",
-      "pec": false,
-      "wanneer": "zondag 14:30"
-     },
-     {
-      "thuis": "Go Ahead Eagles",
-      "uit": "Fortuna",
-      "score": "0 - 1",
-      "tijd": "16:45",
-      "bezig": "",
-      "pec": false,
-      "wanneer": "zondag 16:45"
+      "wanneer": "vrijdag 20:00"
      }
     ],
     "stand": [
      {
       "plek": "1",
       "team": "PSV",
-      "gespeeld": "13",
-      "punten": "29",
-      "saldo": "+28",
+      "gespeeld": "14",
+      "punten": "32",
+      "saldo": "+32",
       "pec": false
      },
      {
@@ -546,21 +530,29 @@
      {
       "plek": "8",
       "team": "Cambuur",
-      "gespeeld": "13",
-      "punten": "18",
+      "gespeeld": "14",
+      "punten": "19",
       "saldo": "-1",
       "pec": false
      },
      {
       "plek": "9",
       "team": "Go Ahead Eagles",
-      "gespeeld": "13",
+      "gespeeld": "14",
       "punten": "17",
-      "saldo": "-4",
+      "saldo": "-8",
       "pec": false
      },
      {
       "plek": "10",
+      "team": "Excelsior",
+      "gespeeld": "14",
+      "punten": "17",
+      "saldo": "-11",
+      "pec": false
+     },
+     {
+      "plek": "11",
       "team": "FC Groningen",
       "gespeeld": "14",
       "punten": "16",
@@ -568,7 +560,7 @@
       "pec": false
      },
      {
-      "plek": "11",
+      "plek": "12",
       "team": "PEC Zwolle",
       "gespeeld": "13",
       "punten": "15",
@@ -576,7 +568,7 @@
       "pec": true
      },
      {
-      "plek": "12",
+      "plek": "13",
       "team": "NEC",
       "gespeeld": "13",
       "punten": "14",
@@ -584,18 +576,10 @@
       "pec": false
      },
      {
-      "plek": "13",
-      "team": "Excelsior",
-      "gespeeld": "13",
-      "punten": "14",
-      "saldo": "-12",
-      "pec": false
-     },
-     {
       "plek": "14",
       "team": "Sparta",
-      "gespeeld": "13",
-      "punten": "12",
+      "gespeeld": "14",
+      "punten": "13",
       "saldo": "-12",
       "pec": false
      },
@@ -610,9 +594,9 @@
      {
       "plek": "16",
       "team": "Telstar",
-      "gespeeld": "13",
+      "gespeeld": "14",
       "punten": "10",
-      "saldo": "-9",
+      "saldo": "-10",
       "pec": false
      },
      {
@@ -633,7 +617,7 @@
      }
     ]
    },
-   "aantal": 8
+   "aantal": 9
   },
   {
    "id": "natuur",
@@ -641,20 +625,12 @@
    "emoji": "🌿",
    "items": [
     {
-     "titel": "Natuurjournaal 28 november 2026",
-     "toelichting": "Ja, het is koud! Goed voor Koning Winter, minder voor winterkoning.",
+     "titel": "Natuurjournaal 29 november 2026",
+     "toelichting": "Zwammen die uit dennenappels groeien en bosmuis is ook in de winter actief.",
      "bron": "Nature Today",
      "tijd": "06:45",
-     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36108",
-     "sorteer": "2026-11-28T05:45:00+00:00"
-    },
-    {
-     "titel": "Nieuwe flora: de vlinderbloemigen van Malesië",
-     "toelichting": "Een nieuwe mijlpaal in het beschrijven van de flora van de Maleise Archipel: de vlinderbloemigen zijn in twee delen van samen duizend pagina’s gepubliceerd. Deze familie bevat onder andere bonensoorten, die door de eiwit",
-     "bron": "Nature Today",
-     "tijd": "07:00",
-     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36112",
-     "sorteer": "2026-11-28T06:00:00+00:00"
+     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36115",
+     "sorteer": "2026-11-29T05:45:00+00:00"
     },
     {
      "titel": "Concrete projecten voor 'Groen groeit mee' in Zuidelijke Eemvallei",
@@ -663,6 +639,14 @@
      "tijd": "12:00",
      "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36111",
      "sorteer": "2026-11-28T11:00:00+00:00"
+    },
+    {
+     "titel": "Amsterdam bouwt aan een snelweg voor vlinders",
+     "toelichting": "Amsterdam is, naast de 941.873 Amsterdammers die er wonen, een thuis voor meer dan 10.000 verschillende soorten dieren en planten. Gek genoeg is dat een grotere diversiteit dan je op het boerenland om de stad heen vindt,",
+     "bron": "Nature Today",
+     "tijd": "07:00",
+     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36113",
+     "sorteer": "2026-11-29T06:00:00+00:00"
     },
     {
      "titel": "Nepuil en plastic havik onthullen waarom soortenrijke bossen beter alarm slaan",
@@ -686,41 +670,37 @@
    "emoji": "🌤️",
    "items": [],
    "weer": {
-    "nu": 0.9,
-    "gevoel": -3.2,
-    "wind": "OZO 3",
+    "nu": 1.3,
+    "gevoel": -1.7,
+    "wind": "ZO 2",
     "station": "Heino",
-    "bericht": "Het einde van het winterse weer is in zicht. Zondag en in de nieuwe week krijgen we zachter weer met op donderdag zelfs 10 graden op de thermometer. Daarbij is het maandag mistig en woensdag nat.",
-    "vandaag": "Vanavond is het vrij helder met sluierbewolking, maar in het westen is het al bewolkt. Vannacht trekt vanuit het westen bewolking over het land en gaat het af en toe regenen.",
-    "temperatuur": "In de middag varieert de temperatuur van 2 graden in het noordoosten tot 8 graden langs de westkust.",
-    "zwolle": {
-     "zin": "Voor Zwolle zelf: -4 tot 2 graden, droog, ruim 7 uur zon, wind uit het zuidoosten, kracht 4.",
-     "max": 2,
-     "min": -4,
-     "regenkans": 0,
-     "omschrijving": "bewolkt"
-    },
-    "vooruit": "Maandag nog vrij koud met plaatselijk (dichte) mist. Vanaf dinsdag wordt het geleidelijk zachter, met vooral op woensdag perioden met regen. Vanaf donderdag weer grotendeels droog en af en toe zon.",
-    "omslag": "Vanaf morgen regen: de kans loopt op van 0% naar 100%.",
-    "min": "-5",
-    "max": "1",
-    "regenkans": 0,
-    "zonkans": 60,
-    "omschrijving": "Mix van opklaringen en middelbare of lage bewolking",
+    "bericht": "Vandaag wordt het een grijze en waterkoude dag met regen. Aan het eind van de dag wordt het vanuit het westen mistig. Morgen typisch novemberweer op de laatste dag van de maand, met op uitgebreide schaal mist.Vanochtend is het bewolkt en regenachtig.",
+    "vandaag": "Vandaag wordt het een grijze en waterkoude dag met regen. Vanochtend is het bewolkt en regenachtig.",
+    "temperatuur": "Het wordt minder koud dan de afgelopen dagen, met een middagtemperatuur die uiteenloopt van 2 graden in Groningen tot 7 graden in Zeeland.",
+    "zwolle": null,
+    "vooruit": "Later op dinsdag en op woensdag af en toe regen en geleidelijk zachter. Vanaf donderdag weer grotendeels droog en af en toe zon en geleidelijk weer kouder. Vanaf vrijdag ook kans op mist.",
+    "omslag": "Vanaf morgen 6 graden warmer, een graad of 8.",
+    "min": "1",
+    "max": "2",
+    "regenkans": 100,
+    "zonkans": 0,
+    "omschrijving": "Zwaar bewolkt en regen",
     "morgen": {
-     "omschrijving": "Zwaar bewolkt en regen",
+     "omschrijving": "Afwisselend bewolkt met (mogelijk) wat lichte regen",
      "min": "1",
-     "max": "2",
-     "regenkans": 100
+     "max": "8",
+     "regenkans": 40
     }
    }
   }
  ],
  "status": {
-  "ronde": "Avondbriefing",
-  "opgehaald": "18:00",
-  "blokken": 8,
-  "berichten": 39,
-  "problemen": []
+  "ronde": "Ochtendbriefing",
+  "opgehaald": "07:00",
+  "blokken": 7,
+  "berichten": 37,
+  "problemen": [
+   "weer Dalfsen: HTTP 503"
+  ]
  }
 }
