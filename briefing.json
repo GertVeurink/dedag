@@ -1,6 +1,6 @@
 {
- "naam": "Avondbriefing",
- "datum": "2026-12-03",
+ "naam": "Ochtendbriefing",
+ "datum": "2026-12-04",
  "blokken": [
   {
    "id": "duiding",
@@ -9,64 +9,64 @@
    "items": [],
    "duiding": [
     {
-     "titel": "Woningdebat in Den Haag en Zwolle",
-     "tekst": "De Tweede Kamer praat vandaag verder over de begroting voor volkshuisvesting (26). In Zwolle is de woningmarkt krap: starters vinden moeilijk iets betaalbaars, en een koopwoning kost er rond de 520 duizend euro (21). Aan de Javastraat begint na protest en branden de bouw van een appartementencomplex (16).",
+     "titel": "Provincie Overijssel dichtbij huis",
+     "tekst": "De provincie Overijssel duikt vandaag drie keer op in de buurt van Zwolle. Ze moet binnen een halfjaar kiezen tussen opknappen of vervangen van de brug over het Zwarte Water bij Hasselt, en alle vijf varianten kosten honderden miljoenen. Ook laat ze de kerstboom bij de Jumbo in Hasselt weghalen en sluit ze de N760 bij Kamperzeedijk op 10 en 17 december.",
      "verwijzingen": [
       {
-       "titel": "Begroting Volkshuisvesting en Ruimtelijke Ordening voortzettting",
-       "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A08908",
-       "bron": "Plenair debat (wetgeving)",
-       "tijd": "donderdag 3/12 10:16"
-      },
-      {
-       "titel": "520 duizend euro voor een koopwoning: Starters hebben het moeilijk",
-       "link": "https://1zwolle.nl/nieuws/218265/520-duizend-voor-een-koopwoning-starters-hebben-het-moeilijk.html",
-       "bron": "Weblog Zwolle",
-       "tijd": "18:01"
-      },
-      {
-       "titel": "Van hechte volksbuurt naar appartementencomplex: na branden en protest begint hier de bouw",
-       "link": "https://www.destentor.nl/zwolle/van-hechte-volksbuurt-naar-appartementencomplex-na-branden-en-protest-begint-hier-de-bouw~a5aaa633/",
+       "titel": "Opknappen of een volledig nieuwe brug over het Zwarte Water, alle opties kosten honderden miljoenen",
+       "link": "https://www.destentor.nl/zwartewaterland/opknappen-of-een-volledig-nieuwe-brug-over-het-zwarte-water-alle-opties-kosten-honderden-miljoenen~afa0f6bf/",
        "bron": "de Stentor",
-       "tijd": "06:00"
+       "tijd": "21:00"
+      },
+      {
+       "titel": "Jumbo in Hasselt zet kerstboom langs de weg, dan grijpt de provincie in: ‘Lol is er voor mij af’",
+       "link": "https://www.destentor.nl/zwartewaterland/jumbo-in-hasselt-zet-kerstboom-langs-de-weg-dan-grijpt-de-provincie-in-lol-is-er-voor-mij-af~a063af2a/",
+       "bron": "de Stentor",
+       "tijd": "19:10"
+      },
+      {
+       "titel": "N760 bij Kamperzeedijk op 10 en 17 december afgesloten",
+       "link": "https://1zwolle.nl/nieuws/218515/n760-bij-kamperzeedijk-op-10-en-17-december-afgesloten.html",
+       "bron": "Weblog Zwolle",
+       "tijd": "11:29"
       }
      ],
      "geschreven": "07:00"
     },
     {
-     "titel": "Persoonsgegevens slecht beveiligd",
-     "tekst": "Bij een gehackt Amerikaans softwarebedrijf zijn gegevens van klanten van HEMA en Hornbach op straat beland. Hoeveel klanten het treft, is niet bekend (10). Dezelfde dag meldt de Algemene Rekenkamer dat ook overheidsregisters onvoldoende beschermd zijn tegen hacks. Voorbeelden zijn het Kadaster en het rijbewijzenregister (12).",
+     "titel": "Wie aan de bel trekt",
+     "tekst": "Twee berichten gaan over hoe een organisatie omgaat met wie misstanden meldt. Een commissie van het Vaticaan zelf zegt dat misbruikslachtoffers een vijandige houding tegenkomen en tot zwijgen worden gemaand. Het Erasmus MC ziet juist af van de rechtszaak om ic-klokkenluider Hilde de Geus te ontslaan, en wijst daarbij op \"recente ontwikkelingen\".",
      "verwijzingen": [
       {
-       "titel": "Gegevens klanten HEMA en Hornbach op straat na hack bij softwarebedrijf",
-       "link": "https://nos.nl/l/2642009",
+       "titel": "Felle kritiek van Vaticaanse commissie: aanpak misbruik moet veel beter",
+       "link": "https://nos.nl/l/2642168",
        "bron": "NOS",
-       "tijd": "20:30"
+       "tijd": "22:03"
       },
       {
-       "titel": "Rekenkamer: overheid beschermt zeer persoonlijke gegevens onvoldoende",
-       "link": "https://nos.nl/l/2641967",
-       "bron": "NOS politiek",
-       "tijd": "14:20"
+       "titel": "Erasmus MC ziet toch af van rechtszaak om ic-klokkenluider te ontslaan",
+       "link": "https://nos.nl/l/2642161",
+       "bron": "NOS",
+       "tijd": "21:06"
       }
      ],
      "geschreven": "07:00"
     },
     {
-     "titel": "Spoor in debat, treinen vies",
-     "tekst": "Een Kamercommissie debatteert vanmiddag over het spoor (27). Reizigers merken intussen de gevolgen van de schoonmaakstakingen: de treinen zijn vies. In de Volkskrant klinkt het zo: \"Staken is terecht, maar deze rotzooi is niet normaal\" (14).",
+     "titel": "Kamer praat over wegen, spoor",
+     "tekst": "Volgende week staat vervoer twee keer op de agenda van de Tweede Kamer. Maandag gaat het over het meerjarenprogramma voor infrastructuur, ruimte en transport, woensdag over spoorveiligheid en het beveiligingssysteem voor treinen. Het gaat om overleggen die nog moeten plaatsvinden, niet om besluiten.",
      "verwijzingen": [
       {
-       "titel": "Spoor",
-       "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A05263",
-       "bron": "Commissiedebat",
-       "tijd": "donderdag 3/12 13:00"
+       "titel": "Meerjarenprogramma Infrastructuur, Ruimte en Transport (MIRT)",
+       "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A02983",
+       "bron": "Notaoverleg",
+       "tijd": "maandag 7/12 10:00"
       },
       {
-       "titel": "Vieze treinen door schoonmaakstakingen: ‘Staken is terecht, maar deze rotzooi is niet normaal’",
-       "link": "https://www.volkskrant.nl/binnenland/vieze-treinen-door-schoonmaakstakingen-staken-is-terecht-maar-deze-rotzooi-is-niet-normaal~baf3f541/",
-       "bron": "de Volkskrant",
-       "tijd": "17:51"
+       "titel": "Spoorveiligheid en ERTMS",
+       "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A05262",
+       "bron": "Commissiedebat",
+       "tijd": "woensdag 9/12 10:00"
       }
      ],
      "geschreven": "07:00"
@@ -80,76 +80,67 @@
    "emoji": "🌍",
    "items": [
     {
-     "titel": "Vulkaanpad, dwergkameleon en lipvis: Oost-Afrika is 940 plant- en diersoorten rijker",
-     "context": "De Wakanda-lipvis, een Keniaanse vulkaanpad en een dwergkameleon uit Burundi en Rwanda. Zomaar een greep uit de 940 nieuwe plant- en diersoorten die de afgelopen tien jaar in het oosten van Afrika zijn gedocumenteerd. \"Deze ontdekkingen zijn een bron van hoop\", zegt het Wereld Natuur Fonds (WWF) in een nieuw rapport . De soorten werden tussen 2015 en 2025 gevonden in Burundi, Ethiopië, Kenia, Rwan",
+     "titel": "Duizenden op de vlucht en 62 doden na onafhankelijkheidsprotesten in Papoea",
+     "context": "In de Indonesische regio Papoea zijn 62 mensen omgekomen bij geweld na onafhankelijkheidsprotesten. In steden zijn huizen, winkels en auto's in brand gestoken. Duizenden bewoners zijn hun huis ontvlucht. Onder meer in de provinciehoofdstad Jayapura kwamen mensen om. Drie leden van een gezin overleden toen ze vast kwamen te zitten in een brandend restaurant. Een politieagent stierf terwijl hij bewo",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2642113",
+     "link": "https://nos.nl/l/2642180",
      "bron": "NOS",
-     "tijd": "17:19",
-     "sorteer": "2026-12-03T17:19:25+01:00"
+     "tijd": "06:57",
+     "sorteer": "2026-12-04T06:57:56+01:00"
     },
     {
-     "titel": "Met sancties in zicht zoekt Strafhof naar reactie: 'Alle landen nodig om hof te beschermen'",
-     "context": "Het Internationaal Strafhof (ICC) ligt onder vuur doordat de Verenigde Staten met sancties dreigen. De 125 aangesloten landen bespreken deze week tijdens de jaarlijkse vergadering in Den Haag hoe ze daarop moeten reageren. Volgens minister Berendsen van Buitenlandse Zaken (CDA) is het aan alle aangesloten landen om het hof te beschermen tegen \"dreigingen en intimidaties van alle kanten\". Geen \" ha",
+     "titel": "Europa bespreekt schaduwvloot Rusland: 'We hebben je in de smiezen, is de boodschap'",
+     "context": "Ministers uit heel Europa bespreken vandaag in Parijs hoe de Russische schaduwvloot het beste kan worden aangepakt. Het overleg volgt in de week dat een Europese missie voor het eerst in de Arabische Zee een actie uitvoerde tegen een verdacht schip. Op uitnodiging van Frankrijk en het Verenigd Koninkrijk komen zo'n veertig landen en internationale organisaties bijeen. Die zullen lessen die ze gele",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2642111",
+     "link": "https://nos.nl/l/2642179",
      "bron": "NOS",
-     "tijd": "17:02",
-     "sorteer": "2026-12-03T17:02:50+01:00"
+     "tijd": "06:44",
+     "sorteer": "2026-12-04T06:44:54+01:00"
     },
     {
-     "titel": "Wereldwijd zetten landen zich schrap voor gevolgen recordbrekende El Niño",
-     "context": "Overstromingen, mislukte oogsten en stormschade: wereldwijd maken landen zich op voor de gevolgen van El Niño. Dit natuurlijke weerfenomeen treedt elke drie tot zeven jaar op en leidt wereldwijd tot veranderingen in het weer. Dit jaar zijn de zorgen groot omdat El Niño records gaat breken. \"Het wordt een heel sterke El Niño, dat is wel duidelijk\", zegt hoogleraar fysieke oceanografie Henk Dijkstra",
+     "titel": "Inheemse slachtoffers 'menselijke dierentuin' Parijs na 134 jaar terug naar Zuid-Amerika",
+     "context": "Na 134 jaar worden de stoffelijke resten van zes inheemse mensen teruggebracht naar Zuid-Amerika. Een delegatie van Frans-Guyana nam gisteren tijdens een ceremonie in het Musée de l'Homme in Parijs de lichamen in ontvangst. In de 19de eeuw werden duizenden inheemse mensen slachtoffer van zogenoemde menselijke dierentuinen in de Franse hoofdstad. Hun was geld en een beter leven in Frankrijk beloofd",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2642106",
+     "link": "https://nos.nl/l/2642174",
      "bron": "NOS",
-     "tijd": "15:51",
-     "sorteer": "2026-12-03T15:51:41+01:00"
+     "tijd": "03:56",
+     "sorteer": "2026-12-04T03:56:58+01:00"
     },
     {
-     "titel": "Nederlander (20) opgepakt door FBI voor online kindermisbruik",
-     "context": "De FBI heeft Nederlander Max T. (20) in Japan opgepakt voor online kindermisbruik. Hij wordt uitgeleverd aan de Verenigde Staten. T. moet in Milwaukee in de staat Wisconsin terechtstaan voor onder meer betrokkenheid bij een netwerk voor kinderuitbuiting, het produceren en verspreiden van beelden van kindermisbruik en cyberstalking van een kind. Volgens de tenlastelegging van de Amerikaanse autorit",
+     "titel": "Waarschuwingsbericht voor aanval op Pearl Harbor na 85 jaar teruggevonden",
+     "context": "Bijna 85 jaar na de verwoestende Japanse aanval op de Amerikaanse marinebasis Pearl Harbor is een bericht waarin Amerikaanse functionarissen werden gewaarschuwd teruggevonden. Dat meldt het Nationaal Archief . Het artefact is te zien in een museum in Washington D.C. Het waarschuwingsbericht, in de vorm van een ouderwets telegram, werd in Washington ontvangen op 7 december 1941 om 15.38 uur. De afz",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2642102",
+     "link": "https://nos.nl/l/2642173",
      "bron": "NOS",
-     "tijd": "15:08",
-     "sorteer": "2026-12-03T15:08:46+01:00"
+     "tijd": "01:50",
+     "sorteer": "2026-12-04T01:50:36+01:00"
     },
     {
-     "titel": "Uniek besluit in 125-jarig bestaan: voorzitter Nobelprijs voor de Vrede moet weg",
-     "context": "Voor het eerst in het 125-jarige bestaan van het Nobelcomité kiest het Noorse parlement ervoor om de voorzitter niet te herbenoemen. Zelf wilde Jørgen Watne Frydnes aanblijven als leider van de groep die de Nobelprijs voor de Vrede uitreikt, maar de Noorse regeringspartij, de Arbeiderspartij, is hiervoor gaan liggen. Dat is een unieke situatie: Frydnes trad in 2021 toe tot het Nobelcomité en is si",
+     "titel": "Felle kritiek van Vaticaanse commissie: aanpak misbruik moet veel beter",
+     "context": "Een interne commissie van het Vaticaan heeft scherpe kritiek geuit op de afhandeling van aanklachten van misbruik. Het gaat volgens de commissie fout bij zowel de lokale kerkleiding als bij de Curie, het bestuursapparaat van de Rooms-Katholieke Kerk in Rome. Slachtoffers krijgen te maken met een vijandige houding en worden tot zwijgen gemaand. Er is weinig tot geen transparantie over het verloop v",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2642095",
+     "link": "https://nos.nl/l/2642168",
      "bron": "NOS",
-     "tijd": "14:26",
-     "sorteer": "2026-12-03T14:26:12+01:00"
+     "tijd": "22:03",
+     "sorteer": "2026-12-03T22:03:35+01:00"
     },
     {
-     "titel": "Eisenkot stuurt aan op inauguratie van nieuwe regering op maandag, nog deal in de maak met ultraorthodoxe partij",
+     "titel": "Stabilisatiemacht in Gaza zet komende maanden eerste 500 manschappen in",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/eisenkot-stuurt-aan-op-inauguratie-van-nieuwe-regering-op-maandag-nog-deal-in-de-maak-met-ultraorthodoxe-partij~bf49a3cc/",
+     "link": "https://www.volkskrant.nl/buitenland/stabilisatiemacht-in-gaza-zet-komende-maanden-eerste-500-manschappen-in~bf49a3cc/",
      "bron": "de Volkskrant",
-     "tijd": "15:02",
-     "sorteer": "2026-12-03T14:02:00+00:00"
+     "tijd": "06:45",
+     "sorteer": "2026-12-04T05:45:00+00:00"
     },
     {
-     "titel": "Mijn buurmeisje weet niet waarom de neus van Pinokkio groeit – in Indonesië doen ze niet aan begrijpend lezen",
+     "titel": "New York Times: Trump gaf bijna half miljard dollar uit aan midterms",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/mijn-buurmeisje-weet-niet-waarom-de-neus-van-pinokkio-groeit-in-indonesie-doen-ze-niet-aan-begrijpend-lezen~ba46ff69/",
+     "link": "https://www.volkskrant.nl/buitenland/liveblog-politiek-vs-trump-amerika~be80fb9e/",
      "bron": "de Volkskrant",
-     "tijd": "12:26",
-     "sorteer": "2026-12-03T11:26:52+00:00"
-    },
-    {
-     "titel": "Minister Berendsen wil ‘alles op alles zetten’ om strafhof te beschermen",
-     "context": "",
-     "rubrieken": [],
-     "link": "https://www.trouw.nl/buitenland/minister-berendsen-wil-alles-op-alles-zetten-om-strafhof-te-beschermen~b4d0abe0/",
-     "bron": "Trouw",
-     "tijd": "12:14",
-     "sorteer": "2026-12-03T11:14:00+00:00"
+     "tijd": "06:13",
+     "sorteer": "2026-12-04T05:13:00+00:00"
     }
    ]
   },
@@ -159,76 +150,76 @@
    "emoji": "🇳🇱",
    "items": [
     {
-     "titel": "Podcast De Dag: Aangereden door een beschonken bestuurder",
-     "context": "De campagne BOB - Bewust Onbeschonken Bestuurder - tegen alcoholgebruik in het verkeer, viert vandaag zijn 25ste verjaardag, met spotjes om dat te vieren. In de beginjaren van de campagne daalde het aantal mensen dat achter het stuur kruipt met drank op flink, maar de laatste tien jaar is het weer gestegen. Afgelopen week bleek uit nieuwe cijfers dat jaarlijks zo'n 200 mensen overlijden bij een ve",
+     "titel": "Al het blauw van de hemel en De Camino dit jaar de meest gelezen boeken",
+     "context": "Na de meest beluisterde muziek en de meest bekeken YouTube-video's zijn nu ook de meest gelezen boeken bekend. Al het blauw van de hemel , geschreven door de Franse Mélissa Da Costa, is dit jaar het meest gelezen boek in Nederland. Dat blijkt uit het leesjaaroverzicht van Hebban, de grootste lezerscommunity van Nederland. Van de boeken die door Nederlandse auteurs werden geschreven, werd De Camino",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2642122",
+     "link": "https://nos.nl/l/2642175",
      "bron": "NOS",
-     "tijd": "17:47",
-     "sorteer": "2026-12-03T17:47:02+01:00"
+     "tijd": "05:00",
+     "sorteer": "2026-12-04T05:00:01+01:00"
     },
     {
-     "titel": "Europese zomer vol extremen had geschat prijskaartje van meer dan 100 miljard euro",
-     "context": "Rivieren die zo laag staan dat scheepvaart nauwelijks meer mogelijk is, hittegolf na hittegolf, elders juist overstromingen. De weersextremen van afgelopen zomer hebben de Europese Unie mogelijk zo'n 112 miljard euro aan economische groei gekost. De getroffen regio's zullen nog lang de gevolgen voelen van alle verstoringen deze zomer, en de verloren groei kan tegen 2030 zijn opgelopen tot 304 milj",
+     "titel": "Amsterdam eert Joods Maatschappelijk Werk met jubileumpenning",
+     "context": "Ter gelegenheid van haar 80-jarig bestaan heeft de stichting Joods Maatschappelijk Werk (JMW) donderdag de jubileumpenning van de gemeente Amsterdam ontvangen. De onderscheiding werd tijdens de viering uitgereikt door locoburgemeester Araya Sumter. Nasleep Holocaust De welzijnsorganisatie werd kort na de Tweede Wereldoorlog opgericht. Er was veel behoefte aan een organisatie die overlevenden van d",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2642121",
+     "link": "https://nos.nl/l/2642172",
      "bron": "NOS",
-     "tijd": "17:45",
-     "sorteer": "2026-12-03T17:45:12+01:00"
+     "tijd": "23:24",
+     "sorteer": "2026-12-03T23:24:45+01:00"
     },
     {
-     "titel": "Rechter verbiedt afschaffen dwangsommen voor IND in asielzaken",
-     "context": "Het kabinet had dwangsommen die in asielzaken konden worden opgelegd aan de Immigratie- en Naturalisatiedienst (IND) niet mogen afschaffen. Tot die conclusie komt de rechtbank in Den Haag. Volgens de rechter is het tegen de Europese regels om dwangsommen af te schaffen, omdat mensen een drukmiddel moeten hebben om de overheid tot een beslissing te dwingen. Zonder een dreigende dwangsom hebben asie",
+     "titel": "Crash bij tankstation Nieuwerkerk aan den IJssel, deel A20 kort gesloten",
+     "context": "De A20 bij Nieuwerkerk aan den IJssel is korte tijd gedeeltelijk afgesloten geweest na een crash bij een tankstation. Volgens een politiewoordvoerder waren er twee auto's bij betrokken. Er zaten in totaal drie personen in de auto's. De aanleiding wordt nog onderzocht. Alle drie de personen zijn naar het ziekenhuis vervoerd en aangemerkt als betrokkenen. Een persfotograaf ter plekke zegt dat het om",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2642116",
+     "link": "https://nos.nl/l/2642171",
      "bron": "NOS",
-     "tijd": "17:25",
-     "sorteer": "2026-12-03T17:25:59+01:00"
+     "tijd": "23:09",
+     "sorteer": "2026-12-03T23:09:44+01:00"
     },
     {
-     "titel": "3/12 in Nieuwsuur: Reconstructie schietincident gevangenis • Verhoor Jensen Huang • Wetsvoorstel verbod politieke partijen",
-     "context": "Reconstructie schietincident gevangenis Op 16 januari van dit jaar verliet een gedetineerde de gevangenis in Alphen aan de Rijn voor werkverlof. Op de parkeerplaats werd hij opgewacht door een jongen van 15 jaar oud. Die vuurde negen kogels af, maar wist het doelwit niet te raken. Dat doelwit was naar verluidt Christopher Z., die is veroordeeld voor betrokkenheid bij martelcontainers in het Braban",
+     "titel": "Erasmus MC ziet toch af van rechtszaak om ic-klokkenluider te ontslaan",
+     "context": "Het Erasmus MC in Rotterdam ziet alsnog af van de juridische procedure om klokkenluider en intensivist Hilde de Geus te ontslaan. Dat blijkt uit een brief van de advocaat van het ziekenhuis aan de rechter. De zitting over het verzoek van het ziekenhuis om het arbeidscontract te ontbinden stond voor volgende week gepland. In een reactie zegt het ziekenhuis door de \"recente ontwikkelingen\" pas op de",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2642103",
+     "link": "https://nos.nl/l/2642161",
      "bron": "NOS",
-     "tijd": "15:27",
-     "sorteer": "2026-12-03T15:27:07+01:00"
+     "tijd": "21:06",
+     "sorteer": "2026-12-03T21:06:58+01:00"
     },
     {
-     "titel": "Politie arresteert een van twee voortvluchtige broers op vakantiepark in Mierlo",
-     "context": "De politie heeft gisteren een voortvluchtige crimineel opgepakt die in België nog een gevangenisstraf van acht jaar moet uitzitten. Het gaat om Youssef M., de jongste van twee broers naar wie de politie zocht. De 32-jarige man werd opgepakt op een vakantiepark in Mierlo, vlak bij Eindhoven. Zijn oudere broer, Samir M., is nog altijd voortvluchtig . De broers zijn in België veroordeeld voor een zee",
+     "titel": "Grijze lucht blijft komende dagen boventoon voeren",
+     "context": "Gisteren en ook vandaag was de zon maar weinig te zien. Het leverde hooguit 2 à 3 uur zonneschijn op. Uit die dikke laag grijze bewolking viel ook af en toe motregen, waar je tijdens een langere fietstocht of wandeling nog behoorlijk nat van kon worden. Voor de komende dagen lijkt de motregen grotendeels te verdwijnen, maar die bewolking geeft zich niet zo gemakkelijk gewonnen. Vrijdag en beide we",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2642079",
+     "link": "https://nos.nl/l/2642159",
      "bron": "NOS",
-     "tijd": "12:25",
-     "sorteer": "2026-12-03T12:25:33+01:00"
+     "tijd": "20:40",
+     "sorteer": "2026-12-03T20:40:21+01:00"
     },
     {
-     "titel": "Met sancties in zicht zoekt Strafhof naar reactie: 'Alle landen nodig om hof te beschermen'",
-     "context": "Het Internationaal Strafhof (ICC) ligt onder vuur doordat de Verenigde Staten met sancties dreigen. De 125 aangesloten landen bespreken deze week tijdens de jaarlijkse vergadering in Den Haag hoe ze daarop moeten reageren. Volgens minister Berendsen van Buitenlandse Zaken (CDA) is het aan alle aangesloten landen om het hof te beschermen tegen \"dreigingen en intimidaties van alle kanten\". Geen \" ha",
+     "titel": "Geen boetes voor vermeende schijnzelfstandigheid totdat nieuwe wet er is",
+     "context": "De Belastingdienst gaat ook de komende tijd geen zogeheten verzuimboetes voor schijnzelfstandigheid uitdelen aan ondernemers. Er komt een overbruggingsperiode totdat de nieuwe zelfstandigenwet er is, waarschijnlijk in 2028. Dat heeft minister Aartsen (Werk en Participatie) zojuist toegezegd aan de Tweede Kamer. Hij voldoet daarmee aan een wens van een meerderheid. Verzuimboetes kunnen worden opgel",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2642111",
+     "link": "https://nos.nl/l/2642154",
      "bron": "NOS politiek",
-     "tijd": "17:02",
-     "sorteer": "2026-12-03T17:02:50+01:00"
+     "tijd": "20:07",
+     "sorteer": "2026-12-03T20:07:04+01:00"
     },
     {
-     "titel": "Om 18:00 uur stijgt de dynamische stroomprijs naar een recordhoogte door gebrek aan wind en zon",
+     "titel": "In Eerbeek maakt een oude papierfabriek plaats voor een accupark – dankzij een slimme ingreep van de provincie",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/binnenland/om-18-00-uur-stijgt-de-dynamische-stroomprijs-naar-een-recordhoogte-door-gebrek-aan-wind-en-zon~b2a745b4/",
+     "link": "https://www.volkskrant.nl/binnenland/in-eerbeek-maakt-een-oude-papierfabriek-plaats-voor-een-accupark-dankzij-een-slimme-ingreep-van-de-provincie~bd92e79d/",
      "bron": "de Volkskrant",
-     "tijd": "16:10",
-     "sorteer": "2026-12-03T15:10:00+00:00"
+     "tijd": "05:00",
+     "sorteer": "2026-12-04T04:00:28+00:00"
     },
     {
-     "titel": "Cadeaukaarten Hema, Bol en AH niet inwisselbaar door cyberincident bij transactieverwerker",
+     "titel": "Het Openbaar Ministerie vervolgt maandelijks dronken en verwarde mensen voor terrorisme",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/binnenland/cadeaukaarten-hema-bol-en-ah-niet-inwisselbaar-door-cyberincident-bij-transactieverwerker~bd35805a/",
-     "bron": "de Volkskrant",
-     "tijd": "12:24",
-     "sorteer": "2026-12-03T11:24:18+00:00"
+     "link": "https://www.trouw.nl/binnenland/het-openbaar-ministerie-vervolgt-maandelijks-dronken-en-verwarde-mensen-voor-terrorisme~b00a6885/",
+     "bron": "Trouw",
+     "tijd": "06:00",
+     "sorteer": "2026-12-04T05:00:18+00:00"
     }
    ]
   },
@@ -238,49 +229,49 @@
    "emoji": "📍",
    "items": [
     {
-     "titel": "Zangers leggen ruzie bij: Dennie Christian tóch mee op muziekreis naar Spanje",
-     "context": "Dennie Christian en zangduo Harten 10 uit Dalfsen hebben de vredespijp gerookt. Christian mocht eerst niet mee op een artiestenreis van Harten 10 vanwege een ruzie over een nummer van de zanger. Dat vuur hebben ze nu geblust.",
+     "titel": "Avondwedstrijd van Berkum tegen WHC is goed voor de kijkcijfers",
+     "context": "Berkum en WHC sluiten een pact met Sinterklaas door hun wedstrijd in de vierde divisie al op donderdagavond af te werken. Dat is helemaal geen gekke gedachte.",
      "rubrieken": [],
-     "link": "https://www.destentor.nl/dalfsen/zangers-leggen-ruzie-bij-dennie-christian-toch-mee-op-muziekreis-naar-spanje~ac557597/",
+     "link": "https://www.destentor.nl/regio-zwolle/avondwedstrijd-van-berkum-tegen-whc-is-goed-voor-de-kijkcijfers~a15c5a95/",
      "bron": "de Stentor",
-     "tijd": "17:00",
-     "sorteer": "2026-12-03T16:00:00+00:00"
+     "tijd": "22:09",
+     "sorteer": "2026-12-03T21:09:00+00:00"
     },
     {
-     "titel": "Celstraf voor fraudeur die alles deed om aan geld te komen voor zijn verslaving",
-     "context": "Alles moest wijken voor zijn verslaving. Hij stal zelfs geld van ‘oude omaatjes’, zoals zijn advocaat het noemde. In de rechtbank betuigde hij spijt. Nu moet Jan-Paul K. (30) anderhalf jaar de cel in.",
+     "titel": "Opknappen of een volledig nieuwe brug over het Zwarte Water, alle opties kosten honderden miljoenen",
+     "context": "In Hasselt breken spannende tijden aan. Binnen een halfjaar is duidelijk wat er gaat gebeuren met de brug over het Zwarte Water. De provincie Overijssel moet kiezen: de brug uit 1972 opknappen en gedeeltelijk vervangen of een volledig nieuwe brug bouwen. Er zijn vijf varianten.",
      "rubrieken": [],
-     "link": "https://www.destentor.nl/binnenland/celstraf-voor-fraudeur-die-alles-deed-om-aan-geld-te-komen-voor-zijn-verslaving~a50bf04d/",
+     "link": "https://www.destentor.nl/zwartewaterland/opknappen-of-een-volledig-nieuwe-brug-over-het-zwarte-water-alle-opties-kosten-honderden-miljoenen~afa0f6bf/",
      "bron": "de Stentor",
-     "tijd": "15:37",
-     "sorteer": "2026-12-03T14:37:37+00:00"
+     "tijd": "21:00",
+     "sorteer": "2026-12-03T20:00:29+00:00"
     },
     {
-     "titel": "Rij-instructeur schrikt zich rot bij examen in Zwolle: ‘Ik dacht echt: wat gebeurt er nu?’",
-     "context": "Normaal rijdt hij niet mee als een van zijn leerlingen examen doet. Dit keer stapt rij-instructeur Perdiep Mangroelal wél in. Dat vindt de leerling namelijk wel prettig. Uitgerekend deze rit krijgt een onverwachte wending. „Ik dacht nog: dat heeft hij goed opgepakt.”",
+     "titel": "Acht gemeenten in regio IJssel-Vecht bundelen krachten voor mensen met dementie",
+     "context": "De regio IJssel-Vecht mag zich ‘dementievriendelijk’ noemen. De gemeenten Dalfsen, Hardenberg, Kampen, Ommen, Staphorst, Steenwijkerland, Zwartewaterland en Zwolle hebben daarvoor gezamenlijk een erkenning van Alzheimer Nederland gekregen.",
      "rubrieken": [],
-     "link": "https://www.destentor.nl/zwolle/rij-instructeur-schrikt-zich-rot-bij-examen-in-zwolle-ik-dacht-echt-wat-gebeurt-er-nu~ac4744ae/",
+     "link": "https://www.destentor.nl/zwolle/acht-gemeenten-in-regio-ijssel-vecht-bundelen-krachten-voor-mensen-met-dementie~a8467692/",
      "bron": "de Stentor",
-     "tijd": "14:01",
-     "sorteer": "2026-12-03T13:01:00+00:00"
+     "tijd": "19:30",
+     "sorteer": "2026-12-03T18:30:00+00:00"
     },
     {
-     "titel": "Van Ierse kerstshow tot rondvaart met snert: weekendtips in Zwolle (3-6 december)",
-     "context": "Heb je nog geen idee wat je van 3 tot en met 6 december kunt doen? In onze wekelijkse weekendtips zetten we zeven activiteiten in Zwolle voor je op een rij.",
+     "titel": "Jumbo in Hasselt zet kerstboom langs de weg, dan grijpt de provincie in: ‘Lol is er voor mij af’",
+     "context": "Nu staat hij er nog: de kerstboom op het gras voor de Jumbo in Hasselt. Maar dat is snel verleden tijd. Van de provincie Overijssel moet de boom weg van deze plek. Vlak voor kerst.",
      "rubrieken": [],
-     "link": "https://www.destentor.nl/zwolle/van-ierse-kerstshow-tot-rondvaart-met-snert-weekendtips-in-zwolle-3-6-december~a9d48f2c/",
+     "link": "https://www.destentor.nl/zwartewaterland/jumbo-in-hasselt-zet-kerstboom-langs-de-weg-dan-grijpt-de-provincie-in-lol-is-er-voor-mij-af~a063af2a/",
      "bron": "de Stentor",
-     "tijd": "12:45",
-     "sorteer": "2026-12-03T11:45:05+00:00"
+     "tijd": "19:10",
+     "sorteer": "2026-12-03T18:10:00+00:00"
     },
     {
-     "titel": "Halve Marathon Zwolle ging door het oog van de naald en wil nu naar andere datum",
-     "context": "De Halve Marathon Zwolle is volgend jaar mogelijk voor het laatst in juni. In 2025 werd het hardloopevenement afgelast vanwege de extreme weersomstandigheden. „En dit jaar zijn we door het oog van de naald gegaan.”",
+     "titel": "Zwolle wil struikelkabels verbieden, kabelgoottegels sneuvelen ondanks succes",
+     "context": "Zwolle wil het gebruik van struikelkabels op de stoep vanaf 2027 verbieden. Een proef met speciale tegels was het afgelopen jaar een succes, maar de gemeente gaat er toch niet mee verder. In plaats daarvan moeten elektrische rijders platte kabels of een mat gaan gebruiken.",
      "rubrieken": [],
-     "link": "https://www.destentor.nl/zwolle/halve-marathon-zwolle-ging-door-het-oog-van-de-naald-en-wil-nu-naar-andere-datum~a0a44cd0/",
+     "link": "https://www.destentor.nl/zwolle/zwolle-wil-struikelkabels-verbieden-kabelgoottegels-sneuvelen-ondanks-succes~aac1d133/",
      "bron": "de Stentor",
-     "tijd": "12:27",
-     "sorteer": "2026-12-03T11:27:00+00:00"
+     "tijd": "19:00",
+     "sorteer": "2026-12-03T18:00:00+00:00"
     },
     {
      "titel": "Wonen met een houdbaarheidsdatum: bijzonder woningbouwplan in Zwolle",
@@ -341,46 +332,6 @@
    "emoji": "🏛️",
    "items": [
     {
-     "titel": "Klimaat en voedsel TOT NADER ORDER UITGESTELD",
-     "bron": "Commissiedebat",
-     "kop": "Komende week",
-     "tijd": "donderdag 3/12 10:00",
-     "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2025A05314",
-     "sorteer": "2026-12-03T10:00"
-    },
-    {
-     "titel": "Begroting Volkshuisvesting en Ruimtelijke Ordening voortzettting",
-     "bron": "Plenair debat (wetgeving)",
-     "kop": "Komende week",
-     "tijd": "donderdag 3/12 10:16",
-     "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A08908",
-     "sorteer": "2026-12-03T10:16"
-    },
-    {
-     "titel": "Spoor",
-     "bron": "Commissiedebat",
-     "kop": "Komende week",
-     "tijd": "donderdag 3/12 13:00",
-     "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A05263",
-     "sorteer": "2026-12-03T13:00"
-    },
-    {
-     "titel": "Aanvang middagvergadering: STEMMINGEN (over moties ingediend bij het Tweeminutendebat Formele EU Gezondheidsraad 8)",
-     "bron": "Stemmingen",
-     "kop": "Komende week",
-     "tijd": "donderdag 3/12 14:15",
-     "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A08939",
-     "sorteer": "2026-12-03T14:15"
-    },
-    {
-     "titel": "Begroting Sociale Zaken en Werkgelegenheid voortzetting",
-     "bron": "Plenair debat (wetgeving)",
-     "kop": "Komende week",
-     "tijd": "donderdag 3/12 15:30",
-     "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A08909",
-     "sorteer": "2026-12-03T15:30"
-    },
-    {
      "titel": "Meerjarenprogramma Infrastructuur, Ruimte en Transport (MIRT)",
      "bron": "Notaoverleg",
      "kop": "Komende week",
@@ -403,6 +354,46 @@
      "tijd": "dinsdag 8/12 18:00",
      "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A04755",
      "sorteer": "2026-12-08T18:00"
+    },
+    {
+     "titel": "Spoorveiligheid en ERTMS",
+     "bron": "Commissiedebat",
+     "kop": "Komende week",
+     "tijd": "woensdag 9/12 10:00",
+     "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A05262",
+     "sorteer": "2026-12-09T10:00"
+    },
+    {
+     "titel": "Mbo, onderwijskwaliteit en studiefinanciering",
+     "bron": "Commissiedebat",
+     "kop": "Komende week",
+     "tijd": "woensdag 9/12 10:00",
+     "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A04928",
+     "sorteer": "2026-12-09T10:00"
+    },
+    {
+     "titel": "Zeden en (on)veiligheid van vrouwen",
+     "bron": "Commissiedebat",
+     "kop": "Komende week",
+     "tijd": "woensdag 9/12 10:00",
+     "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2025A03674",
+     "sorteer": "2026-12-09T10:00"
+    },
+    {
+     "titel": "Natuur",
+     "bron": "Commissiedebat",
+     "kop": "Komende week",
+     "tijd": "woensdag 9/12 14:00",
+     "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A04354",
+     "sorteer": "2026-12-09T14:00"
+    },
+    {
+     "titel": "Arbeidsmigratie",
+     "bron": "Commissiedebat",
+     "kop": "Komende week",
+     "tijd": "woensdag 9/12 14:00",
+     "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A08412",
+     "sorteer": "2026-12-09T14:00"
     }
    ]
   },
@@ -412,8 +403,17 @@
    "emoji": "⚽",
    "items": [],
    "voetbal": {
-    "bijgewerkt": "18:00",
+    "bijgewerkt": "07:00",
     "uitslagen": [
+     {
+      "thuis": "Telstar",
+      "uit": "FC Groningen",
+      "score": "",
+      "tijd": "20:00",
+      "bezig": "Scheduled",
+      "pec": false,
+      "wanneer": "vandaag 20:00"
+     },
      {
       "thuis": "ADO Den Haag",
       "uit": "FC Utrecht",
@@ -485,15 +485,6 @@
       "bezig": "",
       "pec": false,
       "wanneer": "zaterdag 21:00"
-     },
-     {
-      "thuis": "FC Groningen",
-      "uit": "Willem II",
-      "score": "1 - 1",
-      "tijd": "20:00",
-      "bezig": "",
-      "pec": false,
-      "wanneer": "vrijdag 20:00"
      }
     ],
     "stand": [
@@ -651,20 +642,12 @@
    "emoji": "🌿",
    "items": [
     {
-     "titel": "Natuurjournaal 3 december 2026",
-     "toelichting": "Dansende wintermuggen in de luwte en pestvogels pesten is niet de bedoeling.",
+     "titel": "Natuurjournaal 4 december 2026",
+     "toelichting": "Gesop op de stam en geslijm op de grond.",
      "bron": "Nature Today",
      "tijd": "06:45",
-     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36134",
-     "sorteer": "2026-12-03T05:45:00+00:00"
-    },
-    {
-     "titel": "Verdwenen uit Nederland: de rode vuurvlinder",
-     "toelichting": "Vijftien soorten dagvlinders zijn de afgelopen eeuw verdwenen uit Nederland. We zullen de komende tijd regelmatig een van deze soorten onder de loep nemen. Hoe was het vroeger? Waar kwam de vlinder voor? Hoe verdween dez",
-     "bron": "Nature Today",
-     "tijd": "07:00",
-     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36127",
-     "sorteer": "2026-12-03T06:00:00+00:00"
+     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36135",
+     "sorteer": "2026-12-04T05:45:00+00:00"
     },
     {
      "titel": "Nuttige tiende EUROBATS Meeting of the Parties in Malta",
@@ -675,18 +658,19 @@
      "sorteer": "2026-12-03T11:00:00+00:00"
     },
     {
+     "titel": "Europees Parlement zet bescherming van vogels en natuur onder druk",
+     "toelichting": "Ruim 1,25 miljoen Europeanen spraken zich onlangs uit voor het behoud van sterke natuurwetten. Toch heeft het Europees Parlement afgelopen 25 november ingestemd met voorstellen die de bescherming van vogels, andere diere",
+     "bron": "Nature Today",
+     "tijd": "07:00",
+     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36128",
+     "sorteer": "2026-12-04T06:00:00+00:00"
+    },
+    {
      "titel": "Samen eten en rusten, toch een eigen ritme: de lichaamsklok van wilde apen loopt niet gelijk",
      "toelichting": "Wanneer is een wilde aap op zijn warmst? Dat verschilt per dag, en het weer speelt mee. Schrijf je in voor de nieuwsbrief! Ook elke dag vers het laatste wetenschapsnieuws in je inbox? Of elke week? Schrijf je hier in voo",
      "bron": "Scientias",
      "tijd": "11:00",
      "link": "https://scientias.nl/samen-eten-en-rusten-toch-een-eigen-ritme-de-lichaamsklok-van-wilde-apen-loopt-niet-gelijk/"
-    },
-    {
-     "titel": "DNA-verbinding ontstaat ook zonder leven, zo blijkt uit gruis van planetoïde Bennu",
-     "toelichting": "In gruis van planetoïde Bennu zitten moleculen waarin fosfaat aan koolstof vastzit. Het is het eerste bewijs dat die verbinding, die onmisbaar is voor DNA en voor de energie van elke cel, in de natuur ook zonder leven on",
-     "bron": "Scientias",
-     "tijd": "19:03",
-     "link": "https://scientias.nl/bennu-gruis-fosfoesters-fosfaat-zonder-leven/"
     }
    ]
   },
@@ -696,41 +680,41 @@
    "emoji": "🌤️",
    "items": [],
    "weer": {
-    "nu": 7.7,
-    "gevoel": 5.9,
+    "nu": 5.8,
+    "gevoel": 3.8,
     "wind": "O 2",
     "station": "Heino",
-    "bericht": "Het blijft de komende tijd vaak grijs en rustig decemberweer. Vanavond neemt de kans op mist in het noordoosten van het land toe. In het weekend wordt het langzaam nog iets kVanavond is het bewolkt enkomen vooral in het noordoosten van het land gebieden met mist voor.Vannacht is het in het hele noorden en oosten van het land mistig.",
-    "vandaag": "Vanavond neemt de kans op mist in het noordoosten van het land toe. Vannacht is het in het hele noorden en oosten van het land mistig.",
-    "temperatuur": "Bij een zwakke tot matige oostelijke wind dalen de temperaturen tot rond -1 graad in Groningen en rond 7 graden in het zuidwesten van het land.",
+    "bericht": "Een oostelijke wind voert vandaag lucht aan waarin wolkenvelden en gebieden met mist voorkomen. De grootste kans op mist is er in het noorden, het zuidoosten maakt de grootste kans op zonneschijn. Vanochtend is het op veel plaatsen bewolkt en in het zuidwesten en noorden regionaal mistig.",
+    "vandaag": "Een oostelijke wind voert vandaag lucht aan waarin wolkenvelden en gebieden met mist voorkomen. Vanochtend is het op veel plaatsen bewolkt en in het zuidwesten en noorden regionaal mistig.",
+    "temperatuur": "De oostelijke tot noordoostelijke wind is zwak tot matig en de temperaturen liggen aan het einde van de ochtend tussen 2 graden in Groningen en 8 graden in Limburg.",
     "zwolle": {
-     "zin": "Voor Zwolle zelf: motregen, 7 tot 8 graden, 75% kans op neerslag, wind uit het oosten, kracht 3.",
-     "max": 8,
-     "min": 7,
-     "regenkans": 75,
-     "omschrijving": "motregen"
+     "zin": "Voor Zwolle zelf: 4 tot 7 graden, droog, wind uit het oosten, kracht 2.",
+     "max": 7,
+     "min": 4,
+     "regenkans": 1,
+     "omschrijving": "mistig"
     },
-    "vooruit": "Rustig en overwegend droog winterweer met overdag af en toe zon, in de nacht en ochtend kans op (dichte) mist en vaak lichte vorst. Aan het einde van de periode toenemende kans op regen.",
-    "omslag": "Vanaf morgen droog: de regenkans zakt van 100% naar 0%.",
-    "min": "6",
-    "max": "8",
-    "regenkans": 100,
+    "vooruit": "Eerst rustig en bewolkt met vooral maandag mist. In de loop van de week toenemende kans op regen. De temperatuur ligt rond het langjarig gemiddelde, de kans op vorst in de nacht is klein.",
+    "omslag": null,
+    "min": "5",
+    "max": "7",
+    "regenkans": 0,
     "zonkans": 0,
-    "omschrijving": "Zwaar bewolkt en regen",
+    "omschrijving": "Zwaar bewolkt",
     "morgen": {
      "omschrijving": "Zwaar bewolkt",
-     "min": "4",
+     "min": "3",
      "max": "6",
-     "regenkans": 0
+     "regenkans": 20
     }
    }
   }
  ],
  "status": {
-  "ronde": "Avondbriefing",
-  "opgehaald": "18:00",
-  "blokken": 8,
-  "berichten": 38,
+  "ronde": "Ochtendbriefing",
+  "opgehaald": "07:00",
+  "blokken": 7,
+  "berichten": 36,
   "problemen": []
  }
 }
