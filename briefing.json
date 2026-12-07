@@ -1,6 +1,6 @@
 {
- "naam": "Avondbriefing",
- "datum": "2026-12-06",
+ "naam": "Ochtendbriefing",
+ "datum": "2026-12-07",
  "blokken": [
   {
    "id": "duiding",
@@ -9,45 +9,70 @@
    "items": [],
    "duiding": [
     {
-     "titel": "Oekraïne, het front en de wapenstilstand",
-     "tekst": "De NOS meldt dat Rusland Oekraïne steeds zwaarder bombardeert en dat er elke maand meer burgerdoden vallen. Toch winnen de Oekraïners volgens de NOS terrein aan het front. De Volkskrant schrijft dat de Amerikaanse geheime dienst denkt dat Poetin pas in het voorjaar overweegt de oorlog te beëindigen.",
+     "titel": "Nieuwe regels voor politieke partijen",
+     "tekst": "Vandaag om 14.00 uur bespreken Kamerleden de regels voor het geld en de openheid van politieke partijen (25). De NOS noemt het de eerste Nederlandse wet voor politieke partijen. Het kabinet wil daarin ook een mogelijk partijverbod opnemen, en tegenstanders vinden zo'n verbod ondemocratisch (12).",
      "verwijzingen": [
       {
-       "titel": "Russische bombardementen intensiveren maar aan de frontlinie winnen de Oekraïners",
-       "link": "https://nos.nl/l/2642504",
-       "bron": "NOS",
-       "tijd": "06:45"
+       "titel": "Een 'ondemocratisch' partijverbod om de democratie te beschermen?",
+       "link": "https://nos.nl/l/2642576",
+       "bron": "NOS politiek",
+       "tijd": "16:00"
       },
       {
-       "titel": "Geheime dienst VS: Poetin overweegt pas in voorjaar einde oorlog in Oekraïne",
-       "link": "https://www.volkskrant.nl/buitenland/geheime-dienst-vs-poetin-overweegt-pas-in-voorjaar-einde-oorlog-in-oekraine~b1338fef6/",
-       "bron": "de Volkskrant",
-       "tijd": "05:55"
+       "titel": "Regels betreffende de financiering van politieke partijen en transparantieregels met betrekking tot hun interne…",
+       "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A07549",
+       "bron": "Wetgevingsoverleg",
+       "tijd": "maandag 7/12 14:00"
       }
      ],
      "geschreven": "07:00"
     },
     {
-     "titel": "Vluchtelingen bij aankomst en opvang",
-     "tekst": "Twee berichten gaan over vluchtelingen in Nederland. Bij Breskens moesten mensen op een rubberboot urenlang wachten op de marechaussee, meldt de Volkskrant. In het asielzoekerscentrum in Maasbree brandde een chalet af. Zo'n honderd bewoners werden tijdelijk elders opgevangen en er vielen geen gewonden.",
+     "titel": "Waterstofbrand legt Maasvlakte stil",
+     "tekst": "Op de Maasvlakte brandt het door een lek in een waterstofleiding. Het gebied is afgesloten en er zijn geen slachtoffers (8). De Volkskrant spreekt van een onzichtbare brand en grote verkeershinder (13). Bedrijven moeten er volgens de veiligheidsregio rekening mee houden dat ze vandaag lang onbereikbaar zijn (8).",
      "verwijzingen": [
       {
-       "titel": "Brand in asielopvang in Maasbree, zo'n 100 bewoners geëvacueerd",
-       "link": "https://nos.nl/l/2642498",
+       "titel": "Maasvlakte dicht om lastige brand in waterstofleiding, nog urenlang overlast",
+       "link": "https://nos.nl/l/2642655",
        "bron": "NOS",
-       "tijd": "00:25"
+       "tijd": "03:37"
       },
       {
-       "titel": "Vluchtelingen op rubberboot bij Breskens moesten urenlang wachten op marechaussee",
-       "link": "https://www.volkskrant.nl/binnenland/vluchtelingen-op-rubberboot-bij-breskens-moesten-urenlang-wachten-op-marechaussee~b51f9c3b/",
+       "titel": "Maasvlakte volledig afgesloten vanwege onzichtbare waterstofbrand, grote verkeershinder verwacht",
+       "link": "https://www.volkskrant.nl/binnenland/maasvlakte-volledig-afgesloten-vanwege-onzichtbare-waterstofbrand-grote-verkeershinder-verwacht~bb2d7af60/",
        "bron": "de Volkskrant",
+       "tijd": "05:58"
+      }
+     ],
+     "geschreven": "07:00"
+    },
+    {
+     "titel": "Drukte op de weg naar Zwolle",
+     "tekst": "De ochtendspits begint met code geel voor dichte mist (15). Vanaf vanavond werken ze vijf nachten op 23 plekken aan de A28 tussen Amersfoort en Zwolle (16). In Den Haag praat de Kamer vandaag over het meerjarenplan voor wegen, ruimte en vervoer (24).",
+     "verwijzingen": [
+      {
+       "titel": "Dichte mist: code geel tot en met ochtendspits",
+       "link": "https://www.destentor.nl/zwolle/dichte-mist-code-geel-tot-en-met-ochtendspits~a4d683cc/",
+       "bron": "de Stentor",
        "tijd": "06:00"
+      },
+      {
+       "titel": "A28 tussen Amersfoort en Zwolle op meerdere plekken op de schop: dit ga jij ervan merken",
+       "link": "https://www.destentor.nl/harderwijk/a28-tussen-amersfoort-en-zwolle-op-meerdere-plekken-op-de-schop-dit-ga-jij-ervan-merken~a92b4737e/",
+       "bron": "de Stentor",
+       "tijd": "21:00"
+      },
+      {
+       "titel": "Meerjarenprogramma Infrastructuur, Ruimte en Transport (MIRT)",
+       "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A02983",
+       "bron": "Notaoverleg",
+       "tijd": "maandag 7/12 10:00"
       }
      ],
      "geschreven": "07:00"
     }
    ],
-   "aantal": 2
+   "aantal": 3
   },
   {
    "id": "internationaal",
@@ -55,76 +80,67 @@
    "emoji": "🌍",
    "items": [
     {
-     "titel": "Nederlands cruiseschip vastgelopen op zandbank in Brazilië",
-     "context": "Een Nederlands cruiseschip is gestrand op een zandbank in de Braziliaanse Amazone. Er is al geprobeerd om het schip met sleepboten los te krijgen, maar die pogingen zijn mislukt. Het schip ligt in een rivierdelta, waar het vanaf de Atlantische Oceaan in is gevaren. Eén van de passagiers van de Volendam schrijft op X dat ruim 1700 passagiers aan boord zijn. Het cruiseschip van Holland America Line ",
+     "titel": "Bij Straat van Hormuz neergestorte Amerikaanse F-16 werd geraakt door eigen vuur",
+     "context": "De Amerikaanse F-16 die twee dagen geleden neerstortte in het Midden-Oosten, is neergeschoten door een ander Amerikaans gevechtsvliegtuig. Dat blijkt uit voorlopig onderzoek, meldt het Amerikaanse leger. Het leger spreekt van incorrect targeting , het verkeerde doel kiezen. De piloot kon zich met zijn schietstoel redden. Hij werd voor de kust van Oman opgepikt uit zee door een zeedrone en daarna o",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2642600",
+     "link": "https://nos.nl/l/2642651",
      "bron": "NOS",
-     "tijd": "17:22",
-     "sorteer": "2026-12-06T17:22:32+01:00"
+     "tijd": "22:57",
+     "sorteer": "2026-12-06T22:57:13+01:00"
     },
     {
-     "titel": "Twee vrouwen strijden om toppositie VN, maar het kan ook nog zomaar iemand anders worden",
-     "context": "Het kiezen van de nieuwe secretaris-generaal van de VN verloopt zacht gezegd nogal moeizaam. Er zijn al tien stemrondes geweest. Misschien komen ze er morgen wel uit. Dan is de elfde stemronde: een record. De tijd dringt, want op 1 januari stopt secretaris-generaal António Guterres ermee. Dan heeft de Portugees er twee termijnen opzitten. Waarom is het zo moeilijk om een opvolger te vinden? Formee",
+     "titel": "Eisenkot heeft Israëlisch minderheidskabinet rond, einde premierschap Netanyahu dichtbij",
+     "context": "In Israël heeft formateur Eisenkot vlak voor het aflopen van zijn mandaat aan president Herzog gemeld dat hij erin is geslaagd een regering te vormen. Hij wil leiding gaan geven aan een minderheidskabinet. Daarmee komt het einde van het premierschap van Netanyahu dichtbij. Eisenkot liet Herzog weten dat hij zijn regering ter goedkeuring aan de Knesset zal voorleggen. De voorzitter van het parlemen",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2642594",
+     "link": "https://nos.nl/l/2642642",
      "bron": "NOS",
-     "tijd": "16:57",
-     "sorteer": "2026-12-06T16:57:48+01:00"
+     "tijd": "21:02",
+     "sorteer": "2026-12-06T21:02:52+01:00"
     },
     {
-     "titel": "Hevige regenval overvalt Azoren, 'meegesleurde auto's vormen dammen'",
-     "context": "Op het Portugese eiland São Miguel zijn zeker 18 mensen gewond geraakt door overstromingen na hevige regenval, schrijven lokale media . Bijna honderd mensen moesten hun huis verlaten. São Miguel is het grootste en dichtstbevolkte eiland van de Azoren, een Portugese eilandengroep in de Atlantische Oceaan. Er wonen ongeveer 140.000 mensen. De gemeente Lagoa is het zwaarst getroffen, ongeveer 90 mens",
+     "titel": "Vrouw ontsnapt uit Belgische gevangenis door wisseltruc met dochter",
+     "context": "Een vrouwelijke gevangene is vanmiddag op slinkse wijze ontsnapt uit de gevangenis in Haren, een wijk in het noorden van Brussel. Tijdens het bezoekuur nam haar 15-jarige dochter haar plek in en kon de vrouw naar buiten lopen. Buiten stond haar vriend haar met zijn auto op te wachten en gingen de twee er samen vandoor, schrijven Vlaamse media. Er is een grote zoekactie op touw gezet. De minderjari",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2642586",
+     "link": "https://nos.nl/l/2642638",
      "bron": "NOS",
-     "tijd": "16:32",
-     "sorteer": "2026-12-06T16:32:18+01:00"
+     "tijd": "20:35",
+     "sorteer": "2026-12-06T20:35:36+01:00"
     },
     {
-     "titel": "6/12 in Nieuwsuur: Vervangt Eisenkot Netanyahu? • De eerste AfD-premier • Filmhit Fjord",
-     "context": "Eisenkot dicht bij nieuwe Israëlische regering Gadi Eisenkot is dicht bij de opvolging van Benjamin Netanyahu als premier van Israël. Mogelijk komt de leider van de Yashar-partij vandaag al met nieuws over de vorming van een regering. Het zou betekenen dat Netanyahu, die sinds 2022 premier is, moet wijken. De leider van de Likud-partij vecht voor zijn politieke leven. Wat zou het betekenen als Isr",
+     "titel": "Met iPhones op hun voorhoofd maken Indiase fabrieksarbeiders hun eigen werk overbodig",
+     "context": "\"Robotica startup uit San Francisco, met een waarde van 150 miljoen dollar, zoekt een Indiaas team voor het verzamelen van data.\" De 21-jarige Iqbal Mohammad, uit Bangalore in India, zag meteen een kans toen deze tekst op zijn LinkedIn-profiel verscheen. Minder dan een jaar later verzamelen honderden arbeiders in verschillende fabrieken in de stad data voor hem. Dat doen ze door tijdens hun werk m",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2642577",
+     "link": "https://nos.nl/l/2642624",
      "bron": "NOS",
-     "tijd": "16:06",
-     "sorteer": "2026-12-06T16:06:59+01:00"
+     "tijd": "19:02",
+     "sorteer": "2026-12-06T19:02:25+01:00"
     },
     {
-     "titel": "Twee journalisten bij executie Fort Hood-schutter: 'hij kon geen laatste woorden spreken'",
-     "context": "De Amerikaanse pers was massaal uitgerukt, maar slechts twee journalisten mochten bij de executie van Nidal Hasan zijn. Op de Texaanse legerbasis Fort Hood waren Phil Stewart van persbureau Reuters en Lucas Tomlinson van Fox News er getuige van hoe Hasan door een vuurpeloton werd gedood. Achteraf deelden zij een ooggetuigenverslag. De twee werden naar een speciale ruimte geleid, van waaruit ze de ",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2642575",
-     "bron": "NOS",
-     "tijd": "15:58",
-     "sorteer": "2026-12-06T15:58:50+01:00"
-    },
-    {
-     "titel": "Zestien doden bij bloedige gijzeling bij Pakistaanse goudmijn door separatisten",
+     "titel": "Toen de Amerikanen Europa dwongen tot exportbeperkingen",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/zestien-doden-bij-bloedige-gijzeling-bij-pakistaanse-goudmijn-door-separatisten~b086af7e1/",
+     "link": "https://www.volkskrant.nl/buitenland/toen-de-amerikanen-europa-dwongen-tot-exportbeperkingen~b4b46690/",
      "bron": "de Volkskrant",
-     "tijd": "17:31",
-     "sorteer": "2026-12-06T16:31:31+00:00"
+     "tijd": "05:00",
+     "sorteer": "2026-12-07T04:00:36+00:00"
     },
     {
-     "titel": "Zelensky roept VS op tot andere aanpak Rusland: ‘Geen zachte maatregelen meer’",
+     "titel": "Erdogans droom van een vrome generatie loopt vast: nog maar 8 procent kiest islamitisch onderwijs",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/zelensky-roept-vs-op-tot-andere-aanpak-rusland-geen-zachte-maatregelen-meer~b1338fef6/",
+     "link": "https://www.volkskrant.nl/buitenland/erdogans-droom-van-een-vrome-generatie-loopt-vast-nog-maar-8-procent-kiest-islamitisch-onderwijs~b74730f4/",
      "bron": "de Volkskrant",
-     "tijd": "16:15",
-     "sorteer": "2026-12-06T15:15:00+00:00"
+     "tijd": "05:00",
+     "sorteer": "2026-12-07T04:00:33+00:00"
     },
     {
-     "titel": "In het Senegalese vissersdorp Bargny varen migranten nog steeds uit naar de Canarische Eilanden – ondanks de honderden doden",
+     "titel": "Makers van Gaza-docu Naza: ‘Onze grootste angst was dat de film genegeerd zou worden’",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.trouw.nl/buitenland/in-het-senegalese-vissersdorp-bargny-varen-migranten-nog-steeds-uit-naar-de-canarische-eilanden-ondanks-de-honderden-doden~b7fafa17/",
+     "link": "https://www.trouw.nl/buitenland/makers-van-gaza-docu-naza-onze-grootste-angst-was-dat-de-film-genegeerd-zou-worden~bf0ee8af/",
      "bron": "Trouw",
-     "tijd": "14:57",
-     "sorteer": "2026-12-06T13:57:22+00:00"
+     "tijd": "22:00",
+     "sorteer": "2026-12-06T21:00:19+00:00"
     }
    ]
   },
@@ -134,58 +150,67 @@
    "emoji": "🇳🇱",
    "items": [
     {
+     "titel": "Maasvlakte dicht om lastige brand in waterstofleiding, nog urenlang overlast",
+     "context": "Op de Maasvlakte in Rotterdam is brand ontstaan door een lek in een waterstofleiding. De directe omgeving van het gebied is afgesloten en de hulpdiensten zijn in groten getale aanwezig. Er zijn geen slachtoffers. Op last van de brandweer mag voorlopig niemand de Maasvlakte in. Bedrijven moeten volgens de veiligheidsregio rekening houden met de mogelijkheid dat ze vandaag lange tijd niet bereikbaar",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2642655",
+     "bron": "NOS",
+     "tijd": "03:37",
+     "sorteer": "2026-12-07T03:37:32+01:00"
+    },
+    {
+     "titel": "500 tips binnengekomen in cold case over vermoorde Antoinette Bont",
+     "context": "Sinds de politie en het OM een week geleden extra aandacht vroegen voor de decennia oude moord op Antoinette Bont, zijn er 500 tips binnengekomen. Dat zegt Martin Sitalsing, politiechef van Noord-Nederland, in de talkshow Pauw & De Wit . \"Dat is echt wel fors\", zegt Sitalsing over het aantal tips in de cold case. \"Er zitten concrete namen bij, daar zitten aanwijzingen bij. De meeste dingen die we ",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2642654",
+     "bron": "NOS",
+     "tijd": "00:51",
+     "sorteer": "2026-12-07T00:51:55+01:00"
+    },
+    {
+     "titel": "Drie gewonden bij steekincident bij azc in Dronten",
+     "context": "Bij een steekincident in het azc in Dronten zijn drie personen gewond geraakt. Volgens de politie zijn hun verwondingen niet levensbedreigend. Een verdachte is aangehouden. Over de identiteit van de betrokkenen en de omstandigheden van het incident heeft de politie niets bekendgemaakt. De politie onderzoekt de toedracht van het steekincident.",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2642643",
+     "bron": "NOS",
+     "tijd": "21:30",
+     "sorteer": "2026-12-06T21:30:51+01:00"
+    },
+    {
+     "titel": "Jetten bij COC: 'Als eerste homoseksuele premier voel ik een persoonlijke opdracht'",
+     "context": "Bij de viering van het 80-jarig jubileum van het COC hebben de Amsterdamse burgemeester Femke Halsema en premier Rob Jetten hun zorgen uitgesproken over de toenemende homohaat . Bij het COC-jubileum in de Nieuwe Kerk in Amsterdam zei Jetten geschrokken te zijn door de cijfers die afgelopen maanden naar buiten kwamen. \"De acceptatie van lhbtiq-personen loopt terug. Jullie en ik, wij ervaren dat ied",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2642633",
+     "bron": "NOS",
+     "tijd": "20:17",
+     "sorteer": "2026-12-06T20:17:56+01:00"
+    },
+    {
      "titel": "Een 'ondemocratisch' partijverbod om de democratie te beschermen?",
      "context": "Om de democratie te beschermen, zijn soms verregaande middelen nodig. Met die gedachte wil het kabinet een mogelijk verbod op politieke partijen in de wet opnemen. Maar tegenstanders vinden zo'n verbod ondemocratisch. Morgen debatteert de Tweede Kamer over de eerste Nederlandse wet voor politieke partijen. De verwachting is dat het tot een stevige discussie zal leiden. Nu al kan een partij verbode",
      "rubrieken": [],
      "link": "https://nos.nl/l/2642576",
-     "bron": "NOS",
+     "bron": "NOS politiek",
      "tijd": "16:00",
      "sorteer": "2026-12-06T16:00:02+01:00"
     },
     {
-     "titel": "18-jarige voetganger overleden door aanrijding met trein bij station Nijkerk",
-     "context": "Een voetganger is gisteravond om het leven gekomen door een aanrijding met een trein bij station Nijkerk. Het gaat om een 18-jarige man uit Nijkerkerveen. Rond 23.15 uur kreeg de politie een melding van een ernstig ongeval bij het Willem-Alexanderplein. Bij een bewaakte overweg van het station ging het mis toen de man werd geraakt door een passerende trein. \"Het is heel tragisch wat er is gebeurd\"",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2642547",
-     "bron": "NOS",
-     "tijd": "12:28",
-     "sorteer": "2026-12-06T12:28:20+01:00"
-    },
-    {
-     "titel": "Wie zijn de gemaskerde mannen die op de stoep stonden bij Jan G. in Overasselt?",
-     "context": "Meer dan veertig verdachten zijn inmiddels aangehouden voor betrokkenheid bij het geweld in Overasselt, afgelopen najaar. Nog steeds worden er mensen gezocht , bleek afgelopen week. Dinsdag start de rechtszaak tegen de groep die het huis van drugscrimineel Jan G. belaagde, daar een beveiliger doodschoot en het vuur opende op de politie. Allemaal worden zij verdacht van onder andere moord en poging",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2642532",
-     "bron": "NOS",
-     "tijd": "10:04",
-     "sorteer": "2026-12-06T10:04:56+01:00"
-    },
-    {
-     "titel": "Illegale rave in tunnel bij Rosmalen loopt uit op steekpartij, een gewonde",
-     "context": "Een illegale rave in een tunnel bij Rosmalen onder de A59 is vannacht uitgelopen op een steekpartij. Daarbij is een persoon gewond geraakt. Het gaat om een 47-jarige man uit Rosmalen, meldt de politie . Hij raakte gewond aan zijn hals en is naar het ziekenhuis gebracht. De politie heeft twee mensen aangehouden vanwege betrokkenheid bij het steekincident. Een van hen is een man van eveneens 47 jaar",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2642522",
-     "bron": "NOS",
-     "tijd": "09:18",
-     "sorteer": "2026-12-06T09:18:47+01:00"
-    },
-    {
-     "titel": "In Baarle-Hertog lijkt niemand bang voor vuurwerkcontroles – ‘Haha, geloven ze het zelf?’",
+     "titel": "Maasvlakte volledig afgesloten vanwege onzichtbare waterstofbrand, grote verkeershinder verwacht",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/binnenland/in-baarle-hertog-lijkt-niemand-bang-voor-vuurwerkcontroles-haha-geloven-ze-het-zelf~b0a50dfe/",
+     "link": "https://www.volkskrant.nl/binnenland/maasvlakte-volledig-afgesloten-vanwege-onzichtbare-waterstofbrand-grote-verkeershinder-verwacht~bb2d7af60/",
      "bron": "de Volkskrant",
-     "tijd": "12:27",
-     "sorteer": "2026-12-06T11:27:00+00:00"
+     "tijd": "05:58",
+     "sorteer": "2026-12-07T04:58:00+00:00"
     },
     {
-     "titel": "Natuurorganisaties doen aangifte tegen Defensie vanwege grote natuurbrand ’t Harde",
+     "titel": "Toen de Amerikanen Europa dwongen tot exportbeperkingen",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/binnenland/natuurorganisaties-doen-aangifte-tegen-defensie-vanwege-grote-natuurbrand-t-harde~bd8695c3/",
+     "link": "https://www.volkskrant.nl/buitenland/toen-de-amerikanen-europa-dwongen-tot-exportbeperkingen~b4b46690/",
      "bron": "de Volkskrant",
-     "tijd": "10:24",
-     "sorteer": "2026-12-06T09:24:00+00:00"
+     "tijd": "05:00",
+     "sorteer": "2026-12-07T04:00:36+00:00"
     }
    ]
   },
@@ -195,49 +220,75 @@
    "emoji": "📍",
    "items": [
     {
-     "titel": "65 parkeerplekken rond Peperbus verdwijnen, nu parkeren veel kerkgangers hun auto al op de stoep",
-     "context": "Minder blik, meer bomen. Rond de Peperbus in Zwolle maakt de auto plaats voor groen, wandelaars en fietsers. Rondjes rijden om de toren is straks voorbij. Maar hoe komen oudere kerkgangers dan nog bij de dienst? Nu staan er op zondag al veel auto’s op de stoep geparkeerd.",
+     "titel": "Dichte mist: code geel tot en met ochtendspits",
+     "context": "Het KNMI heeft een weerwaarschuwing afgegeven vanwege dichte mist. In de noordelijke helft van Nederland geldt deze ochtendspits code geel.",
      "rubrieken": [],
-     "link": "https://www.destentor.nl/zwolle/65-parkeerplekken-rond-peperbus-verdwijnen-nu-parkeren-veel-kerkgangers-hun-auto-al-op-de-stoep~ad67718c/",
+     "link": "https://www.destentor.nl/zwolle/dichte-mist-code-geel-tot-en-met-ochtendspits~a4d683cc/",
      "bron": "de Stentor",
-     "tijd": "16:00",
-     "sorteer": "2026-12-06T15:00:00+00:00"
+     "tijd": "06:00",
+     "sorteer": "2026-12-07T05:00:00+00:00"
     },
     {
-     "titel": "Weekoverzicht: Thérèse Boer op tv en nieuwe oliebollenkraam in Zwolle",
-     "context": "Drukke week gehad en het nieuws gemist? In dit overzicht zie je welke verhalen je echt even moet lezen.",
+     "titel": "A28 tussen Amersfoort en Zwolle op meerdere plekken op de schop: dit ga jij ervan merken",
+     "context": "Vijf nachten werk, op 23 plekken en bijna 4000 meter nieuw asfalt. Delen van de A28 tussen Amersfoort en Zwolle gaan op de schop. Dit is wat jij er vanaf vanavond van gaat merken.",
      "rubrieken": [],
-     "link": "https://www.destentor.nl/zwolle/weekoverzicht-therese-boer-op-tv-en-nieuwe-oliebollenkraam-in-zwolle~aa1fe73e/",
+     "link": "https://www.destentor.nl/harderwijk/a28-tussen-amersfoort-en-zwolle-op-meerdere-plekken-op-de-schop-dit-ga-jij-ervan-merken~a92b4737e/",
      "bron": "de Stentor",
-     "tijd": "14:30",
-     "sorteer": "2026-12-06T13:30:18+00:00"
+     "tijd": "21:00",
+     "sorteer": "2026-12-06T20:00:00+00:00"
     },
     {
-     "titel": "Met dit PEC Zwolle kun je twee kanten op: ‘We mogen trots zijn op die ontwikkeling’",
-     "context": "Er zijn cijfers die flink in het voordeel van PEC Zwolle spreken. Na de 0-0 tegen Fortuna Sittard is het al zeven competitieduels ongeslagen, terwijl het aantal tegendoelpunten flink afneemt. Maar wat moet je zeggen over het aanvallen?",
+     "titel": "Martijn scoorde nog nooit, tot de keeper van USV bij een corner mee naar voren ging: ‘Mijn dag kan niet meer stuk’",
+     "context": "USV-doelman Martijn Scheper had zich geen mooier weekend kunnen wensen. In de allerlaatste minuut kopte hij tegen Wacker de 4-4 binnen, sleepte daarmee alsnog een punt uit het vuur en kroonde zich tot de held van de dag.",
      "rubrieken": [],
-     "link": "https://www.destentor.nl/pec-zwolle/met-dit-pec-zwolle-kun-je-twee-kanten-op-we-mogen-trots-zijn-op-die-ontwikkeling~a920434eb/",
+     "link": "https://www.destentor.nl/amateurvoetbal/martijn-scoorde-nog-nooit-tot-de-keeper-van-usv-bij-een-corner-mee-naar-voren-ging-mijn-dag-kan-niet-meer-stuk~a7b90af2/",
      "bron": "de Stentor",
-     "tijd": "12:38",
-     "sorteer": "2026-12-06T11:38:00+00:00"
+     "tijd": "20:30",
+     "sorteer": "2026-12-06T19:30:24+00:00"
     },
     {
-     "titel": "Torenhoge schuld voor Zwols bedrijf dat slim de afvalberg wilde aanpakken",
-     "context": "Een kennisinstituut dat bedrijven hielp verduurzamen, ging zelf ten onder toen klanten kozen voor goedkoper plastic. Nu het Zwolse Polymer Science Park failliet is, loopt de schuld op tot bijna 710.000 euro.",
+     "titel": "Faizon Fields, nieuw bij Hammers, is wel benieuwd naar Kerstmis in Zwolle",
+     "context": "Landstede Hammers heeft een nieuwe center: Faizon Fields. Amper tien dagen in Nederland, maar nu al is de 24-jarige Amerikaan populair bij de Zwolse fans.",
      "rubrieken": [],
-     "link": "https://www.destentor.nl/zwolle/torenhoge-schuld-voor-zwols-bedrijf-dat-slim-de-afvalberg-wilde-aanpakken~a9898e60/",
+     "link": "https://www.destentor.nl/regiosport/faizon-fields-nieuw-bij-hammers-is-wel-benieuwd-naar-kerstmis-in-zwolle~a13f8579/",
      "bron": "de Stentor",
-     "tijd": "10:10",
-     "sorteer": "2026-12-06T09:10:00+00:00"
+     "tijd": "20:20",
+     "sorteer": "2026-12-06T19:20:18+00:00"
     },
     {
-     "titel": "Handige info: op deze datum zijn de verkiezingen voor de Provinciale Staten",
-     "context": "Misschien lees je dit nu voor het eerst, maar binnenkort gaan we weer naar de stembus in Zwolle. Over een paar maanden zijn de Provinciale Statenverkiezingen. We stemmen dan ook meteen voor het waterschap.",
+     "titel": "Verkeershufter (18) reed 84 kilometer per uur te hard in Zwolle en is nu zijn rijbewijs kwijt",
+     "context": "Een beginnend bestuurder van 18 jaar uit Zwolle is voorlopig zijn rijbewijs kwijt. Volgens de verkeerspolitie reed hij afgelopen week 84 kilometer per uur te hard over de Middelweg in zijn woonplaats.",
      "rubrieken": [],
-     "link": "https://www.destentor.nl/zwolle/datum-provinciale-staten-verkiezingen-overijssel~a37649567/",
+     "link": "https://www.destentor.nl/zwolle/verkeershufter-18-reed-84-kilometer-per-uur-te-hard-in-zwolle-en-is-nu-zijn-rijbewijs-kwijt~aa917018/",
      "bron": "de Stentor",
-     "tijd": "10:00",
-     "sorteer": "2026-12-06T09:00:15+00:00"
+     "tijd": "20:16",
+     "sorteer": "2026-12-06T19:16:00+00:00"
+    },
+    {
+     "titel": "Aanrijding op Ceintuurbaan",
+     "context": "Rond middernacht zijn twee auto’s met elkaar in botsing gekomen op de Ceintuurbaan in Zwolle. Het ongeval gebeurde ter hoogte van de Meppelerstraatweg. Een witte ... Lees meer",
+     "rubrieken": [
+      "112",
+      "Zwolle"
+     ],
+     "link": "https://1zwolle.nl/nieuws/218967/aanrijding-op-ceintuurbaan.html",
+     "bron": "Weblog Zwolle",
+     "tijd": "00:46",
+     "sorteer": "2026-12-06T23:46:12+00:00"
+    },
+    {
+     "titel": "SP stelt vragen over huisvesting slachtoffers huiselijk geweld",
+     "context": "Kunnen slachtoffers van huiselijk geweld die in een opvang verblijven in Zwolle gebruikmaken van de zogenoemde wal-en-schipregeling om sneller aan een eigen woning te komen? ... Lees meer",
+     "rubrieken": [
+      "Algemeen",
+      "huiselijk geweld",
+      "huisvesting",
+      "Zwolle"
+     ],
+     "link": "https://1zwolle.nl/nieuws/218830/sp-stelt-vragen-over-huisvesting-slachtoffers-huiselijk-geweld.html",
+     "bron": "Weblog Zwolle",
+     "tijd": "19:37",
+     "sorteer": "2026-12-06T18:37:00+00:00"
     },
     {
      "titel": "De Oversteek #5: ‘De eerste slag op de Atlantische Oceaan!’",
@@ -267,37 +318,6 @@
      "bron": "Weblog Zwolle",
      "tijd": "16:45",
      "sorteer": "2026-12-06T15:45:09+00:00"
-    },
-    {
-     "titel": "Foute kerstliedjes en Gegoriaanse gezangen in Dominicanenkerk",
-     "context": "De Dominicanenkerk in Zwolle staat in december in het teken van kerstmuziek, samenzang en vieringen. Bezoekers kunnen onder meer meezingen met het Popup Choir, luisteren ... Lees meer",
-     "rubrieken": [
-      "Algemeen",
-      "Cultuur",
-      "Dominicanenkerk",
-      "Gregoriaans",
-      "Kerstvieringen",
-      "Zwolle"
-     ],
-     "link": "https://1zwolle.nl/nieuws/218744/foute-kerstliedjes-en-gegoriaanse-gezangen-in-dominicanenkerk.html",
-     "bron": "Weblog Zwolle",
-     "tijd": "15:04",
-     "sorteer": "2026-12-06T14:04:26+00:00"
-    },
-    {
-     "titel": "Radio2-dj’s bezoeken Top2000-minicafé in Kampen",
-     "context": "Middenin de Kamper woonwijk Brunnepe is sinds kort een achtertuintje omgetoverd tot een Top2000-minicafé. Het is het werk van bewoner én Top2000-fan Ricardo. Het kwam ... Lees meer",
-     "rubrieken": [
-      "Algemeen",
-      "Brunnepe",
-      "Kampen",
-      "Muziek",
-      "Top2000"
-     ],
-     "link": "https://1zwolle.nl/nieuws/218901/radio2-djs-bezoeken-top2000-minicafe-in-kampen.html",
-     "bron": "Weblog Zwolle",
-     "tijd": "12:52",
-     "sorteer": "2026-12-06T11:52:13+00:00"
     }
    ]
   },
@@ -378,7 +398,7 @@
    "emoji": "⚽",
    "items": [],
    "voetbal": {
-    "bijgewerkt": "18:00",
+    "bijgewerkt": "07:00",
     "uitslagen": [
      {
       "thuis": "Heerenveen",
@@ -387,7 +407,7 @@
       "tijd": "12:15",
       "bezig": "",
       "pec": false,
-      "wanneer": "vandaag 12:15"
+      "wanneer": "gisteren 12:15"
      },
      {
       "thuis": "Ajax",
@@ -396,7 +416,7 @@
       "tijd": "14:30",
       "bezig": "",
       "pec": false,
-      "wanneer": "vandaag 14:30"
+      "wanneer": "gisteren 14:30"
      },
      {
       "thuis": "Go Ahead Eagles",
@@ -405,7 +425,7 @@
       "tijd": "14:30",
       "bezig": "",
       "pec": false,
-      "wanneer": "vandaag 14:30"
+      "wanneer": "gisteren 14:30"
      },
      {
       "thuis": "ADO Den Haag",
@@ -414,7 +434,7 @@
       "tijd": "16:45",
       "bezig": "",
       "pec": false,
-      "wanneer": "vandaag 16:45"
+      "wanneer": "gisteren 16:45"
      },
      {
       "thuis": "Willem II",
@@ -423,7 +443,7 @@
       "tijd": "16:30",
       "bezig": "",
       "pec": false,
-      "wanneer": "gisteren 16:30"
+      "wanneer": "zaterdag 16:30"
      },
      {
       "thuis": "Sparta",
@@ -432,7 +452,7 @@
       "tijd": "18:45",
       "bezig": "",
       "pec": false,
-      "wanneer": "gisteren 18:45"
+      "wanneer": "zaterdag 18:45"
      },
      {
       "thuis": "AZ Alkmaar",
@@ -441,7 +461,7 @@
       "tijd": "20:00",
       "bezig": "",
       "pec": false,
-      "wanneer": "gisteren 20:00"
+      "wanneer": "zaterdag 20:00"
      },
      {
       "thuis": "Fortuna",
@@ -450,7 +470,7 @@
       "tijd": "21:00",
       "bezig": "",
       "pec": true,
-      "wanneer": "gisteren 21:00"
+      "wanneer": "zaterdag 21:00"
      },
      {
       "thuis": "Telstar",
@@ -617,20 +637,12 @@
    "emoji": "🌿",
    "items": [
     {
-     "titel": "Natuurjournaal 6 december 2026",
-     "toelichting": "Koudwatervrees? Niet voor Noordzeehouting en forel, vissen uit de zalmfamilie: de paai is in volle gang.",
+     "titel": "Natuurjournaal 7 december 2026",
+     "toelichting": "Op eiken gemunt: oranje aderzwam en eikenstuitergalwesp.",
      "bron": "Nature Today",
      "tijd": "06:45",
-     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36137",
-     "sorteer": "2026-12-06T05:45:00+00:00"
-    },
-    {
-     "titel": "Roesten veroveren botanische tuin",
-     "toelichting": "De eerste prefect van de Hortus botanicus Leiden begon ruim vier eeuwen geleden met de aanleg van een plantencollectie die inmiddels meer dan 17.000 planten omvat. De nieuwste prefect hoopt hier samen met collega’s met n",
-     "bron": "Nature Today",
-     "tijd": "07:00",
-     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36122",
-     "sorteer": "2026-12-06T06:00:00+00:00"
+     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36147",
+     "sorteer": "2026-12-07T05:45:00+00:00"
     },
     {
      "titel": "Stichting ANEMOON 33,3 jaar: jubileum, eerbetoon",
@@ -639,6 +651,14 @@
      "tijd": "12:00",
      "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36143",
      "sorteer": "2026-12-06T11:00:00+00:00"
+    },
+    {
+     "titel": "Zeldzame akkerbijen profiteren van kruidenrijke akkers",
+     "toelichting": "Kruidenrijke akkers in het Zuid-Limburgse Heuvelland blijken een belangrijk leefgebied voor zeldzame wilde bijen. Onderzoek van De Vlinderstichting op achttien akkers waar Agrarisch Natuur- en Landschapsbeheer (ANLb) wor",
+     "bron": "Nature Today",
+     "tijd": "07:00",
+     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36146",
+     "sorteer": "2026-12-07T06:00:00+00:00"
     },
     {
      "titel": "Wallaby’s gingen duizenden jaren geleden al overzee",
@@ -655,40 +675,40 @@
    "emoji": "🌤️",
    "items": [],
    "weer": {
-    "nu": 6.1,
-    "gevoel": 6.1,
-    "wind": "ZZW 1",
+    "nu": 5.9,
+    "gevoel": 4.6,
+    "wind": "Z 2",
     "station": "Heino",
-    "bericht": "Voorlopig komt er in het huidige rustige weer geen verandering. Dat betekent een veelal grijs weertype, met vandaag in het noorden ook motregen. Komende avond en nacht ontstaat in het noorden en deels ook het midden van het land (dichte) mist, die zich morgen lange tijd kan handhaven.Vanmiddag is het bewolkt met in het noorden plaatselijk motregen.",
-    "vandaag": "Dat betekent een veelal grijs weertype, met vandaag in het noorden ook motregen. Vanmiddag is het bewolkt met in het noorden plaatselijk motregen.",
-    "temperatuur": "De middagtemperatuur varieert van maximaal 3 graden in Zuid-Limburg tot 9 graden in het noordwesten.",
+    "bericht": "Vandaag en morgen verandert er niet veel in het huidige weerbeeld. Het blijft overwegend bewolkt, met vanochtend plaatselijk (dichte) mist in het noorden en midden van het land.Vanochtend komt er vooral ten noorden van de lijn Amsterdam-Utrecht-Arnhem plaatselijk (dichte) mist voor. De mist zal geleidelijk verdwijnen, behalve in het noordoosten en oosten van het land.",
+    "vandaag": "Het blijft overwegend bewolkt, met vanochtend plaatselijk (dichte) mist in het noorden en midden van het land. Vanochtend komt er vooral ten noorden van de lijn Amsterdam-Utrecht-Arnhem plaatselijk (dichte) mist voor.",
+    "temperatuur": "Het blijft overal droog en de middagtemperatuur varieert van 3 graden in Limburg tot 9 graden in het noordwesten.",
     "zwolle": {
-     "zin": "Voor Zwolle zelf: 5 tot 6 graden, droog, wind uit het zuidwesten, kracht 2.",
-     "max": 6,
-     "min": 5,
-     "regenkans": 0,
+     "zin": "Voor Zwolle zelf: 4 tot 7 graden, droog, weinig zon, wind uit het zuidwesten, kracht 3.",
+     "max": 7,
+     "min": 4,
+     "regenkans": 6,
      "omschrijving": "mistig"
     },
-    "vooruit": "Wisselvallig en zacht, met vooral donderdag vrij veel regen en wind. Vanaf vrijdag afnemende wind.",
-    "omslag": null,
+    "vooruit": "Wisselvallig en zacht. Vooral donderdag vrij veel regen. Vanaf vrijdag tijdelijk kouder met landinwaarts lichte vorst in de nachten en ochtenden. Zondag opnieuw regen.",
+    "omslag": "Vanaf woensdag 5 graden warmer, een graad of 10.",
     "min": "5",
-    "max": "6",
-    "regenkans": 20,
+    "max": "7",
+    "regenkans": 70,
     "zonkans": 0,
-    "omschrijving": "Zwaar bewolkt",
+    "omschrijving": "Zwaar bewolkt en regen",
     "morgen": {
      "omschrijving": "Zwaar bewolkt en regen",
-     "min": "5",
-     "max": "6",
-     "regenkans": 50
+     "min": "4",
+     "max": "5",
+     "regenkans": 100
     }
    }
   }
  ],
  "status": {
-  "ronde": "Avondbriefing",
-  "opgehaald": "18:00",
-  "blokken": 8,
+  "ronde": "Ochtendbriefing",
+  "opgehaald": "07:00",
+  "blokken": 7,
   "berichten": 35,
   "problemen": []
  }
