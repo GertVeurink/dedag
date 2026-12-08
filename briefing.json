@@ -1,6 +1,6 @@
 {
- "naam": "Avondbriefing",
- "datum": "2026-12-07",
+ "naam": "Ochtendbriefing",
+ "datum": "2026-12-08",
  "blokken": [
   {
    "id": "duiding",
@@ -9,70 +9,51 @@
    "items": [],
    "duiding": [
     {
-     "titel": "Nieuwe regels voor politieke partijen",
-     "tekst": "Vandaag om 14.00 uur bespreken Kamerleden de regels voor het geld en de openheid van politieke partijen (25). De NOS noemt het de eerste Nederlandse wet voor politieke partijen. Het kabinet wil daarin ook een mogelijk partijverbod opnemen, en tegenstanders vinden zo'n verbod ondemocratisch (12).",
+     "titel": "Steun aan Oekraïne hangt aan Washington",
+     "tekst": "Trump dreigt de hulp aan Oekraïne stop te zetten als het Congres vóór zaterdag geen akkoord heeft over het geld voor de overheid. Nederland geeft juist 350 miljoen euro via een NAVO-regeling, voor wapens uit Amerikaanse voorraad. De Volkskrant schrijft dat Oekraïne steeds meer zelf kiest, maar afhankelijk blijft van Amerikaans materieel.",
      "verwijzingen": [
       {
-       "titel": "Een 'ondemocratisch' partijverbod om de democratie te beschermen?",
-       "link": "https://nos.nl/l/2642576",
-       "bron": "NOS politiek",
-       "tijd": "16:00"
-      },
-      {
-       "titel": "Regels betreffende de financiering van politieke partijen en transparantieregels met betrekking tot hun interne…",
-       "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A07549",
-       "bron": "Wetgevingsoverleg",
-       "tijd": "maandag 7/12 14:00"
-      }
-     ],
-     "geschreven": "07:00"
-    },
-    {
-     "titel": "Waterstofbrand legt Maasvlakte stil",
-     "tekst": "Op de Maasvlakte brandt het door een lek in een waterstofleiding. Het gebied is afgesloten en er zijn geen slachtoffers (8). De Volkskrant spreekt van een onzichtbare brand en grote verkeershinder (13). Bedrijven moeten er volgens de veiligheidsregio rekening mee houden dat ze vandaag lang onbereikbaar zijn (8).",
-     "verwijzingen": [
-      {
-       "titel": "Maasvlakte dicht om lastige brand in waterstofleiding, nog urenlang overlast",
-       "link": "https://nos.nl/l/2642655",
+       "titel": "Trump dreigt met vertrek troepen uit Europa en stop steun Oekraïne bij shutdown",
+       "link": "https://nos.nl/l/2642800",
        "bron": "NOS",
-       "tijd": "03:37"
+       "tijd": "02:24"
       },
       {
-       "titel": "Maasvlakte volledig afgesloten vanwege onzichtbare waterstofbrand, grote verkeershinder verwacht",
-       "link": "https://www.volkskrant.nl/binnenland/maasvlakte-volledig-afgesloten-vanwege-onzichtbare-waterstofbrand-grote-verkeershinder-verwacht~bb2d7af60/",
+       "titel": "Oekraïne kiest steeds meer wapens zelf, maar blijft ook afhankelijk van Amerikaans materieel",
+       "link": "https://www.volkskrant.nl/buitenland/oekraine-kiest-steeds-meer-wapens-zelf-maar-blijft-ook-afhankelijk-van-amerikaans-materieel~b72b7be9/",
        "bron": "de Volkskrant",
-       "tijd": "05:58"
+       "tijd": "05:00"
+      },
+      {
+       "titel": "Nederland doneert 350 miljoen voor wapensteun aan Oekraïne",
+       "link": "https://nos.nl/l/2642783",
+       "bron": "NOS politiek",
+       "tijd": "20:17"
       }
      ],
      "geschreven": "07:00"
     },
     {
-     "titel": "Drukte op de weg naar Zwolle",
-     "tekst": "De ochtendspits begint met code geel voor dichte mist (15). Vanaf vanavond werken ze vijf nachten op 23 plekken aan de A28 tussen Amersfoort en Zwolle (16). In Den Haag praat de Kamer vandaag over het meerjarenplan voor wegen, ruimte en vervoer (24).",
+     "titel": "Vuurwerk bij Overijsselse derby",
+     "tekst": "Na vuurwerk bij Go Ahead Eagles tegen FC Twente en bij de Friese derby wil minister Van Weel van Justitie wedstrijden zonder supporters van de bezoekende club kunnen spelen. Vanmiddag gaat in de Tweede Kamer het debat over de begroting van zijn ministerie verder.",
      "verwijzingen": [
       {
-       "titel": "Dichte mist: code geel tot en met ochtendspits",
-       "link": "https://www.destentor.nl/zwolle/dichte-mist-code-geel-tot-en-met-ochtendspits~a4d683cc/",
-       "bron": "de Stentor",
-       "tijd": "06:00"
+       "titel": "Minister van Justitie en 'voetbalburgemeester' Depla dreigen met duels zonder uitpubliek",
+       "link": "https://nos.nl/l/2642767",
+       "bron": "NOS",
+       "tijd": "18:26"
       },
       {
-       "titel": "A28 tussen Amersfoort en Zwolle op meerdere plekken op de schop: dit ga jij ervan merken",
-       "link": "https://www.destentor.nl/harderwijk/a28-tussen-amersfoort-en-zwolle-op-meerdere-plekken-op-de-schop-dit-ga-jij-ervan-merken~a92b4737e/",
-       "bron": "de Stentor",
-       "tijd": "21:00"
-      },
-      {
-       "titel": "Meerjarenprogramma Infrastructuur, Ruimte en Transport (MIRT)",
-       "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A02983",
-       "bron": "Notaoverleg",
-       "tijd": "maandag 7/12 10:00"
+       "titel": "Begroting Justitie en Veiligheid voortzetting",
+       "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A08433",
+       "bron": "Plenair debat (wetgeving)",
+       "tijd": "dinsdag 8/12 16:35"
       }
      ],
      "geschreven": "07:00"
     }
    ],
-   "aantal": 3
+   "aantal": 2
   },
   {
    "id": "internationaal",
@@ -80,76 +61,58 @@
    "emoji": "🌍",
    "items": [
     {
-     "titel": "Gaza-docu NAZA wereldwijd gratis online te bekijken, ook in Israël",
-     "context": "De Gaza-documentaire NAZA is vanaf vandaag gratis online te bekijken. Dat hebben de regisseurs Yuval Abraham en Rachel Szor bekendgemaakt. De film is te zien via de website van de Britse krant The Guardian , die betrokken was bij de productie. Doordat de documentaire nu wereldwijd te zien is, kunnen ook Israëliërs hem bekijken. Tot nu toe was dat niet mogelijk, doordat geen enkele Israëlische bios",
+     "titel": "NASA deelt eerste (gigantische) foto's van nieuwe ruimtetelescoop",
+     "context": "De Amerikaanse ruimtevaartorganisatie NASA heeft voor het eerst foto's gedeeld die gemaakt zijn met een nieuwe ruimtetelescoop. De telescoop werd eind augustus gelanceerd en moet grote delen van het heelal in kaart brengen. De zes foto's geven een indruk van wat de Nancy Grace Roman-telescoop kan. Zo zijn er op een foto van onze Melkweg 300 miljoen sterren te zien. Volgens NASA-directeur Jared Isa",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2642760",
+     "link": "https://nos.nl/l/2642803",
      "bron": "NOS",
-     "tijd": "17:29",
-     "sorteer": "2026-12-07T17:29:30+01:00"
+     "tijd": "05:37",
+     "sorteer": "2026-12-08T05:37:18+01:00"
     },
     {
-     "titel": "Vergadering Strafhof loopt af met een sisser, maar het ICC is nog niet gered",
-     "context": "Na negen dagen vergaderen hebben de 125 landen die het Internationaal Strafhof (ICC) erkennen in ieder geval de rijen rondom het hof gesloten. Zij vinden unaniem dat het hof in Den Haag onafhankelijk en onpartijdig moet blijven en moet strijden tegen straffeloosheid. Tussen de regels door valt te lezen in de aangenomen besluiten dat het hof vooral niet ten onder mag gaan aan de aangekondigde Ameri",
+     "titel": "Stemming in Saksen-Anhalt: krijgt Duitsland vandaag eerste AfD-deelstaatpremier?",
+     "context": "Alle ogen in Duitsland zijn vandaag gericht op Maagdenburg: krijgt Saksen-Anhalt een AfD-regering? Het zou voor het eerst sinds 1945 zijn dat een partij die als extreemrechts is bestempeld een deelstaat in handen krijgt. Vandaag kiest het parlement een premier. De uitkomst is nog ongewis. De AfD haalde in september een monsterzege bij de deelstaatverkiezingen, maar komt drie zetels tekort voor een",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2642753",
+     "link": "https://nos.nl/l/2642802",
      "bron": "NOS",
-     "tijd": "16:51",
-     "sorteer": "2026-12-07T16:51:29+01:00"
+     "tijd": "05:31",
+     "sorteer": "2026-12-08T05:31:18+01:00"
     },
     {
-     "titel": "Meerderheid in zicht om verbod van AfD te onderzoeken, hoe kansrijk is dat?",
-     "context": "Moet de Duitse partij AfD verboden worden? Sinds de monsterzege van de rechts-radicale en deels extreemrechtse partij in Saksen-Anhalt is deze discussie opgelaaid. Een partijverbod is een vergaand besluit met een lange juridische aanloop, maar er lijkt een meerderheid in zicht om deze procedure te onderzoeken. Linkse partijen, inclusief regeringspartij SPD , roepen al langer op tot een verbod van ",
+     "titel": "Banksy eert overleden acteur Michael Caine (93) met nieuw kunstwerk",
+     "context": "In Londen is een nieuw kunstwerk opgedoken van Banksy. Dit keer gaat het om een eerbetoon aan de Britse acteur Michael Caine, die vorige week op 93-jarige leeftijd overleed. De bekende straatkunstenaar deelde op Instagram een foto van het kunstwerk met de tekst: \"Rust in vrede Michael Caine\". Het gaat om een graffitikunstwerk onder twee beveiligingscamera's. Twee zwarte lijnen vormen de neus en mo",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2642745",
+     "link": "https://nos.nl/l/2642801",
      "bron": "NOS",
-     "tijd": "15:31",
-     "sorteer": "2026-12-07T15:31:29+01:00"
+     "tijd": "03:11",
+     "sorteer": "2026-12-08T03:11:03+01:00"
     },
     {
-     "titel": "Podcast De Dag: een politieke partij verbieden?",
-     "context": "Wordt de AfD verboden? Die vraag ligt deze week op tafel in Duitsland, nu de partij voor het eerst een deelstaatpremier zou kunnen gaan leveren in Saksen-Anhalt. De binnenlandse veiligheidsdienst houdt de AfD al langer in de gaten als mogelijk extreemrechtse partij. De partij zou een bedreiging vormen voor de democratie en plannen hebben om grondrechten van etnische minderheden af te nemen. Luiste",
+     "titel": "Trump dreigt met vertrek troepen uit Europa en stop steun Oekraïne bij shutdown",
+     "context": "De Amerikaanse president Trump dreigt met het terugtrekken van troepen uit onder meer NAVO-landen als er deze week geen akkoord wordt bereikt over de financiering van de Amerikaanse overheid. Ook dreigt hij de hulp aan Oekraïne stil te zetten. De huidige financiering loopt in de nacht van vrijdag op zaterdag af. Als er voor die tijd geen akkoord is in het Congres, volgt er een zogenoemde shutdown.",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2642744",
+     "link": "https://nos.nl/l/2642800",
      "bron": "NOS",
-     "tijd": "15:25",
-     "sorteer": "2026-12-07T15:25:50+01:00"
+     "tijd": "02:24",
+     "sorteer": "2026-12-08T02:24:43+01:00"
     },
     {
-     "titel": "Bijna jaar na spectaculaire Duitse kluisjesroof wordt schade op 150 miljoen geschat",
-     "context": "Bijna een jaar na de spectaculaire bankroof in het Duitse Gelsenkirchen wordt door onderzoekers de schade op ongeveer 150 miljoen euro geschat. Dat heeft de Duitse politie bekendgemaakt in een persbericht over de inbraak . Dat bedrag komt tot stand door de meer dan 3000 getuigenverklaringen waarin slachtoffers van de bankroof een totale schadevergoeding van meer dan 150 miljoen euro claimen. Volge",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2642740",
-     "bron": "NOS",
-     "tijd": "15:09",
-     "sorteer": "2026-12-07T15:09:20+01:00"
-    },
-    {
-     "titel": "Nederland doneert 350 miljoen extra aan Oekraïne",
+     "titel": "Oekraïne kiest steeds meer wapens zelf, maar blijft ook afhankelijk van Amerikaans materieel",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/nederland-doneert-350-miljoen-extra-aan-oekraine~b6fb5c65/",
+     "link": "https://www.volkskrant.nl/buitenland/oekraine-kiest-steeds-meer-wapens-zelf-maar-blijft-ook-afhankelijk-van-amerikaans-materieel~b72b7be9/",
      "bron": "de Volkskrant",
-     "tijd": "17:36",
-     "sorteer": "2026-12-07T16:36:00+00:00"
+     "tijd": "05:00",
+     "sorteer": "2026-12-08T04:00:11+00:00"
     },
     {
-     "titel": "Heeft Eisenkot die nieuwe regering nu rond of kan Netanyahu nog roet in het eten gooien?",
+     "titel": "‘De tapijten die mijn zoon aan de muur heeft bevestigd, lijken de kou enigszins buiten te houden’",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/heeft-eisenkot-die-nieuwe-regering-nu-rond-of-kan-netanyahu-nog-roet-in-het-eten-gooien~ba39daf5/",
+     "link": "https://www.volkskrant.nl/buitenland/de-tapijten-die-mijn-zoon-aan-de-muur-heeft-bevestigd-lijken-de-kou-enigszins-buiten-te-houden~b893994c/",
      "bron": "de Volkskrant",
-     "tijd": "17:02",
-     "sorteer": "2026-12-07T16:02:57+00:00"
-    },
-    {
-     "titel": "De Oekraïense militair Andryj Amelin (44) ontsnapte meermaals aan de dood. ‘Als je goed graaft, overleef je het’",
-     "context": "",
-     "rubrieken": [],
-     "link": "https://www.trouw.nl/buitenland/de-oekraiense-militair-andryj-amelin-44-ontsnapte-meermaals-aan-de-dood-als-je-goed-graaft-overleef-je-het~bce7ce46/",
-     "bron": "Trouw",
-     "tijd": "17:27",
-     "sorteer": "2026-12-07T16:27:49+00:00"
+     "tijd": "05:00",
+     "sorteer": "2026-12-08T04:00:08+00:00"
     }
    ]
   },
@@ -159,76 +122,67 @@
    "emoji": "🇳🇱",
    "items": [
     {
-     "titel": "Jolene van Dolly Parton op tien in Top 2000, Queen weer op één",
-     "context": "Het nummer Jolene van Dolly Parton staat dit jaar op plek 10 van de jaarlijkse Top 2000. Fans brengen een eerbetoon aan de wereldberoemde countryzangeres, stelt NPO Radio 2. Parton overleed in augustus op 80-jarige leeftijd. Niet eerder stond de plaat zo hoog in de hitlijst. Jolene stond vorig jaar op plek 98. Het nummer stond in iedere editie van de Top 2000, behalve in het jaar 2000. In 2020 beh",
+     "titel": "Start rechtszaak over geweld in Overasselt: 'Opvallend en uniek'",
+     "context": "De rechtszaak tegen 34 van de inmiddels 40 verdachten die betrokken zouden zijn geweest bij het geweld in Overasselt begint vandaag. Drie dagen lang zijn er in de rechtbank in Arnhem voorbereidende zittingen. De 34 verdachten bestaan uit losse groepen Fransen, Nederlanders en Belgen. Zij kwamen op 1 september bij elkaar in Overasselt. Allemaal worden ze verantwoordelijk gehouden voor het doodschie",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2642764",
+     "link": "https://nos.nl/l/2642804",
      "bron": "NOS",
-     "tijd": "17:54",
-     "sorteer": "2026-12-07T17:54:13+01:00"
+     "tijd": "05:44",
+     "sorteer": "2026-12-08T05:44:19+01:00"
     },
     {
-     "titel": "OM: Jos Leijdekkers had conflict met Jan G., probeerde drugs af te pakken",
-     "context": "De voortvluchtige drugsbaron Jos Leijdekkers probeerde een grote partij cocaïne af te pakken van crimineel Jan G. uit Overasselt. Leijdekkers zou eerder door hem \"belazerd\" zijn. Dat zei het Openbaar Ministerie vandaag tijdens de eerste zitting in een rechtszaak over de smokkel van bijna 3900 kilo cocaïne. Volgens het OM heeft het geweld bij het huis van Jan G. op 1 september ook te maken met drug",
+     "titel": "Basejumpers springen van toren in Rotterdam, ontwikkelaar doet aangifte",
+     "context": "Drie parachutespringers in Rotterdam hebben de woede van een vastgoedontwikkelaar op de hals gehaald nadat ze afgelopen weekend van een toren zijn gesprongen. Het drietal sprong zondagochtend van de Baantoren in het centrum van Rotterdam. Het gaat om zogenoemde basejumpers: parachutespringers die niet uit een vliegtuig springen, maar van een vast punt zoals een gebouw of brug. In Nederland is dat ",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2642759",
+     "link": "https://nos.nl/l/2642799",
      "bron": "NOS",
-     "tijd": "17:21",
-     "sorteer": "2026-12-07T17:21:17+01:00"
+     "tijd": "01:10",
+     "sorteer": "2026-12-08T01:10:15+01:00"
     },
     {
-     "titel": "Waterstofbrand Maasvlakte nog niet uit, maar verkeer komt weer op gang",
-     "context": "De waterstofbrand op de Maasvlakte is nog niet geblust, maar het weg- en treinverkeer in de omgeving is weer op gang gekomen. Het gebied was sinds vannacht afgesloten, het treinverkeer werd stilgelegd en de A15 en N15 werden afgesloten. Niemand mocht de Maasvlakte in of uit. In de loop van de middag is de Maasvlakte stap voor stap opengesteld. Terminals en bedrijven starten weer op en wegen op de ",
+     "titel": "Zorgvilla in Dedemsvaart moet zorg staken vanwege ernstige tekortkomingen",
+     "context": "Een zorginstelling in Dedemsvaart moet gedwongen de zorg staken, meldt de Inspectie Gezondheidszorg en Jeugd (IGJ). Het gaat om zorgvilla De Beuk Staete, die onder beheer staat van De Staete Groep. De instelling verleent zorg aan mensen met een verstandelijke beperking en psychische problemen. Begin dit jaar tikte de inspectie de instelling op de vingers vanwege ernstige tekortkomingen in de zorg.",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2642751",
+     "link": "https://nos.nl/l/2642789",
      "bron": "NOS",
-     "tijd": "16:37",
-     "sorteer": "2026-12-07T16:37:34+01:00"
+     "tijd": "21:08",
+     "sorteer": "2026-12-07T21:08:54+01:00"
     },
     {
-     "titel": "Podcast De Dag: een politieke partij verbieden?",
-     "context": "Wordt de AfD verboden? Die vraag ligt deze week op tafel in Duitsland, nu de partij voor het eerst een deelstaatpremier zou kunnen gaan leveren in Saksen-Anhalt. De binnenlandse veiligheidsdienst houdt de AfD al langer in de gaten als mogelijk extreemrechtse partij. De partij zou een bedreiging vormen voor de democratie en plannen hebben om grondrechten van etnische minderheden af te nemen. Luiste",
+     "titel": "Minister van Justitie en 'voetbalburgemeester' Depla dreigen met duels zonder uitpubliek",
+     "context": "Minister David van Weel van Justitie en Veiligheid is er voorstander van om wedstrijden in het betaald voetbal in de toekomst zonder supporters van de bezoekende club te spelen. Dat zegt de bewindsman naar aanleiding van de vuurwerkincidenten bij de Friese derby tussen sc Heerenveen en SC Cambuur en de ontmoeting tussen de Overijsselse clubs Go Ahead Eagles en FC Twente, die zondag beide werden ge",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2642744",
+     "link": "https://nos.nl/l/2642767",
      "bron": "NOS",
-     "tijd": "15:25",
-     "sorteer": "2026-12-07T15:25:50+01:00"
+     "tijd": "18:26",
+     "sorteer": "2026-12-07T18:26:12+01:00"
     },
     {
-     "titel": "Auto rijdt winkel tankstation binnen langs de A32, twee doden",
-     "context": "Bij een tankstation langs de A32 bij Oldeholtwolde (Friesland) is een auto de winkel in gereden. Twee mensen zijn omgekomen. Het gaat om de bestuurder van het voertuig en een bezoeker van de winkel, meldt de politie. Rond 14.10 uur kreeg de politie een melding van het incident. De politie meldde eerder dat er twee personen zwaargewond waren geraakt. Hulpverlening kwam massaal ter plaatse, maar hul",
+     "titel": "Nederland doneert 350 miljoen voor wapensteun aan Oekraïne",
+     "context": "Nederland doneert 350 miljoen euro voor wapensteun aan Oekraïne, heeft minister Yesilgöz van Defensie bekendgemaakt. Met de donatie krijgt Oekraïne volgens het ministerie \"hoogtechnologische wapens uit Amerikaanse voorraad\". Het bedrag wordt gedoneerd aan NAVO-initiatief Prioritised Ukraine Requirements List (PURL). Via dat initiatief worden onder meer raketten voor luchtverdediging, F-16-munitie ",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2642743",
-     "bron": "NOS",
-     "tijd": "15:22",
-     "sorteer": "2026-12-07T15:22:37+01:00"
-    },
-    {
-     "titel": "Nieuwe partij Mona Keijzer heet Vooruit CVN: kleine overheid, minder migranten",
-     "context": "Vooruit CVN is de partijnaam van de nieuwe partij van Mona Keijzer, waarmee ze op 17 maart wil meedoen aan de Provinciale Statenverkiezingen. Dat maakt ze bekend tijdens een bijeenkomst in Amersfoort. CVN staat voor Conservatief Vrij Nederland. Keijzer spreekt bij de oprichting van haar partij van \"een historisch moment\". Volgens haar wordt voor het eerst \"een succesvolle conservatieve politieke p",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2642754",
+     "link": "https://nos.nl/l/2642783",
      "bron": "NOS politiek",
-     "tijd": "16:55",
-     "sorteer": "2026-12-07T16:55:03+01:00"
+     "tijd": "20:17",
+     "sorteer": "2026-12-07T20:17:36+01:00"
     },
     {
-     "titel": "Opnieuw ontsiert vuurwerk een voetbalwedstrijd, nu de Friese derby: ‘Ik begrijp écht niet waarom de burgemeester het duel heeft laten uitspelen’",
+     "titel": "Windturbine verliest wiek van 115 meter in windpark voor kust van IJmuiden",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/binnenland/opnieuw-ontsiert-vuurwerk-een-voetbalwedstrijd-nu-de-friese-derby-ik-begrijp-echt-niet-waarom-de-burgemeester-het-duel-heeft-laten-uitspelen~b8182e04/",
+     "link": "https://www.volkskrant.nl/binnenland/windturbine-verliest-wiek-van-115-meter-in-windpark-voor-kust-van-ijmuiden~bc24115c/",
      "bron": "de Volkskrant",
-     "tijd": "17:28",
-     "sorteer": "2026-12-07T16:28:43+00:00"
+     "tijd": "21:16",
+     "sorteer": "2026-12-07T20:16:00+00:00"
     },
     {
-     "titel": "Waarom een klein gat in een waterstofleiding kan leiden tot een onzichtbare brand van 2.000 graden",
+     "titel": "Vrouwenopvang in Utrecht en Gelderland kampt met groot tekort aan woonruimten: ‘Het zou goed zijn als we mogelijkheden krijgen om plegers van huiselijk geweld uit huis te halen’",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/binnenland/waarom-een-klein-gat-in-een-waterstofleiding-kan-leiden-tot-een-onzichtbare-brand-van-2-000-graden~bf1fb440/",
+     "link": "https://www.volkskrant.nl/binnenland/vrouwenopvang-in-utrecht-en-gelderland-kampt-met-groot-tekort-aan-woonruimten-het-zou-goed-zijn-als-we-mogelijkheden-krijgen-om-plegers-van-huiselijk-geweld-uit-huis-te-halen~b8cef8a4/",
      "bron": "de Volkskrant",
-     "tijd": "15:43",
-     "sorteer": "2026-12-07T14:43:00+00:00"
+     "tijd": "18:14",
+     "sorteer": "2026-12-07T17:14:20+00:00"
     },
     {
      "titel": "Waterstoflek op de Maasvlakte: dit is alles wat we nu weten",
@@ -246,6 +200,24 @@
    "titel": "Zwolle en omgeving",
    "emoji": "📍",
    "items": [
+    {
+     "titel": "Voor het eerst in dertig jaar staakt de ggz: zo diep zit de ellende op de werkvloer",
+     "context": "Voor het eerst in dertig jaar gaat personeel in de geestelijke gezondheidszorg actievoeren. Op 10 december draaien medewerkers van tien organisaties op 220 locaties in het land zondagsdiensten en zijn er werkonderbrekingen.",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/deventer/voor-het-eerst-in-dertig-jaar-staakt-de-ggz-zo-diep-zit-de-ellende-op-de-werkvloer~a9354425/",
+     "bron": "de Stentor",
+     "tijd": "19:45",
+     "sorteer": "2026-12-07T18:45:19+00:00"
+    },
+    {
+     "titel": "Thomas (26) zweeg over het misbruik door zijn vader én zijn moeder. Nu doet hij zijn verhaal",
+     "context": "Honderden keren ligt hij bevroren in zijn kamertje, te wachten tot het over is. Zijn eigen vader én moeder misbruiken hem. Pas als twintiger durft Thomas Lodewijckx (26) aangifte te doen. Zijn ouders krijgen celstraf. „Erover praten heeft mijn leven gered.”",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/hardenberg/thomas-26-zweeg-over-het-misbruik-door-zijn-vader-en-zijn-moeder-nu-doet-hij-zijn-verhaal~a5b21d7b/",
+     "bron": "de Stentor",
+     "tijd": "19:25",
+     "sorteer": "2026-12-07T18:25:00+00:00"
+    },
     {
      "titel": "Muziekinstrument bespelen mag geen kwestie van geld zijn, vindt nieuwe Zwolse stichting",
      "context": "Een muziekinstrument (bespelen) zou niet alleen iets moeten zijn voor mensen die het kunnen betalen. Met die gedachte is in Zwolle de stichting Music Power opgericht.",
@@ -272,24 +244,6 @@
      "bron": "de Stentor",
      "tijd": "16:00",
      "sorteer": "2026-12-07T15:00:32+00:00"
-    },
-    {
-     "titel": "Van Mallorca tot Ziggo Dome, Fons Veurink uit Zwolle is overal: ‘Ik wist niet eens dat ik kon zingen’",
-     "context": "Hij was te zien bij Muziekfeest op het plein , treedt op door het hele land en staat binnenkort in de Ziggo Dome en het GelreDome. De carrière van Zwollenaar Fons Veurink (24) zit flink in de lift. We blikken met ‘Mr. Feessie’ terug op zijn bijzondere jaar. “Ik heb een mooie landkaart met plekken waar ik optreed en die wordt steeds voller.”",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/zwolle/van-mallorca-tot-ziggo-dome-fons-veurink-uit-zwolle-is-overal-ik-wist-niet-eens-dat-ik-kon-zingen~a3122afe/",
-     "bron": "de Stentor",
-     "tijd": "14:32",
-     "sorteer": "2026-12-07T13:32:00+00:00"
-    },
-    {
-     "titel": "Heb jij Borre, Annie of Sjoerd gezien? Deze zes huisdieren worden in Zwolle vermist",
-     "context": "Afgelopen week raakten in Zwolle zes huisdieren vermist die we hier op een rij zetten. Wie heeft Borre, Annie of Sjoerd gezien?",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/zwolle/heb-jij-borre-annie-of-sjoerd-gezien-deze-zes-huisdieren-worden-in-zwolle-vermist~ab1e8b97/",
-     "bron": "de Stentor",
-     "tijd": "13:10",
-     "sorteer": "2026-12-07T12:10:49+00:00"
     },
     {
      "titel": "Keniaanse stamleider spreekt Zwollenaren toe: ‘Meer in balans leven met de aarde’",
@@ -356,22 +310,6 @@
    "emoji": "🏛️",
    "items": [
     {
-     "titel": "Meerjarenprogramma Infrastructuur, Ruimte en Transport (MIRT)",
-     "bron": "Notaoverleg",
-     "kop": "Komende week",
-     "tijd": "maandag 7/12 10:00",
-     "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A02983",
-     "sorteer": "2026-12-07T10:00"
-    },
-    {
-     "titel": "Regels betreffende de financiering van politieke partijen en transparantieregels met betrekking tot hun interne…",
-     "bron": "Wetgevingsoverleg",
-     "kop": "Komende week",
-     "tijd": "maandag 7/12 14:00",
-     "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A07549",
-     "sorteer": "2026-12-07T14:00"
-    },
-    {
      "titel": "Begroting Justitie en Veiligheid voortzetting",
      "bron": "Plenair debat (wetgeving)",
      "kop": "Komende week",
@@ -418,6 +356,22 @@
      "tijd": "woensdag 9/12 10:15",
      "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09195",
      "sorteer": "2026-12-09T10:15"
+    },
+    {
+     "titel": "Natuur",
+     "bron": "Commissiedebat",
+     "kop": "Komende week",
+     "tijd": "woensdag 9/12 14:00",
+     "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A04354",
+     "sorteer": "2026-12-09T14:00"
+    },
+    {
+     "titel": "Arbeidsmigratie",
+     "bron": "Commissiedebat",
+     "kop": "Komende week",
+     "tijd": "woensdag 9/12 14:00",
+     "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A08412",
+     "sorteer": "2026-12-09T14:00"
     }
    ]
   },
@@ -427,7 +381,7 @@
    "emoji": "⚽",
    "items": [],
    "voetbal": {
-    "bijgewerkt": "18:00",
+    "bijgewerkt": "07:00",
     "uitslagen": [
      {
       "thuis": "Heerenveen",
@@ -436,7 +390,7 @@
       "tijd": "12:15",
       "bezig": "",
       "pec": false,
-      "wanneer": "gisteren 12:15"
+      "wanneer": "zondag 12:15"
      },
      {
       "thuis": "Ajax",
@@ -445,7 +399,7 @@
       "tijd": "14:30",
       "bezig": "",
       "pec": false,
-      "wanneer": "gisteren 14:30"
+      "wanneer": "zondag 14:30"
      },
      {
       "thuis": "Go Ahead Eagles",
@@ -454,7 +408,7 @@
       "tijd": "14:30",
       "bezig": "",
       "pec": false,
-      "wanneer": "gisteren 14:30"
+      "wanneer": "zondag 14:30"
      },
      {
       "thuis": "ADO Den Haag",
@@ -463,7 +417,7 @@
       "tijd": "16:45",
       "bezig": "",
       "pec": false,
-      "wanneer": "gisteren 16:45"
+      "wanneer": "zondag 16:45"
      },
      {
       "thuis": "Willem II",
@@ -666,20 +620,12 @@
    "emoji": "🌿",
    "items": [
     {
-     "titel": "Natuurjournaal 7 december 2026",
-     "toelichting": "Op eiken gemunt: oranje aderzwam en eikenstuitergalwesp.",
-     "bron": "Nature Today",
-     "tijd": "06:45",
-     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36147",
-     "sorteer": "2026-12-07T05:45:00+00:00"
-    },
-    {
-     "titel": "Zeldzame akkerbijen profiteren van kruidenrijke akkers",
-     "toelichting": "Kruidenrijke akkers in het Zuid-Limburgse Heuvelland blijken een belangrijk leefgebied voor zeldzame wilde bijen. Onderzoek van De Vlinderstichting op achttien akkers waar Agrarisch Natuur- en Landschapsbeheer (ANLb) wor",
+     "titel": "Natuurjournaal 8 december 2026",
+     "toelichting": "Agaatvlinders in vlinder- en rupsvorm en zuurbes is een van hun lekkernijen.",
      "bron": "Nature Today",
      "tijd": "07:00",
-     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36146",
-     "sorteer": "2026-12-07T06:00:00+00:00"
+     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36148",
+     "sorteer": "2026-12-08T06:00:00+00:00"
     },
     {
      "titel": "Slangenbeten kosten elk jaar ruim een kwart miljoen mensen het leven",
@@ -688,6 +634,14 @@
      "tijd": "12:00",
      "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36150",
      "sorteer": "2026-12-07T11:00:00+00:00"
+    },
+    {
+     "titel": "Zinkend Sargassum brengt aanzienlijke hoeveelheden koolstof naar de diepzeebodem",
+     "toelichting": "In de dichtste delen van de Grote Atlantische Sargassumgordel brengt zinkend Sargassum-zeewier veel meer koolstof naar de zeebodem dan eerder werd vastgesteld. Het blijkt dat Sargassum een belangrijke schakel is in de At",
+     "bron": "Nature Today",
+     "tijd": "07:00",
+     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36124",
+     "sorteer": "2026-12-08T06:00:00+00:00"
     },
     {
      "titel": "De mens richt sneller schade aan dan vrijwel elke natuurramp ooit",
@@ -704,41 +658,41 @@
    "emoji": "🌤️",
    "items": [],
    "weer": {
-    "nu": 6.1,
-    "gevoel": 3.6,
-    "wind": "WZW 2",
+    "nu": 5.2,
+    "gevoel": 2.3,
+    "wind": "ZW 3",
     "station": "Heino",
-    "bericht": "Het blijft voorlopig overwegend grijs met vanaf vannacht op meerdere plaatsen kans op regen. Pas later in de week krijgt de zon weer wat ruimte. Daarbij is het wel opvallend zacht voor de tijd van het jaar.",
-    "vandaag": "Het blijft voorlopig overwegend grijs met vanaf vannacht op meerdere plaatsen kans op regen. Vanavond is het in het noorden en zuiden aanvankelijk nog plaatselijk mistig.",
-    "temperatuur": "De temperatuur komt uit op 4 graden in het zuidoosten tot een graad of 9 in het noordwesten.",
+    "bericht": "Het wordt de komende tijd wisselvalliger en zachter, met temperaturen die oplopen tot in de dubbele cijfers. Morgen volgen buien, terwijl op donderdag een regengebied passeert.Vanochtend is het bewolkt en nevelig, met in het zuiden op slechts een enkele plek mist. Met name in het noorden en noordoosten valt af en toe regen of motregen.",
+    "vandaag": "Vanochtend is het bewolkt en nevelig, met in het zuiden op slechts een enkele plek mist. Vanmiddag blijft het grijs met in het noorden en oosten af en toe regen of motregen.",
+    "temperatuur": "De temperatuur liep aan het eind van de nacht enorm uiteen, van -1 graad in Zuid-Limburg tot bijna 9 graden in de kop van Noord-Holland.",
     "zwolle": {
-     "zin": "Voor Zwolle zelf: 3 tot 7 graden, droog, wind uit het zuidwesten, kracht 3.",
-     "max": 7,
-     "min": 3,
-     "regenkans": 9,
-     "omschrijving": "mistig"
+     "zin": "Voor Zwolle zelf: motregen, 5 tot 6 graden, 100% kans op neerslag, wind uit het zuidwesten, kracht 3.",
+     "max": 6,
+     "min": 5,
+     "regenkans": 100,
+     "omschrijving": "motregen"
     },
-    "vooruit": "Wisselvallig en zacht. Vooral donderdag vrij veel regen. Vanaf vrijdag tijdelijk kouder met landinwaarts lichte vorst in de nachten en ochtenden. Zondag opnieuw regen.",
-    "omslag": "Vanaf woensdag 5 graden warmer, een graad of 10.",
-    "min": "5",
-    "max": "7",
-    "regenkans": 70,
+    "vooruit": "Donderdag bewolkt en regenachtig, met aan de kust ook vrij veel wind. Vanaf vrijdag tijdelijk rustiger, droger met overdag wat zon en landinwaarts lichte vorst in de nacht en ochtend. Zondag opnieuw regen. Vanaf maandag af en toe regen maar ook ruimte voor de zon, bij temperaturen die iets boven het langjarig gemiddelde liggen.",
+    "omslag": "Vanaf morgen 5 graden warmer, een graad of 10.",
+    "min": "2",
+    "max": "5",
+    "regenkans": 100,
     "zonkans": 0,
     "omschrijving": "Zwaar bewolkt en regen",
     "morgen": {
      "omschrijving": "Zwaar bewolkt en regen",
-     "min": "4",
-     "max": "5",
+     "min": "5",
+     "max": "10",
      "regenkans": 100
     }
    }
   }
  ],
  "status": {
-  "ronde": "Avondbriefing",
-  "opgehaald": "18:00",
-  "blokken": 8,
-  "berichten": 38,
+  "ronde": "Ochtendbriefing",
+  "opgehaald": "07:00",
+  "blokken": 7,
+  "berichten": 35,
   "problemen": []
  }
 }
