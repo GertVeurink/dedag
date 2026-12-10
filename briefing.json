@@ -1,5 +1,5 @@
 {
- "naam": "Ochtendbriefing",
+ "naam": "Middagbriefing",
  "datum": "2026-12-10",
  "blokken": [
   {
@@ -80,6 +80,33 @@
    "emoji": "🌍",
    "items": [
     {
+     "titel": "Nobelprijzen bestaan 125 jaar: feest met galadiner en studentenborrel",
+     "context": "Slechts één alinea wijdde Alfred Nobel in zijn testament aan zijn plan om jaarlijks prijzen uit te reiken. Minimale instructies, geen spelregels en nauwelijks voorwaarden waaraan laureaten precies moesten voldoen. In de 125 jaar dat de Nobelprijzen worden uitgereikt zijn de vier zinnetjes omgezet in een dag vol koninklijke pracht en praal, een extravagant diner voor 1300 gasten en een afterparty w",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2643167",
+     "bron": "NOS",
+     "tijd": "11:35",
+     "sorteer": "2026-12-10T11:35:01+01:00"
+    },
+    {
+     "titel": "EU bereikt akkoord over invoering digitale euro, vanaf 2029 beschikbaar",
+     "context": "De EU heeft een akkoord bereikt over de invoering van de digitale euro. Die kan naar verwachting vanaf 2029 kosteloos worden gebruikt in de 21 landen van de eurozone. Met de digitale euro kunnen mensen rechtstreeks aan elkaar betalen zonder tussenkomst van een bank of betaalverwerker. Ook zouden gebruikers met de digitale euro zowel online als in fysieke winkel moeten kunnen afrekenen, zonder tuss",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2643158",
+     "bron": "NOS",
+     "tijd": "09:58",
+     "sorteer": "2026-12-10T09:58:32+01:00"
+    },
+    {
+     "titel": "Jonge vluchtelingen worden niet door ouders vooruitgestuurd, zeggen onderzoekers",
+     "context": "De meeste alleenstaande minderjarige vluchtelingen worden niet naar Nederland vooruitgestuurd om later hun familie te laten overkomen. Dat concludeert het Wetenschappelijk Onderzoek- en Datacentrum. Het WODC valt onder het ministerie van Justitie en Veiligheid, dat gaat over asiel en migratie. Zo komen veel minderjarige vluchtelingen niet meteen naar Nederland, maar zoeken ze eerst een betere, vei",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2643157",
+     "bron": "NOS",
+     "tijd": "09:54",
+     "sorteer": "2026-12-10T09:54:04+01:00"
+    },
+    {
      "titel": "FBI-directeur bezocht Moskou, voor het eerst sinds 2013",
      "context": "De directeur van de Amerikaanse inlichtingendienst FBI, Kash Patel, heeft begin deze week een bezoek gebracht aan Moskou. De reis was niet vooraf bekendgemaakt. Patel is de eerste FBI-baas in dertien jaar die naar Rusland is gegaan. Uit vluchtgegevens blijkt dat een vliegtuig van de Amerikaanse overheid op zondag en dinsdag naar Moskou vloog. Het toestel zou een tussenstop hebben gemaakt in Riga, ",
      "rubrieken": [],
@@ -89,52 +116,25 @@
      "sorteer": "2026-12-10T05:28:03+01:00"
     },
     {
-     "titel": "China executeert oud-ambtenaar vanwege grootschalige corruptie",
-     "context": "In China is een voormalig ambtenaar geëxecuteerd die is veroordeeld voor corruptie, melden staatsmedia in het land. Het gebeurt zelden dat China iemand executeert voor omkoping en daarover openlijk naar buiten treedt. De 69-jarige Yang Youlin werd in juli ter dood veroordeeld omdat hij omgerekend ruim 300 miljoen euro aan steekpenningen zou hebben aangenomen. Dat zou zijn gebeurd in de periode tus",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2643128",
-     "bron": "NOS",
-     "tijd": "05:00",
-     "sorteer": "2026-12-10T05:00:51+01:00"
-    },
-    {
-     "titel": "Duitsland krijgt nieuwe donorwet: iedereen is donor, tenzij je bezwaar maakt",
-     "context": "Het Duitse parlement heeft ingestemd met een nieuwe wet voor orgaandonatie. Daarmee worden alle volwassenen na hun overlijden in principe orgaandonor, tenzij ze hebben laten vastleggen dat ze dat niet willen. In Nederland is zo'n wet al sinds 2020 van kracht. Nu mogen in Duitsland alleen organen gebruikt worden als iemand daar expliciet toestemming voor heeft gegeven, maar dat levert volgens de in",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2643127",
-     "bron": "NOS",
-     "tijd": "04:13",
-     "sorteer": "2026-12-10T04:13:00+01:00"
-    },
-    {
-     "titel": "Koude november in Nederland was wereldwijd juist 'verbijsterend' warm",
-     "context": "Nederland beleefde dit jaar een koude november . De gemiddelde temperatuur lag bijna 3 graden Celsius lager dan de afgelopen dertig jaar. Het leidde tot de eerste schaatsmarathon op natuurijs in Winterswijk. Hoe anders is dat als je kijkt naar het wereldwijde plaatje. Dan blijkt dat de gemiddelde temperatuur in november niet eerder zo hoog was als afgelopen maand. De cijfers komen van de Europese ",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2643126",
-     "bron": "NOS",
-     "tijd": "04:03",
-     "sorteer": "2026-12-10T04:03:10+01:00"
-    },
-    {
-     "titel": "Syrië en Israël werken ‘in alle discretie’ samen, zegt Rubio",
+     "titel": "Stemming over nieuwe Israëlische regering opnieuw uitgesteld tot vanavond",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/syrie-en-israel-werken-in-alle-discretie-samen-zegt-rubio~b47f835a/",
+     "link": "https://www.volkskrant.nl/buitenland/stemming-over-nieuwe-israelische-regering-opnieuw-uitgesteld-tot-vanavond~be122bcf/",
      "bron": "de Volkskrant",
-     "tijd": "06:30",
-     "sorteer": "2026-12-10T05:30:00+00:00"
+     "tijd": "12:05",
+     "sorteer": "2026-12-10T11:05:00+00:00"
+    },
+    {
+     "titel": "President van Colombia zegt te zijn ontkomen aan een ‘terroristische’ droneaanval",
+     "context": "",
+     "rubrieken": [],
+     "link": "https://www.volkskrant.nl/buitenland/president-van-colombia-zegt-te-zijn-ontkomen-aan-een-terroristische-droneaanval~bd19a124/",
+     "bron": "de Volkskrant",
+     "tijd": "11:59",
+     "sorteer": "2026-12-10T10:59:00+00:00"
     },
     {
      "titel": "Wet die overheidssluiting moet voorkomen in VS sneuvelt in Senaat",
-     "context": "",
-     "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/liveblog-politiek-vs-trump-amerika~be80fb9e/",
-     "bron": "de Volkskrant",
-     "tijd": "03:30",
-     "sorteer": "2026-12-10T02:30:00+00:00"
-    },
-    {
-     "titel": "Trump dreigt alle troepen terug te trekken en hulp aan Oekraïne te staken als er een shutdown komt",
      "context": "",
      "rubrieken": [],
      "link": "https://www.trouw.nl/buitenland/live-vs-wet-die-overheidssluiting-moet-voorkomen-in-vs-sneuvelt-in-senaat~bbc0cf3d/",
@@ -150,49 +150,58 @@
    "emoji": "🇳🇱",
    "items": [
     {
-     "titel": "Speciaal onderwijs krijgt toch geld voor schoolboeken, maar alleen komend jaar",
-     "context": "Voor het eerst maakt de overheid substantieel geld vrij voor lesmateriaal voor de ruim 100.000 kinderen in het gespecialiseerd onderwijs. Daar is een meerderheid voor in de Tweede Kamer, die vandaag stemt over de onderwijsbegroting. Nu krijgen veel van deze kinderen les uit boeken die niet voor hen bedoeld zijn. Toch zijn er zorgen, omdat er geen sprake is van structurele financiering. CDA-Kamerli",
+     "titel": "Voor tientallen incidenten bij dakdekkers in Den Bosch geen verdachten in beeld",
+     "context": "Voor zeker 32 aanslagen tijdens de zogenoemde 'dakdekkersoorlog' in Den Bosch zijn geen daders meer in beeld. Dat laat het Openbaar Ministerie aan Omroep Brabant weten. In de hele reeks explosies en brandstichtingen is tot nu toe één verdachte veroordeeld. Vier verdachten die werden opgepakt, worden volgens het OM niet vervolgd vanwege een gebrek aan bewijs. De zaken tegen alle vier zijn geseponee",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2643132",
+     "link": "https://nos.nl/l/2643165",
      "bron": "NOS",
-     "tijd": "06:33",
-     "sorteer": "2026-12-10T06:33:51+01:00"
+     "tijd": "11:08",
+     "sorteer": "2026-12-10T11:08:05+01:00"
     },
     {
-     "titel": "Gemeente Utrecht bleef na misstanden omstreden gezinshuis betalen voor cliënt",
-     "context": "Ondanks misstanden in gezinshuis Huize Soria in Spanje heeft de gemeente Utrecht tot vorige week honderden euro's per dag betaald voor de zorg aan een cliënt daar. De gemeente sloot zelfs een nieuw contract met het gezinshuis. Uit onderzoek van Nieuwsuur bleek dit najaar dat de instelling een omstreden methodiek toepaste met verboden vrijheidsbeperkende maatregelen en straffen. Meerdere oud-cliënt",
+     "titel": "Jonge vluchtelingen worden niet door ouders vooruitgestuurd, zeggen onderzoekers",
+     "context": "De meeste alleenstaande minderjarige vluchtelingen worden niet naar Nederland vooruitgestuurd om later hun familie te laten overkomen. Dat concludeert het Wetenschappelijk Onderzoek- en Datacentrum. Het WODC valt onder het ministerie van Justitie en Veiligheid, dat gaat over asiel en migratie. Zo komen veel minderjarige vluchtelingen niet meteen naar Nederland, maar zoeken ze eerst een betere, vei",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2643130",
+     "link": "https://nos.nl/l/2643157",
      "bron": "NOS",
-     "tijd": "06:00",
-     "sorteer": "2026-12-10T06:00:01+01:00"
+     "tijd": "09:54",
+     "sorteer": "2026-12-10T09:54:04+01:00"
     },
     {
-     "titel": "9/12 in Nieuwsuur: Was brand Maasvlakte opzet? • Utrecht bleef Huize Soria inschakelen • Vrouwen in liquidatiezaken",
-     "context": "Onderzoeken mogelijke opzet waterstofbrand Maasvlakte De politie doet onder leiding van het Openbaar Ministerie (OM) onderzoek naar mogelijke opzet bij het ontstaan van de brand op de Maasvlakte. De brand ontstond door een lek in een waterstofleiding. Vandaag was de situatie op de plek van de brand veilig genoeg om onderzoek te kunnen doen bij de waterstofleiding. \"Daarbij zijn sporen aangetroffen",
+     "titel": "Kabinet: scenario dat ander land achter waterstoflek zit 'nadrukkelijk op tafel'",
+     "context": "Het kabinet houdt er rekening mee dat een ander land, bijvoorbeeld Rusland, achter het waterstoflek op de Maasvlakte zit. \"Dat scenario ligt nadrukkelijk op tafel\", zegt minister Van Weel van Justitie en Veiligheid. \"Ik wil niet meteen in deze richting wijzen, maar het past wel in het dreigingsbeeld. We hebben meer van dit soort acties gezien de laatste tijd.\" Van Weel wijst erop dat er in heel Eu",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2643102",
+     "link": "https://nos.nl/l/2643156",
      "bron": "NOS",
-     "tijd": "21:23",
-     "sorteer": "2026-12-09T21:23:55+01:00"
+     "tijd": "09:47",
+     "sorteer": "2026-12-10T09:47:58+01:00"
     },
     {
-     "titel": "Volkskrant: lid raad van toezicht omroep ON riep op tot meer racisme en antisemitisme",
-     "context": "Toezichthouder Laurens Menger van omroep Ongehoord Nederland heeft in Telegramgroepen tientallen racistische en antisemitische berichten verstuurd. Dat schrijft de Volkskrant op basis van eigen onderzoek . Hij zou onder meer van mening zijn dat \"meer antisemitisme en racisme\" nodig zijn. Uit de berichten komt een beeld naar voren van een ideologisch gedreven rechtsextremist die het 'blanke ras' wi",
+     "titel": "Archief kinderboekenschrijver Jacques Vriens naar Literatuurmuseum Den Haag",
+     "context": "Kinderboekenschrijver Jacques Vriens (80) heeft een groot deel van zijn persoonlijke archief overgedragen aan het Literatuurmuseum in Den Haag. Het archief geeft een inkijkje in zijn 50-jarige schrijverscarrière. De collectie bestaat onder meer uit oude manuscripten, kranteninterviews, foto's en materiaal uit de tijd dat Vriens nog voor de klas stond. Ook de originele manuscripten van bekende boek",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2643097",
+     "link": "https://nos.nl/l/2643145",
      "bron": "NOS",
-     "tijd": "21:05",
-     "sorteer": "2026-12-09T21:05:13+01:00"
+     "tijd": "08:39",
+     "sorteer": "2026-12-10T08:39:43+01:00"
     },
     {
-     "titel": "Alle begrotingen minderheidskabinet rond, nog slag om de beeldvorming",
-     "context": "Nog maar drie weken na de afgewende kabinetscrisis lijkt het kabinet dit jaar toch een succes te kunnen gaan boeken. Alles wijst erop dat de Tweede Kamer morgen zal instemmen met de vijftien begrotingen van alle ministeries voor het jaar 2027. In totaal gaat het om bijna 517 miljard euro aan uitgaven. Van AOW-uitkeringen, zorgkosten, lerarensalarissen, de landelijke politie en defensie tot wegen, ",
+     "titel": "Landelijke actiedag ggz-medewerkers voor betere cao",
+     "context": "Werknemers in de geestelijke gezondheidszorg (ggz) voeren landelijk actie voor betere arbeidsvoorwaarden. Ze willen dat de werkgevers met een beter voorstel komen voor de nieuwe cao. Op ruim 200 locaties van meer dan tien grote ggz-instellingen, waaronder Parnassia en Arkin, draaien medewerkers vandaag zondagsdiensten of houden ze werkonderbrekingen. Poli's gaan dicht en planbare zorg wordt uitges",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2643073",
+     "link": "https://nos.nl/l/2643143",
+     "bron": "NOS",
+     "tijd": "08:18",
+     "sorteer": "2026-12-10T08:18:11+01:00"
+    },
+    {
+     "titel": "Brussel is akkoord: geen stikstofvergunning nodig voor uitbreiding stroomnet",
+     "context": "Voor de uitbreiding van het stroomnet zijn binnenkort geen stikstofvergunningen meer nodig. De Europese Unie is akkoord gegaan met dit voorstel van Nederland, dat ervoor moet zorgen dat er snel meer ruimte komt voor nieuwe stroomaansluitingen. Het kabinet gaat de nieuwe regel binnen drie maanden invoeren en verwacht dat honderden projecten om het stroomnet uit te breiden drie maanden tot een jaar ",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2643164",
      "bron": "NOS politiek",
-     "tijd": "18:41",
-     "sorteer": "2026-12-09T18:41:26+01:00"
+     "tijd": "11:04",
+     "sorteer": "2026-12-10T11:04:54+01:00"
     },
     {
      "titel": "Al drie jaar lang worstelen rijksambtenaren met het Israëlbeleid van Nederland: ‘Ik heb vaak gedacht: ik kap ermee, ik neem ontslag’",
@@ -201,7 +210,7 @@
      "link": "https://www.volkskrant.nl/binnenland/al-drie-jaar-lang-worstelen-rijksambtenaren-met-het-israelbeleid-van-nederland-ik-heb-vaak-gedacht-ik-kap-ermee-ik-neem-ontslag~b27f3995/",
      "bron": "de Volkskrant",
      "tijd": "05:00",
-     "sorteer": "2026-12-10T04:00:27+00:00"
+     "sorteer": "2026-12-10T04:00:00+00:00"
     },
     {
      "titel": "Rotterdamse wethouder bezorgd over het hoge aantal dakloze mensen in de stad: ‘Het gaat ook om jongeren en gezinnen’",
@@ -213,13 +222,13 @@
      "sorteer": "2026-12-09T20:20:20+00:00"
     },
     {
-     "titel": "Vechten in Washington, bezuinigen in Brussel: zo zet het kabinet de opvolgers van ASML op het spel",
+     "titel": "Nederland doet te weinig voor innovatie, vinden techbedrijven als ASML",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.trouw.nl/binnenland/vechten-in-washington-bezuinigen-in-brussel-zo-zet-het-kabinet-de-opvolgers-van-asml-op-het-spel~b6f0c5c5/",
+     "link": "https://www.trouw.nl/binnenland/nederland-doet-te-weinig-voor-innovatie-vinden-techbedrijven-als-asml~b6f0c5c5/",
      "bron": "Trouw",
-     "tijd": "22:00",
-     "sorteer": "2026-12-09T21:00:18+00:00"
+     "tijd": "08:41",
+     "sorteer": "2026-12-10T07:41:00+00:00"
     }
    ]
   },
@@ -228,6 +237,24 @@
    "titel": "Zwolle en omgeving",
    "emoji": "📍",
    "items": [
+    {
+     "titel": "Lichtbeelden, Christmas Singalong en kerstmarkten: 12 weekendtips in Zwolle (10-13 december)",
+     "context": "De Sint is het land uit en de kerststemming neemt flink toe. Loop bijvoorbeeld de lichtbeeldenroute, bezoek een kerstmarkt of doe mee aan een Christmas Singalong. We zetten twaalf weekendtips in Zwolle voor je op een rij van 10 tot en met 13 december.",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/zwolle/lichtbeelden-christmas-singalong-en-kerstmarkten-12-weekendtips-in-zwolle-10-13-december~a0066370/",
+     "bron": "de Stentor",
+     "tijd": "07:30",
+     "sorteer": "2026-12-10T06:30:14+00:00"
+    },
+    {
+     "titel": "Schuld van failliet deurenbedrijf gaat richting miljoen euro: mogelijk nog meer schuldeisers",
+     "context": "Een failliete fabrikant en leverancier van stalen designdeuren laat een schuld achter van minimaal 8 ton. De verwachting is dat die nog verder oploopt, zodra bekend wordt wie nog meer geld tegoed heeft. Dat is te lezen in het eerste verslag van de curator die het faillissement afhandelt.",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/zwolle/schuld-van-failliet-deurenbedrijf-gaat-richting-miljoen-euro-mogelijk-nog-meer-schuldeisers~aeabf952/",
+     "bron": "de Stentor",
+     "tijd": "07:30",
+     "sorteer": "2026-12-10T06:30:00+00:00"
+    },
     {
      "titel": "Overijsselse ‘grannies’ staan aan vooravond van Atlantisch roeiavontuur",
      "context": "De ‘Grannies on Waves’, zoals ze zichzelf noemen, steken vanaf eind deze week in een roeiboot de Atlantische Oceaan over. Maanden aan voorbereidingen en nu een duik in het diepe. „Uiteindelijk is de oceaan de baas.’’",
@@ -256,22 +283,18 @@
      "sorteer": "2026-12-09T18:00:00+00:00"
     },
     {
-     "titel": "Vrijwel alle inwoners van Zwolle ademen lucht die voldoet aan nieuwe Europese norm voor stikstofdioxide",
-     "context": "Wie langs een drukke weg fietst of wandelt, ademt ongemerkt stikstofdioxide in. Dat schadelijke gas komt vooral uit het verkeer. Gemiddeld komt geen enkele buurt in Zwolle boven de nieuwe Europese norm voor stikstofdioxide die vanaf 2030 gaat gelden. Dat blijkt uit berekeningen van technologiebedrijf Caeli. Op sommige adressen lag de concentratie vorig jaar wel boven die grens. Op die adressen won",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/zwolle/vrijwel-alle-inwoners-van-zwolle-ademen-lucht-die-voldoet-aan-nieuwe-europese-norm-voor-stikstofdioxide~a057f8f7/",
-     "bron": "de Stentor",
-     "tijd": "18:11",
-     "sorteer": "2026-12-09T17:11:00+00:00"
-    },
-    {
-     "titel": "Ton Serlie weg als provinciaal VVD-leider Overijssel, opgevolgd door Jeroen Ziel",
-     "context": "Provinciaal VVD-fractieleider van Overijssel Ton Serlie legt zijn functie neer. Hij wordt opgevolgd door partijgenoot Jeroen Ziel, die door de VVD-fractieleden tot hun provinciaal leider is verkozen.",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/zwolle/ton-serlie-weg-als-provinciaal-vvd-leider-overijssel-opgevolgd-door-jeroen-ziel~aa1ecc5a/",
-     "bron": "de Stentor",
-     "tijd": "17:00",
-     "sorteer": "2026-12-09T16:00:00+00:00"
+     "titel": "ProudBreast geeft gratis borstprotheses weg aan vrouwen met geldzorgen",
+     "context": "De sociale onderneming ProudBreast geeft gratis borstprotheses weg aan vrouwen die deze zelf niet kunnen betalen. Met de decembercampagne ‘Relight Your Fire’ wil de organisatie ... Lees meer",
+     "rubrieken": [
+      "Algemeen",
+      "Nieuws",
+      "Proudbreast",
+      "Zwolle"
+     ],
+     "link": "https://1zwolle.nl/nieuws/219430/proudbreast-geeft-gratis-borstprotheses-weg-aan-vrouwen-met-geldzorgen.html",
+     "bron": "Weblog Zwolle",
+     "tijd": "10:17",
+     "sorteer": "2026-12-10T09:17:49+00:00"
     },
     {
      "titel": "Brandstoflekkage vrachtwagen zorgt voor gedeeltelijke wegafsluiting",
@@ -313,21 +336,6 @@
      "bron": "Weblog Zwolle",
      "tijd": "17:03",
      "sorteer": "2026-12-09T16:03:09+00:00"
-    },
-    {
-     "titel": "Jaarlijkse zorgkosten in Overijssel in tien jaar tijd met 918 euro per verzekerde gestegen",
-     "context": "De gemiddelde jaarlijkse zorgkosten uit de basisverzekering zijn in Overijssel in tien jaar tijd met 918 euro per verzekerde gestegen. In 2024 bedroegen die kosten ... Lees meer",
-     "rubrieken": [
-      "Algemeen",
-      "Kampen",
-      "Zorgkosten gestegen",
-      "Zwartewaterland",
-      "Zwolle"
-     ],
-     "link": "https://1zwolle.nl/nieuws/219314/jaarlijkse-zorgkosten-in-overijssel-in-tien-jaar-tijd-met-918-euro-per-verzekerde-gestegen.html",
-     "bron": "Weblog Zwolle",
-     "tijd": "12:44",
-     "sorteer": "2026-12-09T11:44:08+00:00"
     }
    ]
   },
@@ -415,7 +423,7 @@
    "emoji": "⚽",
    "items": [],
    "voetbal": {
-    "bijgewerkt": "07:00",
+    "bijgewerkt": "12:30",
     "uitslagen": [
      {
       "thuis": "Heerenveen",
@@ -662,20 +670,20 @@
      "sorteer": "2026-12-10T05:45:00+00:00"
     },
     {
-     "titel": "Flora Festival 2026: de samenkomst van botanisch Nederland",
-     "toelichting": "Plantenliefhebbers opgelet: zaterdag 12 december vindt het Flora Festival plaats. Hét jaarlijkse symposium van FLORON en de KNNV is gevuld met lezingen, excursies en workshops voor iedereen die enthousiast is over de wil",
-     "bron": "Nature Today",
-     "tijd": "12:00",
-     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36152",
-     "sorteer": "2026-12-09T11:00:00+00:00"
-    },
-    {
      "titel": "Bijen- en biodiversiteitsinitiatieven samen op de kaart",
      "toelichting": "Deltaplan Biodiversiteitsherstel en de Nationale Bijenstrategie presenteren de vernieuwde tool ‘Biodiversiteit op de kaart'. Naast biodiversiteitsprojecten vind je hierop nu ook de bijeninitiatieven en bijenlandschappen.",
      "bron": "Nature Today",
      "tijd": "14:00",
      "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36154",
      "sorteer": "2026-12-09T13:00:00+00:00"
+    },
+    {
+     "titel": "Provincie Limburg doet niets tegen vernieling leefgebied ernstig bedreigde Europese hamster",
+     "toelichting": "De provincie Limburg treedt niet op tegen de aantasting van belangrijk leefgebied van de ernstig bedreigde korenwolf. Gedeputeerde Staten (GS) hebben het bezwaar van Zoogdierbescherming Nederland en Stichting Das&Boom af",
+     "bron": "Nature Today",
+     "tijd": "07:00",
+     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36144",
+     "sorteer": "2026-12-10T06:00:00+00:00"
     },
     {
      "titel": "Dé velociraptor bestaat niet: bekende fossielen blijken van vier verschillende soorten te komen",
@@ -699,15 +707,15 @@
    "emoji": "🌤️",
    "items": [],
    "weer": {
-    "nu": 8.3,
-    "gevoel": 6.7,
-    "wind": "ZW 2",
+    "nu": 10.5,
+    "gevoel": 7.7,
+    "wind": "WZW 4",
     "station": "Heino",
-    "bericht": "Een frontensysteem met regen trekt in de ochtend via het oosten het land uit. Daarna blijft het in het algemeen bewolkt en vallen nog enkele buien. Het wordt hierbij tussen 10 en 12 graden.Vanochtend is het bewolkt en trekt een gebied met regen over het land naar het oosten.",
-    "vandaag": "Vanochtend is het bewolkt en trekt een gebied met regen over het land naar het oosten. Vanmiddag heeft bewolking nog steeds de overhand en vallen steeds vaker enkele buien, vooral in de tweede helft van de middag.",
-    "temperatuur": "Het wordt hierbij tussen 10 en 12 graden.",
+    "bericht": "Vandaag is opnieuw een grijze dag met een aantal buien, maar er zijn ook drogere momenten. Vanmiddag neemt de wind flink toe. Ondanks het gebrek aan zon is het erg zacht met 10 tot 12 graden.",
+    "vandaag": "Vandaag is opnieuw een grijze dag met een aantal buien, maar er zijn ook drogere momenten. Vanmiddag neemt de wind flink toe.",
+    "temperatuur": "Ondanks het gebrek aan zon is het erg zacht met 10 tot 12 graden.",
     "zwolle": {
-     "zin": "Voor Zwolle zelf: lichte regen, 6 tot 11 graden, 100% kans op neerslag, wind uit het westen, kracht 6.",
+     "zin": "Voor Zwolle zelf: lichte regen, 6 tot 11 graden, 100% kans op neerslag, wind uit het westen, kracht 5.",
      "max": 11,
      "min": 6,
      "regenkans": 100,
@@ -722,7 +730,7 @@
     "omschrijving": "Zwaar bewolkt en regen",
     "morgen": {
      "omschrijving": "Afwisselend bewolkt met (mogelijk) wat lichte regen",
-     "min": "4",
+     "min": "3",
      "max": "8",
      "regenkans": 100
     }
@@ -730,10 +738,10 @@
   }
  ],
  "status": {
-  "ronde": "Ochtendbriefing",
-  "opgehaald": "07:00",
-  "blokken": 7,
-  "berichten": 38,
+  "ronde": "Middagbriefing",
+  "opgehaald": "12:30",
+  "blokken": 8,
+  "berichten": 39,
   "problemen": []
  }
 }
