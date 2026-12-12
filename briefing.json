@@ -1,5 +1,5 @@
 {
- "naam": "Middagbriefing",
+ "naam": "Avondbriefing",
  "datum": "2026-12-12",
  "blokken": [
   {
@@ -80,6 +80,42 @@
    "emoji": "🌍",
    "items": [
     {
+     "titel": "Beveiliging bij Amerikaanse moskeeën opgeschroefd na schietpartij Milwaukee",
+     "context": "In verschillende steden en districten in de Verenigde Staten is de beveiliging bij gebouwen van moslimgemeenschappen opgevoerd, na de aanval op een gebedshuis in Milwaukee, in de Amerikaanse staat Wisconsin. Zo heeft de politie in New York en Los Angeles de opdracht gekregen om vaker op patrouilles langs moskeeën en islamitische centra te gaan. Afgelopen nacht viel de 19-jarige Kaiden Fitterer het",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2643517",
+     "bron": "NOS",
+     "tijd": "17:41",
+     "sorteer": "2026-12-12T17:41:59+01:00"
+    },
+    {
+     "titel": "Belgisch kabinet gevallen over begroting, waarschijnlijk nieuwe verkiezingen",
+     "context": "Het kabinet in België is gevallen. Koning Filip heeft vanmiddag het ontslag aanvaard van premier Bart De Wever, van de Vlaams-nationalistische N-VA. Hij bood zijn ontslag aan, omdat zijn coalitie het na maanden steggelen niet eens kon worden over de begroting. De regering mag de komende tijd alleen lopende zaken afhandelen, staat in een verklaring van het paleis. Volgens politiek verslaggever Ivan",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2643492",
+     "bron": "NOS",
+     "tijd": "15:08",
+     "sorteer": "2026-12-12T15:08:55+01:00"
+    },
+    {
+     "titel": "Ravage in wijde omtrek na explosie Servische munitiefabriek, 11 doden en 1700 gewonden",
+     "context": "Bij de explosie van een munitiefabriek in Servië zijn elf doden gevallen. Dat meldt een hoge functionaris van het ministerie van Binnenlandse Zaken. Onder de doden is een brandweerman. Zeker 1770 mensen raakten gewond. Zij zijn behandeld door medische teams of in ziekenhuizen in de Servische hoofdstad Belgrado. Mogelijk loopt het dodental nog op; reddingsteams zijn vanmiddag begonnen met het doorz",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2643483",
+     "bron": "NOS",
+     "tijd": "13:53",
+     "sorteer": "2026-12-12T13:53:48+01:00"
+    },
+    {
+     "titel": "Separatistenleider Puigdemont na negen jaar ballingschap terug in Spanje",
+     "context": "Negen jaar na Spanje te zijn ontvlucht is de Catalaanse separatistenleider Puigdemont als vrij man teruggekeerd naar Barcelona. Bij aankomst op het vliegveld zei hij dat hij \"met precies dezelfde overtuiging terugkeert en er zin in heeft door te gaan\". Puigdemont vertrok vanmorgen onder grote, deels zelf georkestreerde mediabelangstelling met een chartervlucht vanuit Brussel. Aan boord van het vli",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2643478",
+     "bron": "NOS",
+     "tijd": "13:09",
+     "sorteer": "2026-12-12T13:09:26+01:00"
+    },
+    {
      "titel": "Premier Burnham deelt details over 54 contacten met sjoemelend Manchester City",
      "context": "De Britse premier Burnham heeft in zijn tijd als burgemeester van Manchester 54 keer contact gehad met leidinggevenden van voetbalclub Manchester City. Dat is veel meer dan hij tot nu toe had toegegeven. Volgens Burnham waren er maar een paar ontmoetingen geweest. De contacten van Burnham liggen onder een vergrootglas omdat de voetbalclub in september schuldig werd bevonden aan jarenlange, grootsc",
      "rubrieken": [],
@@ -89,67 +125,31 @@
      "sorteer": "2026-12-12T12:19:28+01:00"
     },
     {
-     "titel": "Belgische premier De Wever gaat weer ontslag aanbieden aan koning",
-     "context": "De Belgische premier De Wever zal aan het begin van de middag zijn ontslag gaan aanbieden aan koning Filip. Dat schrijven Belgische media op basis van ingewijden. De Wever, van de Vlaams-nationalistische N-VA, probeert al maanden met zijn coalitiepartners afspraken te maken over een begroting voor het nieuwe jaar. Omdat daarin flinke bezuinigingen moeten worden opgenomen, verloopt het overleg stro",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2643470",
-     "bron": "NOS",
-     "tijd": "11:41",
-     "sorteer": "2026-12-12T11:41:26+01:00"
-    },
-    {
-     "titel": "Belgische buschauffeur onder invloed van cocaïne van de weg gehaald",
-     "context": "In België is gistermiddag een buschauffeur van de weg gehaald die rondreed onder invloed van cocaïne. Op de provinciale weg tussen Pittem en Tielt in West-Vlaanderen werd de 46-jarige man betrapt met tien passagiers aan boord. Een motoragent zag de man \"zwalpend\" over de weg rijden, meldt de VRT . Hij raakte van de rijbaan en reed tussen enkele paaltjes door op het fietspad en het gras. Daarom zet",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2643460",
-     "bron": "NOS",
-     "tijd": "09:50",
-     "sorteer": "2026-12-12T09:50:10+01:00"
-    },
-    {
-     "titel": "Doden en zeker 700 gewonden door explosie van Servische munitiefabriek",
-     "context": "Bij explosies in een munitiefabriek in Servië is een onbekend aantal mensen om het leven gekomen en zijn zeker 700 mensen gewond geraakt. Een hoge functionaris bij het ministerie van Binnenlandse Zaken heeft dat bekendgemaakt. De ravage is groot. Volgens Luka Causic, hoofd van de afdeling noodsituaties bij het ministerie, ontplofte een grote hoeveelheid explosieven die in die fabriek werd opgeslag",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2643453",
-     "bron": "NOS",
-     "tijd": "08:17",
-     "sorteer": "2026-12-12T08:17:37+01:00"
-    },
-    {
-     "titel": "Congres VS weet ternauwernood sluiting van overheid te voorkomen",
-     "context": "Het Amerikaanse Congres heeft ternauwernood voorkomen dat grote delen van de overheid op slot gaan wegens geldgebrek. Enkele uren voordat een deadline verliep stemde de Senaat in met drie maanden uitstel. Een shutdown van overheidsdiensten komt vaker voor als het Congres en de president het niet eens kunnen worden over het budget. Sinds Trump vorig jaar aan zijn tweede termijn begon, is dat al dri",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2643450",
-     "bron": "NOS",
-     "tijd": "07:53",
-     "sorteer": "2026-12-12T07:53:38+01:00"
-    },
-    {
-     "titel": "Feestcommissie voor Trumps inhuldiging hevelt schenkingen over naar Trumps nog te bouwen bibliotheek",
+     "titel": "Servische regering kondigt drie dagen van nationale rouw af, evacuatie gehele bevolking Barič",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/liveblog-politiek-vs-trump-amerika~be80fb9e/",
+     "link": "https://www.volkskrant.nl/buitenland/servische-regering-kondigt-drie-dagen-van-nationale-rouw-af-evacuatie-gehele-bevolking-baric~be0bfea82/",
      "bron": "de Volkskrant",
-     "tijd": "10:25",
-     "sorteer": "2026-12-12T09:25:00+00:00"
+     "tijd": "17:17",
+     "sorteer": "2026-12-12T16:17:00+00:00"
     },
     {
-     "titel": "Oudste persoon ter wereld Ethel Caterham (117) overleden",
+     "titel": "Andy Burnham geeft, eindelijk, openheid over relatie met schandaalclub Manchester City",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/oudste-persoon-ter-wereld-ethel-caterham-117-overleden~b75026d7/",
+     "link": "https://www.volkskrant.nl/buitenland/andy-burnham-geeft-eindelijk-openheid-over-relatie-met-schandaalclub-manchester-city~bb6eb4e53/",
      "bron": "de Volkskrant",
-     "tijd": "10:07",
-     "sorteer": "2026-12-12T09:07:00+00:00"
+     "tijd": "15:47",
+     "sorteer": "2026-12-12T14:47:00+00:00"
     },
     {
-     "titel": "Premier België biedt opnieuw ontslag aan na vruchteloze begrotingsgesprekken",
+     "titel": "Inmiddels 11 doden en 1600 gewonden bij ontploffing Servische explosievenfabriek: ‘We werden door de kamer geslingerd’",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.trouw.nl/buitenland/premier-belgie-biedt-opnieuw-ontslag-aan-na-vruchteloze-begrotingsgesprekken~b804e600/",
+     "link": "https://www.trouw.nl/buitenland/inmiddels-11-doden-en-1600-gewonden-bij-ontploffing-servische-explosievenfabriek-we-werden-door-de-kamer-geslingerd~b1bb249f/",
      "bron": "Trouw",
-     "tijd": "12:23",
-     "sorteer": "2026-12-12T11:23:00+00:00"
+     "tijd": "17:54",
+     "sorteer": "2026-12-12T16:54:00+00:00"
     }
    ]
   },
@@ -158,6 +158,15 @@
    "titel": "Nederland",
    "emoji": "🇳🇱",
    "items": [
+    {
+     "titel": "Drie mannen opgepakt na vondst van verdovende middelen in Oirsbeek",
+     "context": "In Oirsbeek, in Limburg, zijn gisteravond drie mannen aangehouden na de vondst van verdovende middelen en contant geld. Volgens de politie gaat het om grote hoeveelheden. Aanvankelijk ging de politie naar een pand aan de Oirsbekerweg voor een geplande aanhouding, maar bij aankomst roken de agenten een sterke hennepgeur. Daarop doorzochten ze het pand en troffen ze de verdovende middelen en het gel",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2643499",
+     "bron": "NOS",
+     "tijd": "15:37",
+     "sorteer": "2026-12-12T15:37:21+01:00"
+    },
     {
      "titel": "Herstel stroomvoorziening Raalte duurt langer, nog 3000 huishoudens zonder stroom",
      "context": "Na een nacht vol herstelwerkzaamheden zitten in de omgeving van Raalte nog steeds zo'n 3000 huishoudens zonder stroom. Netbeheerder Enexis verwachtte gisteravond dat de problemen aan het einde van de nacht zouden zijn verholpen, maar meldde om 07.00 uur dat het herstel tot zeker in de loop van de ochtend gaat duren. De werkzaamheden \"kosten meer tijd dan gedacht\", schrijft Enexis in een update . G",
@@ -186,24 +195,6 @@
      "sorteer": "2026-12-11T22:55:47+01:00"
     },
     {
-     "titel": "Knoop doorgehakt, maar nog veel praktische vragen over bouw kerncentrales in Terneuzen",
-     "context": "Eerder deze week lekte het al uit en nu is het officieel: het kabinet wil in Terneuzen twee grote kerncentrales bouwen die op zijn vroegst eind jaren 30 klaar zijn. Stapje voor stapje komt er dus meer duidelijkheid. Toch blijven er na vandaag veel vragen. Hoe kun je de centrales bijvoorbeeld aansluiten op het stroomnet. En op welke voorwaarden steunt de regio de bouw? De provincie Zeeland en de ge",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2643384",
-     "bron": "NOS",
-     "tijd": "18:38",
-     "sorteer": "2026-12-11T18:38:40+01:00"
-    },
-    {
-     "titel": "Kabinet wil tijdelijke huurcontracten toch weer meer mogelijk maken",
-     "context": "Het kabinet wil het toch weer makkelijker maken om tijdelijke huurcontracten af te sluiten. Minister Boekholt-O'Sullivan (Volkshuisvesting) hoopt zo de bouw van woningen te versnellen. \"Als een vast huurcontract de enige mogelijkheid is, dreigen verhuurders en investeerders af te haken en komt de beschikbaarheid van verschillende woonvormen onder druk\", schrijft de minister in een Kamerbrief. Ze b",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2643374",
-     "bron": "NOS politiek",
-     "tijd": "17:49",
-     "sorteer": "2026-12-11T17:49:23+01:00"
-    },
-    {
      "titel": "Vliegveld Maastricht teleurgesteld over afwijzing Schipholdeal door provinciebestuur",
      "context": "",
      "rubrieken": [],
@@ -211,24 +202,6 @@
      "bron": "de Volkskrant",
      "tijd": "09:16",
      "sorteer": "2026-12-12T08:16:38+00:00"
-    },
-    {
-     "titel": "Nederland zet jaarlijks 130 kinderen in vreemdelingendetentie: ‘Dat is voor hen altijd schadelijk’",
-     "context": "",
-     "rubrieken": [],
-     "link": "https://www.volkskrant.nl/binnenland/nederland-zet-jaarlijks-130-kinderen-in-vreemdelingendetentie-dat-is-voor-hen-altijd-schadelijk~b05f632c/",
-     "bron": "de Volkskrant",
-     "tijd": "17:40",
-     "sorteer": "2026-12-11T16:40:46+00:00"
-    },
-    {
-     "titel": "Een onzichtbare waterstofbrand? In Vlissingen leert de brandweer daarmee om te gaan",
-     "context": "",
-     "rubrieken": [],
-     "link": "https://www.trouw.nl/binnenland/een-onzichtbare-waterstofbrand-in-vlissingen-leert-de-brandweer-daarmee-om-te-gaan~bf9c558d/",
-     "bron": "Trouw",
-     "tijd": "17:04",
-     "sorteer": "2026-12-11T16:04:00+00:00"
     }
    ]
   },
@@ -237,6 +210,24 @@
    "titel": "Zwolle en omgeving",
    "emoji": "📍",
    "items": [
+    {
+     "titel": "Sportarts waarschuwt PEC Zwolle-tegenstander na virusuitbraak: ‘Eén à twee spelers houden maanden klachten’",
+     "context": "Na twee dagen ziek op bed lijkt het ergste achter de rug, maar bij Excelsior is het gevaar nog lang niet geweken. Gemiddeld één tot twee spelers uit een elftal houden weken tot zelfs maanden klachten na het norovirus, waarschuwt sportarts Kasper Janssen. Richting het duel met PEC Zwolle dreigt voor de Kralingers nu een verraderlijke valkuil.",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/pec-zwolle/sportarts-waarschuwt-pec-zwolle-tegenstander-na-virusuitbraak-een-a-twee-spelers-houden-maanden-klachten~a9b1aef2/",
+     "bron": "de Stentor",
+     "tijd": "17:00",
+     "sorteer": "2026-12-12T16:00:40+00:00"
+    },
+    {
+     "titel": "Lucht, licht en uitzicht: 5 x penthouses die nu te koop staan in Zwolle",
+     "context": "Ver boven de drukke straten en weg van het stadse geroezemoes ziet Zwolle er ineens heel anders uit. Meer lucht, meer licht en uitzicht dat nooit verveelt. Iets voor jou? Deze penthouses zijn te koop in Zwolle.",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/zwolle/lucht-licht-en-uitzicht-5-x-penthouses-die-nu-te-koop-staan-in-zwolle~ad0765cd/",
+     "bron": "de Stentor",
+     "tijd": "14:30",
+     "sorteer": "2026-12-12T13:30:58+00:00"
+    },
     {
      "titel": "In Zwolle leert een Masai-leider studenten en ondernemers een keiharde les: ‘Wat je hebt, is genoeg’",
      "context": "De Keniaanse savanne en het Nederlandse bedrijfsleven hebben op het oog weinig met elkaar gemeen. Masai-leider Sankale ole Ntutu gebruikt juist die tegenstelling om met studenten en ondernemers te praten op Hogeschool Windesheim.",
@@ -265,22 +256,33 @@
      "sorteer": "2026-12-12T07:00:20+00:00"
     },
     {
-     "titel": "LIVE | Herstel duurt langer dan verwacht • Nog 2500 huishoudens in Raalte en Heino zonder stroom",
-     "context": "Ook vanochtend zitten nog altijd 2500 huishoudens in Raalte en Heino en omgeving zonder stroom door brand die uitbrak in een hoogspanningsstation vrijdagochtend. Dat kan nog duren tot het middaguur. Volg in dit liveblog de laatste ontwikkelingen.",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/raalte/live-herstel-duurt-langer-dan-verwacht-nog-2500-huishoudens-in-raalte-en-heino-zonder-stroom~a1baba74/",
-     "bron": "de Stentor",
-     "tijd": "07:09",
-     "sorteer": "2026-12-12T06:09:00+00:00"
+     "titel": "Kamper senioren brengen oude ambachten tot leven in Het Boemerangetje",
+     "context": "Verhalen over handwerken, kleding maken en spullen repareren krijgen een plek in een nieuwe editie van Het Boemerangetje. De krant, gemaakt vóór en dóór senioren ... Lees meer",
+     "rubrieken": [
+      "Algemeen",
+      "Het Boemerangetje",
+      "Kampen",
+      "Senioren"
+     ],
+     "link": "https://1zwolle.nl/nieuws/219305/kamper-senioren-brengen-oude-ambachten-tot-leven-in-het-boemerangetje.html",
+     "bron": "Weblog Zwolle",
+     "tijd": "16:26",
+     "sorteer": "2026-12-12T15:26:00+00:00"
     },
     {
-     "titel": "Interne stukken over PEC laten zien hoe machteloos bestuurders soms staan tegenover hooligans",
-     "context": "‘Je lijkt het onder controle te hebben, maar het steekt toch steeds weer op.’ Het land staat vrijwel wekelijks in brand als fanatieke voetbalsupporters zich misdragen. Het lijkt een strijd die moeilijk te winnen is. Geheime documenten die de Stentor heeft ingezien over PEC Zwolle geven een goed inkijkje.",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/zwolle/interne-stukken-over-pec-laten-zien-hoe-machteloos-bestuurders-soms-staan-tegenover-hooligans~a2c0c7e6/",
-     "bron": "de Stentor",
-     "tijd": "07:00",
-     "sorteer": "2026-12-12T06:00:00+00:00"
+     "titel": "Politie neemt ruim 17 kilo vuurwerk en 60 big bangs in beslag bij acties in Zwolle en Schalkhaar",
+     "context": "De politie heeft bij controles in Schalkhaar en Zwolle grote hoeveelheden vuurwerk in beslag genomen. In Schalkhaar ging het om ruim 420 stuks professioneel vuurwerk ... Lees meer",
+     "rubrieken": [
+      "Algemeen",
+      "Drugs",
+      "Hackathon",
+      "Vurwerk",
+      "Zwolle"
+     ],
+     "link": "https://1zwolle.nl/nieuws/219726/meer-dan-17-kilo-vuurwerk-in-beslag-genomen-bij-politieactie-in-zwolle-en-schalkhaar.html",
+     "bron": "Weblog Zwolle",
+     "tijd": "14:30",
+     "sorteer": "2026-12-12T13:30:00+00:00"
     },
     {
      "titel": "Sarah en Bram zitten 50 uur in hondenkennel: ‘Voor de asieldieren’",
@@ -309,33 +311,6 @@
      "bron": "Weblog Zwolle",
      "tijd": "11:01",
      "sorteer": "2026-12-12T10:01:00+00:00"
-    },
-    {
-     "titel": "Zwolse burgemeester sluit woning na vondst harddrugs",
-     "context": "Burgemeester Peter Snijders van Zwolle heeft een woning aan de Pieter Steynstraat voor drie maanden gesloten. In de woning en de bijbehorende kelderbox zijn handelshoeveelheden ... Lees meer",
-     "rubrieken": [
-      "Algemeen",
-      "harddrugs",
-      "Pieter Steynstraat",
-      "Zwolle"
-     ],
-     "link": "https://1zwolle.nl/nieuws/219789/zwolse-burgemeester-sluit-woning-na-vondst-harddrugs.html",
-     "bron": "Weblog Zwolle",
-     "tijd": "08:56",
-     "sorteer": "2026-12-12T07:56:00+00:00"
-    },
-    {
-     "titel": "Vrachtwagen belandt in sloot",
-     "context": "Op de A28 bij Zwolle, in de rijrichting naar Hattem, is een vrachtwagen van de weg geraakt bij een eenzijdig ongeval. De combinatie reed van ... Lees meer",
-     "rubrieken": [
-      "112",
-      "#Hattem",
-      "Zwolle"
-     ],
-     "link": "https://1zwolle.nl/nieuws/219719/vrachtwagen-belandt-in-sloot.html",
-     "bron": "Weblog Zwolle",
-     "tijd": "17:20",
-     "sorteer": "2026-12-11T16:20:19+00:00"
     }
    ]
   },
@@ -416,14 +391,14 @@
    "emoji": "⚽",
    "items": [],
    "voetbal": {
-    "bijgewerkt": "12:30",
+    "bijgewerkt": "18:00",
     "uitslagen": [
      {
       "thuis": "FC Utrecht",
       "uit": "Fortuna",
-      "score": "",
+      "score": "1 - 0",
       "tijd": "16:30",
-      "bezig": "Scheduled",
+      "bezig": "67'",
       "pec": false,
       "wanneer": "vandaag 16:30"
      },
@@ -661,18 +636,18 @@
      "sorteer": "2026-12-12T11:00:00+00:00"
     },
     {
+     "titel": "Fossiele kaak onthult dat Spinosaurussen elkaar hevig te lijf gingen",
+     "toelichting": "De Spinosaurus was een van de grootste vleesetende dinosaurussen die ooit op aarde rondliepen. Nieuw onderzoek wijst erop dat deze reus ook regelmatig de confrontatie met soortgenoten aanging. Een fossiele onderkaak beva",
+     "bron": "Scientias",
+     "tijd": "17:00",
+     "link": "https://scientias.nl/fossiele-kaak-onthult-dat-spinosaurussen-elkaar-hevig-te-lijf-gingen/"
+    },
+    {
      "titel": "In kaart: de belangrijkste gebieden voor biodiversiteit wereldwijd",
      "toelichting": "Onderzoekers stellen 13 nieuwe hotspots voor biodiversiteit voor, waaronder grote delen van de Amazone, het Congobekken en de Alpen. Ze baseren zich daarvoor op de vindplaatsen van meer dan 110.000 zeldzame plantensoorte",
      "bron": "Scientias",
      "tijd": "11:05",
      "link": "https://scientias.nl/in-kaart-de-belangrijkste-gebieden-voor-biodiversiteit-wereldwijd/"
-    },
-    {
-     "titel": "Hoe zonnebadende hagedissen planten een handje helpen",
-     "toelichting": "Koelbloedige hagedissen zoeken graag zonnige plekken op om hun lichaam op te warmen. Nieuw onderzoek wijst erop dat dit gedrag mogelijk nog een onverwachte functie heeft: het helpt planten om hun zaden op geschikte groei",
-     "bron": "Scientias",
-     "tijd": "09:00",
-     "link": "https://scientias.nl/hoe-zonnebadende-hagedissen-planten-een-handje-helpen/"
     }
    ]
   },
@@ -682,18 +657,18 @@
    "emoji": "🌤️",
    "items": [],
    "weer": {
-    "nu": 6.3,
-    "gevoel": 3.2,
-    "wind": "W 3",
+    "nu": 4.6,
+    "gevoel": 1.9,
+    "wind": "ZW 2",
     "station": "Heino",
-    "bericht": "Vanmiddag afnemende buien. In het westen is het al droog geworden. Later op de avond en vannacht volgt nieuwe regen.",
-    "vandaag": "Vanmiddag afnemende buien. Later op de avond en vannacht volgt nieuwe regen.",
-    "temperatuur": "De maximumtemperatuur varieert van 5 graden in het zuiden van Limburg tot 8 graden in het westen en noordwesten.",
+    "bericht": "De komende dagen is het grijs en zacht tot zeer zacht weer voor de tijd van het jaar. Ook de nachten verlopen uitzonderlijk zacht. Daarbij is het overwegend bewolkt met af en toe wat regen of motregen.Vanavond is het aanvankelijk droog en neemt vanuit het noordwesten de bewolking toe.",
+    "vandaag": "Vanavond is het aanvankelijk droog en neemt vanuit het noordwesten de bewolking toe. De laagste temperatuur wordt vanavond al bereikt, die varieert van 2 graden in het oosten en zuidoosten tot 6 graden aan zee.",
+    "temperatuur": "",
     "zwolle": {
-     "zin": "Voor Zwolle zelf: lichte motregen, 3 tot 7 graden, 59% kans op neerslag, ruim 2 uur zon, wind uit het zuidwesten, kracht 3.",
+     "zin": "Voor Zwolle zelf: 3 tot 7 graden, 35% kans op neerslag, ruim 4 uur zon, wind uit het zuidwesten, kracht 3.",
      "max": 7,
      "min": 3,
-     "regenkans": 59,
+     "regenkans": 35,
      "omschrijving": "lichte motregen"
     },
     "vooruit": "Wisselvallig met veel bewolking en af en toe regen. Vooral dinsdag zacht en tijdelijk droger.",
@@ -713,10 +688,10 @@
   }
  ],
  "status": {
-  "ronde": "Middagbriefing",
-  "opgehaald": "12:30",
+  "ronde": "Avondbriefing",
+  "opgehaald": "18:00",
   "blokken": 8,
-  "berichten": 38,
+  "berichten": 35,
   "problemen": []
  }
 }
