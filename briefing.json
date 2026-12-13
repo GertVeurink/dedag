@@ -1,6 +1,6 @@
 {
- "naam": "Avondbriefing",
- "datum": "2026-12-12",
+ "naam": "Ochtendbriefing",
+ "datum": "2026-12-13",
  "blokken": [
   {
    "id": "duiding",
@@ -9,64 +9,58 @@
    "items": [],
    "duiding": [
     {
-     "titel": "Stroomstoring legt Raalte en omgeving plat",
-     "tekst": "Door een brand in Raalte zaten tot laat op de avond 3000 huishoudens zonder stroom (9). De storing reikte tot Lemelerveld: daar was tien uur geen stroom en sprongen bakker, brandweer en vrijwilligers bij (22). Op de N35 bij Raalte zorgde een kop-staartbotsing voor flinke verkeershinder door dezelfde storing (25).",
+     "titel": "ASML en eigen zeggenschap",
+     "tekst": "Oud-ASML-topman Wennink zegt een jaar na zijn rapport over de Nederlandse economie dat onze zelfbeschikking meer dan ooit in het gedrang is. Hij wijst onder meer naar de Straat van Hormuz. De Volkskrant schrijft dat de strijd om ASML en het Internationaal Strafhof laat zien hoe kwetsbaar middelgrote landen zijn.",
      "verwijzingen": [
       {
-       "titel": "Raalte improviseert tijdens stroomstoring: 'Tap werkt en lampen staan aan'",
-       "link": "https://nos.nl/l/2643427",
-       "bron": "NOS",
-       "tijd": "22:55"
-      },
-      {
-       "titel": "Tien uur zonder stroom, toch draait het dorp op volle toeren: ‘Zo help je elkaar’",
-       "link": "https://www.destentor.nl/dalfsen/tien-uur-zonder-stroom-toch-draait-het-dorp-op-volle-toeren-zo-help-je-elkaar~a8e2a882/",
-       "bron": "de Stentor",
-       "tijd": "18:00"
-      },
-      {
-       "titel": "Kop-staartbotsing op N35 zorgt voor flinke verkeershinder door stroomstoring",
-       "link": "https://1zwolle.nl/nieuws/219678/kop-staartbotsing-op-n35-zorgt-voor-flinke-verkeershinder-door-stroomstoring.html",
-       "bron": "Weblog Zwolle",
-       "tijd": "14:00"
-      }
-     ],
-     "geschreven": "07:00"
-    },
-    {
-     "titel": "Kerncentrales komen naar Terneuzen",
-     "tekst": "Het kabinet kiest Terneuzen voor de eerste twee grote nieuwe kerncentrales, op zijn vroegst eind jaren dertig klaar (10, 11). De Groningse Eemshaven valt 'voor nu' af, maar is niet helemaal van tafel (11). Open blijft hoe de centrales op het stroomnet komen en op welke voorwaarden de regio meedoet (10).",
-     "verwijzingen": [
-      {
-       "titel": "Knoop doorgehakt, maar nog veel praktische vragen over bouw kerncentrales in Terneuzen",
-       "link": "https://nos.nl/l/2643384",
-       "bron": "NOS",
-       "tijd": "18:38"
-      },
-      {
-       "titel": "11/12 in Nieuwsuur: Zeeland krijgt kerncentrales • Illegale sigaretten • Aanvallen Houthi's op Saudi-Arabië",
-       "link": "https://nos.nl/l/2643371",
-       "bron": "NOS",
-       "tijd": "17:39"
-      }
-     ],
-     "geschreven": "07:00"
-    },
-    {
-     "titel": "Kinderen in vreemdelingendetentie en Kamerdebat",
-     "tekst": "De Volkskrant meldt dat Nederland jaarlijks 130 kinderen in vreemdelingendetentie zet (15). Dinsdag staat in de Tweede Kamer een kort debat over het vreemdelingen- en asielbeleid op de agenda (29).",
-     "verwijzingen": [
-      {
-       "titel": "Nederland zet jaarlijks 130 kinderen in vreemdelingendetentie: ‘Dat is voor hen altijd schadelijk’",
-       "link": "https://www.volkskrant.nl/binnenland/nederland-zet-jaarlijks-130-kinderen-in-vreemdelingendetentie-dat-is-voor-hen-altijd-schadelijk~b05f632c/",
+       "titel": "Strijd om ASML en Internationaal Strafhof etaleert kwetsbaarheid van middenmachten",
+       "link": "https://www.volkskrant.nl/buitenland/strijd-om-asml-en-internationaal-strafhof-etaleert-kwetsbaarheid-van-middenmachten~b3f2e3cb/",
        "bron": "de Volkskrant",
-       "tijd": "17:40"
+       "tijd": "06:00"
+      },
+      {
+       "titel": "Onze soevereiniteit staat op het spel, stelt oud-ASML-topman Peter Wennink",
+       "link": "https://nos.nl/l/2643578",
+       "bron": "NOS",
+       "tijd": "01:51"
+      }
+     ],
+     "geschreven": "07:00"
+    },
+    {
+     "titel": "Asiel in Zwolle en Den Haag",
+     "tekst": "Op bedrijventerrein Voorsterpoort komt een azc naast een school. De school wilde de ingang op afstand hebben, en het COA heeft de ingangen van het terrein daarop aangepast. In de Tweede Kamer staat dinsdag een kort debat over het asielbeleid op de agenda, als vervolg op een overleg van eind oktober.",
+     "verwijzingen": [
+      {
+       "titel": "School wilde de azc-ingang op afstand, het COA biedt daar een oplossing voor",
+       "link": "https://www.destentor.nl/zwolle/school-wilde-de-azc-ingang-op-afstand-het-coa-biedt-daar-een-oplossing-voor~aabcc966/",
+       "bron": "de Stentor",
+       "tijd": "08:00"
       },
       {
        "titel": "Tweeminutendebat Vreemdelingen- en asielbeleid (CD 29/10)",
        "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A08078",
        "bron": "Plenair debat (tweeminutendebat)",
        "tijd": "dinsdag 15/12 16:50"
+      }
+     ],
+     "geschreven": "07:00"
+    },
+    {
+     "titel": "Nieuw spoorjaar, haperende start",
+     "tekst": "Vandaag gaat de nieuwe dienstregeling van NS in, met onder meer een directe spitstrein van Enschede naar Amsterdam. De nieuwe lijn van Coevorden naar Duitsland liep zaterdag bij de eerste ritten flinke vertraging op. De Duitse vervoerder spreekt van harde aanwijzingen voor sabotage.",
+     "verwijzingen": [
+      {
+       "titel": "Nieuwe dienstregeling van NS van start met extra treinen en lijnnummers",
+       "link": "https://nos.nl/l/2643581",
+       "bron": "NOS",
+       "tijd": "05:58"
+      },
+      {
+       "titel": "Vermoedelijk sabotage op nieuwe treinverbinding met Duitsland: flinke vertraging",
+       "link": "https://nos.nl/l/2643579",
+       "bron": "NOS",
+       "tijd": "03:12"
       }
      ],
      "geschreven": "07:00"
@@ -80,76 +74,58 @@
    "emoji": "🌍",
    "items": [
     {
-     "titel": "Beveiliging bij Amerikaanse moskeeën opgeschroefd na schietpartij Milwaukee",
-     "context": "In verschillende steden en districten in de Verenigde Staten is de beveiliging bij gebouwen van moslimgemeenschappen opgevoerd, na de aanval op een gebedshuis in Milwaukee, in de Amerikaanse staat Wisconsin. Zo heeft de politie in New York en Los Angeles de opdracht gekregen om vaker op patrouilles langs moskeeën en islamitische centra te gaan. Afgelopen nacht viel de 19-jarige Kaiden Fitterer het",
+     "titel": "Ontsnapte tijger gepakt na dagenlange klopjacht in India",
+     "context": "In India is men erin geslaagd een tijger te vangen die acht dagen geleden wist te ontsnappen uit een dierenopvangcentrum in Chennai. Het dier kon worden verdoofd na een dagenlange zoektocht waarbij honderden agenten, commando's, drones en zelfs gespecialiseerde olifanten werden ingezet. De 12 jaar oude tijger wist vorige week zaterdag weg te komen uit zijn verblijf. Het is nog niet bekend hoe dat ",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2643517",
+     "link": "https://nos.nl/l/2643584",
      "bron": "NOS",
-     "tijd": "17:41",
-     "sorteer": "2026-12-12T17:41:59+01:00"
+     "tijd": "06:51",
+     "sorteer": "2026-12-13T06:51:25+01:00"
     },
     {
-     "titel": "Belgisch kabinet gevallen over begroting, waarschijnlijk nieuwe verkiezingen",
-     "context": "Het kabinet in België is gevallen. Koning Filip heeft vanmiddag het ontslag aanvaard van premier Bart De Wever, van de Vlaams-nationalistische N-VA. Hij bood zijn ontslag aan, omdat zijn coalitie het na maanden steggelen niet eens kon worden over de begroting. De regering mag de komende tijd alleen lopende zaken afhandelen, staat in een verklaring van het paleis. Volgens politiek verslaggever Ivan",
+     "titel": "Trump: Poetin neemt online deel aan G20-top in Miami, Zelensky komt niet",
+     "context": "De Russische president Poetin zal online deelnemen aan de G20-top in Miami, Florida. Dat heeft de Amerikaanse president Trump bekendgemaakt. Eerder zei Trump al dat het onwaarschijnlijk was dat Poetin zou afreizen naar de bijeenkomst die maandag en dinsdag plaatsvindt in Miami. De Russische president is sinds de Russische invasie in Oekraïne in februari 2022 niet meer bij een G20-top geweest. Poet",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2643492",
+     "link": "https://nos.nl/l/2643580",
      "bron": "NOS",
-     "tijd": "15:08",
-     "sorteer": "2026-12-12T15:08:55+01:00"
+     "tijd": "05:12",
+     "sorteer": "2026-12-13T05:12:40+01:00"
     },
     {
-     "titel": "Ravage in wijde omtrek na explosie Servische munitiefabriek, 11 doden en 1700 gewonden",
-     "context": "Bij de explosie van een munitiefabriek in Servië zijn elf doden gevallen. Dat meldt een hoge functionaris van het ministerie van Binnenlandse Zaken. Onder de doden is een brandweerman. Zeker 1770 mensen raakten gewond. Zij zijn behandeld door medische teams of in ziekenhuizen in de Servische hoofdstad Belgrado. Mogelijk loopt het dodental nog op; reddingsteams zijn vanmiddag begonnen met het doorz",
+     "titel": "Protesten in Duitsland tegen AfD, demonstranten willen onderzoek verbod partij",
+     "context": "In heel Duitsland hebben mensen zaterdag gedemonstreerd tegen de radicaal-rechtse politieke partij Alternative für Deutschland (AfD) en rechts-extremisme. Aanleiding voor de demonstraties is de verkiezing van AfD-politicus Ulrich Siegmund tot premier van de Duitse deelstaat Saksen-Anhalt afgelopen dinsdag. Daarmee is er voor het eerst sinds de Tweede Wereldoorlog weer een Duitse deelstaat met een ",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2643483",
+     "link": "https://nos.nl/l/2643577",
      "bron": "NOS",
-     "tijd": "13:53",
-     "sorteer": "2026-12-12T13:53:48+01:00"
+     "tijd": "01:11",
+     "sorteer": "2026-12-13T01:11:26+01:00"
     },
     {
-     "titel": "Separatistenleider Puigdemont na negen jaar ballingschap terug in Spanje",
-     "context": "Negen jaar na Spanje te zijn ontvlucht is de Catalaanse separatistenleider Puigdemont als vrij man teruggekeerd naar Barcelona. Bij aankomst op het vliegveld zei hij dat hij \"met precies dezelfde overtuiging terugkeert en er zin in heeft door te gaan\". Puigdemont vertrok vanmorgen onder grote, deels zelf georkestreerde mediabelangstelling met een chartervlucht vanuit Brussel. Aan boord van het vli",
+     "titel": "Baby gered uit buik van moeder die werd gedood door Israëlische luchtaanval in Gaza",
+     "context": "In Gaza is een baby via een keizersnede uit de buik van zijn overleden moeder gered. Dat vertellen artsen in Gaza aan persbureau Reuters. De ouders van het kindje werden gedood door een Israëlische luchtaanval. Afgelopen nacht kwam het jongetje ter wereld via een spoedkeizersnede in het Nasser-ziekenhuis in het zuiden van Gaza, vertelt neonatoloog Nabil Abu Gharara. De moeder was in de negende maa",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2643478",
+     "link": "https://nos.nl/l/2643572",
      "bron": "NOS",
-     "tijd": "13:09",
-     "sorteer": "2026-12-12T13:09:26+01:00"
+     "tijd": "23:14",
+     "sorteer": "2026-12-12T23:14:51+01:00"
     },
     {
-     "titel": "Premier Burnham deelt details over 54 contacten met sjoemelend Manchester City",
-     "context": "De Britse premier Burnham heeft in zijn tijd als burgemeester van Manchester 54 keer contact gehad met leidinggevenden van voetbalclub Manchester City. Dat is veel meer dan hij tot nu toe had toegegeven. Volgens Burnham waren er maar een paar ontmoetingen geweest. De contacten van Burnham liggen onder een vergrootglas omdat de voetbalclub in september schuldig werd bevonden aan jarenlange, grootsc",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2643475",
-     "bron": "NOS",
-     "tijd": "12:19",
-     "sorteer": "2026-12-12T12:19:28+01:00"
-    },
-    {
-     "titel": "Servische regering kondigt drie dagen van nationale rouw af, evacuatie gehele bevolking Barič",
+     "titel": "Strijd om ASML en Internationaal Strafhof etaleert kwetsbaarheid van middenmachten",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/servische-regering-kondigt-drie-dagen-van-nationale-rouw-af-evacuatie-gehele-bevolking-baric~be0bfea82/",
+     "link": "https://www.volkskrant.nl/buitenland/strijd-om-asml-en-internationaal-strafhof-etaleert-kwetsbaarheid-van-middenmachten~b3f2e3cb/",
      "bron": "de Volkskrant",
-     "tijd": "17:17",
-     "sorteer": "2026-12-12T16:17:00+00:00"
+     "tijd": "06:00",
+     "sorteer": "2026-12-13T05:00:00+00:00"
     },
     {
-     "titel": "Andy Burnham geeft, eindelijk, openheid over relatie met schandaalclub Manchester City",
+     "titel": "Duizenden demonstranten voor en tegen nieuwe Israëlische regering",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/andy-burnham-geeft-eindelijk-openheid-over-relatie-met-schandaalclub-manchester-city~bb6eb4e53/",
-     "bron": "de Volkskrant",
-     "tijd": "15:47",
-     "sorteer": "2026-12-12T14:47:00+00:00"
-    },
-    {
-     "titel": "Inmiddels 11 doden en 1600 gewonden bij ontploffing Servische explosievenfabriek: ‘We werden door de kamer geslingerd’",
-     "context": "",
-     "rubrieken": [],
-     "link": "https://www.trouw.nl/buitenland/inmiddels-11-doden-en-1600-gewonden-bij-ontploffing-servische-explosievenfabriek-we-werden-door-de-kamer-geslingerd~b1bb249f/",
+     "link": "https://www.trouw.nl/buitenland/duizenden-demonstranten-voor-en-tegen-nieuwe-israelische-regering~ba62bef8/",
      "bron": "Trouw",
-     "tijd": "17:54",
-     "sorteer": "2026-12-12T16:54:00+00:00"
+     "tijd": "21:36",
+     "sorteer": "2026-12-12T20:36:26+00:00"
     }
    ]
   },
@@ -159,40 +135,40 @@
    "emoji": "🇳🇱",
    "items": [
     {
-     "titel": "Drie mannen opgepakt na vondst van verdovende middelen in Oirsbeek",
-     "context": "In Oirsbeek, in Limburg, zijn gisteravond drie mannen aangehouden na de vondst van verdovende middelen en contant geld. Volgens de politie gaat het om grote hoeveelheden. Aanvankelijk ging de politie naar een pand aan de Oirsbekerweg voor een geplande aanhouding, maar bij aankomst roken de agenten een sterke hennepgeur. Daarop doorzochten ze het pand en troffen ze de verdovende middelen en het gel",
+     "titel": "Nieuwe dienstregeling van NS van start met extra treinen en lijnnummers",
+     "context": "De nieuwe dienstregeling van NS gaat vandaag in. Het komende jaar zet de spoorvervoerder meer treinen in en krijgen verschillende trajecten een nummer. Er komt een aantal nieuwe rechtstreekse verbindingen bij. Zo kunnen reizigers van Groningen naar Rotterdam en vice versa blijven zitten. Ook is er in de ochtendspits een directe trein van Enschede naar Amsterdam en is er in de avondspits een direct",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2643499",
+     "link": "https://nos.nl/l/2643581",
      "bron": "NOS",
-     "tijd": "15:37",
-     "sorteer": "2026-12-12T15:37:21+01:00"
+     "tijd": "05:58",
+     "sorteer": "2026-12-13T05:58:20+01:00"
     },
     {
-     "titel": "Herstel stroomvoorziening Raalte duurt langer, nog 3000 huishoudens zonder stroom",
-     "context": "Na een nacht vol herstelwerkzaamheden zitten in de omgeving van Raalte nog steeds zo'n 3000 huishoudens zonder stroom. Netbeheerder Enexis verwachtte gisteravond dat de problemen aan het einde van de nacht zouden zijn verholpen, maar meldde om 07.00 uur dat het herstel tot zeker in de loop van de ochtend gaat duren. De werkzaamheden \"kosten meer tijd dan gedacht\", schrijft Enexis in een update . G",
+     "titel": "Vermoedelijk sabotage op nieuwe treinverbinding met Duitsland: flinke vertraging",
+     "context": "De eerste treinritten tussen Coevorden en Duitsland hebben zaterdag flinke vertraging opgelopen door vermoedelijk sabotage. Dat zegt de Duitse spoorvervoerder Bentheimer Eisenbahn tegen de Duitse krant Grafschafter Nachrichten. Bestuurslid Joachim Berends spreekt van \"harde aanwijzingen\" voor sabotage, meldt RTV Drenthe. \"Diegene die dit saboteert, moet over kennis van de spoorbeveiliging beschikk",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2643446",
+     "link": "https://nos.nl/l/2643579",
      "bron": "NOS",
-     "tijd": "07:30",
-     "sorteer": "2026-12-12T07:30:23+01:00"
+     "tijd": "03:12",
+     "sorteer": "2026-12-13T03:12:38+01:00"
     },
     {
-     "titel": "Grote zorgen bij ouders en instellingen: medische kindzorg staat onder druk",
-     "context": "Er zijn grote zorgen bij ouders van kinderen die dagelijks verpleegkundige zorg nodig hebben. Het gaat om kinderen die thuis wonen, maar vaak overdag worden opgevangen in gespecialiseerde opvanghuizen. Ook kunnen ze er terecht voor 'logeerzorg' tijdens de nacht, zodat hun gezin wordt ontlast. Deze voorzieningen staan steeds meer onder druk. Afgelopen jaar werd de stekker uit de vier huizen van Vil",
+     "titel": "Onze soevereiniteit staat op het spel, stelt oud-ASML-topman Peter Wennink",
+     "context": "\"Onze soevereiniteit is meer dan ooit in het gedrang.\" Dat zegt voormalig ASML-topman Peter Wennink in Nieuwsuur , een jaar na de publicatie van zijn rapport over de toekomst van de Nederlandse economie . \"Als ik het rapport nu, één jaar later, opnieuw zou schrijven, dan had ik zelfbeschikking absoluut toegevoegd\", zegt Wennink. Daarbij wijst hij onder andere op de situatie in de Straat van Hormuz",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2643442",
+     "link": "https://nos.nl/l/2643578",
      "bron": "NOS",
-     "tijd": "07:10",
-     "sorteer": "2026-12-12T07:10:47+01:00"
+     "tijd": "01:51",
+     "sorteer": "2026-12-13T01:51:21+01:00"
     },
     {
-     "titel": "Raalte improviseert tijdens stroomstoring: 'Tap werkt en lampen staan aan'",
-     "context": "Het is laat op de avond en nog altijd zitten 3000 huishoudens in de gemeente Raalte zonder stroom. De straten zijn donker en veel mensen konden vanavond niet eens koken. En zo zat ook Ton Zwakenberg, eigenaar van Brasserie Zwakenberg, met zijn handen in het haar. Hij had voor vanavond een kerstviering met 270 gasten op de planning staan, naast andere groepen die iets te vieren hadden. Al snel bego",
+     "titel": "Stroomvoorziening in Raalte en omgeving na ruim 40 uur volledig hersteld",
+     "context": "Heel Raalte en omgeving zijn weer voorzien van stroom. Sinds zaterdagavond 18.30 uur zaten nog 200 aansluitingen in het dorp Heino te wachten op stroom, maar ook daar is de storing nu verholpen. \"Sinds 22:15 uur hebben alle klanten in Raalte, Heino, Lemelerveld, Heeten en omgeving weer stroom\", schrijft Enexis . De netbeheerder werkt een deel van de nacht nog wel door om ook de reservecapaciteit o",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2643427",
+     "link": "https://nos.nl/l/2643564",
      "bron": "NOS",
-     "tijd": "22:55",
-     "sorteer": "2026-12-11T22:55:47+01:00"
+     "tijd": "22:40",
+     "sorteer": "2026-12-12T22:40:59+01:00"
     },
     {
      "titel": "Vliegveld Maastricht teleurgesteld over afwijzing Schipholdeal door provinciebestuur",
@@ -202,6 +178,24 @@
      "bron": "de Volkskrant",
      "tijd": "09:16",
      "sorteer": "2026-12-12T08:16:38+00:00"
+    },
+    {
+     "titel": "Storing voorbij: iedereen in Raalte en omgeving heeft weer stroom",
+     "context": "",
+     "rubrieken": [],
+     "link": "https://www.trouw.nl/binnenland/storing-voorbij-iedereen-in-raalte-en-omgeving-heeft-weer-stroom~ba1cfbfc/",
+     "bron": "Trouw",
+     "tijd": "22:49",
+     "sorteer": "2026-12-12T21:49:36+00:00"
+    },
+    {
+     "titel": "In Veenhuizen moesten orde en tucht van armen en landlopers ‘nuttige mensen’ maken",
+     "context": "",
+     "rubrieken": [],
+     "link": "https://www.trouw.nl/binnenland/in-veenhuizen-moesten-orde-en-tucht-van-armen-en-landlopers-nuttige-mensen-maken~b786d0b6/",
+     "bron": "Trouw",
+     "tijd": "22:00",
+     "sorteer": "2026-12-12T21:00:43+00:00"
     }
    ]
   },
@@ -391,70 +385,79 @@
    "emoji": "⚽",
    "items": [],
    "voetbal": {
-    "bijgewerkt": "18:00",
+    "bijgewerkt": "07:00",
     "uitslagen": [
+     {
+      "thuis": "PSV",
+      "uit": "Telstar",
+      "score": "",
+      "tijd": "12:15",
+      "bezig": "Scheduled",
+      "pec": false,
+      "wanneer": "vandaag 12:15"
+     },
+     {
+      "thuis": "FC Groningen",
+      "uit": "Feyenoord",
+      "score": "",
+      "tijd": "14:30",
+      "bezig": "Scheduled",
+      "pec": false,
+      "wanneer": "vandaag 14:30"
+     },
+     {
+      "thuis": "Willem II",
+      "uit": "ADO Den Haag",
+      "score": "",
+      "tijd": "14:30",
+      "bezig": "Scheduled",
+      "pec": false,
+      "wanneer": "vandaag 14:30"
+     },
+     {
+      "thuis": "AZ Alkmaar",
+      "uit": "NEC",
+      "score": "",
+      "tijd": "16:45",
+      "bezig": "Scheduled",
+      "pec": false,
+      "wanneer": "vandaag 16:45"
+     },
+     {
+      "thuis": "Ajax",
+      "uit": "Cambuur",
+      "score": "",
+      "tijd": "20:00",
+      "bezig": "Scheduled",
+      "pec": false,
+      "wanneer": "vandaag 20:00"
+     },
      {
       "thuis": "FC Utrecht",
       "uit": "Fortuna",
       "score": "1 - 0",
       "tijd": "16:30",
-      "bezig": "67'",
+      "bezig": "",
       "pec": false,
-      "wanneer": "vandaag 16:30"
+      "wanneer": "gisteren 16:30"
      },
      {
       "thuis": "Heerenveen",
       "uit": "Go Ahead Eagles",
-      "score": "",
+      "score": "3 - 0",
       "tijd": "18:45",
-      "bezig": "Scheduled",
+      "bezig": "",
       "pec": false,
-      "wanneer": "vandaag 18:45"
+      "wanneer": "gisteren 18:45"
      },
      {
       "thuis": "PEC Zwolle",
       "uit": "Excelsior",
-      "score": "",
+      "score": "0 - 2",
       "tijd": "21:00",
-      "bezig": "Scheduled",
+      "bezig": "",
       "pec": true,
-      "wanneer": "vandaag 21:00"
-     },
-     {
-      "thuis": "Heerenveen",
-      "uit": "Cambuur",
-      "score": "2 - 1",
-      "tijd": "12:15",
-      "bezig": "",
-      "pec": false,
-      "wanneer": "zondag 12:15"
-     },
-     {
-      "thuis": "Ajax",
-      "uit": "FC Utrecht",
-      "score": "4 - 0",
-      "tijd": "14:30",
-      "bezig": "",
-      "pec": false,
-      "wanneer": "zondag 14:30"
-     },
-     {
-      "thuis": "Go Ahead Eagles",
-      "uit": "FC Twente",
-      "score": "3 - 2",
-      "tijd": "14:30",
-      "bezig": "",
-      "pec": false,
-      "wanneer": "zondag 14:30"
-     },
-     {
-      "thuis": "ADO Den Haag",
-      "uit": "Excelsior",
-      "score": "0 - 0",
-      "tijd": "16:45",
-      "bezig": "",
-      "pec": false,
-      "wanneer": "zondag 16:45"
+      "wanneer": "gisteren 21:00"
      }
     ],
     "stand": [
@@ -468,6 +471,14 @@
      },
      {
       "plek": "2",
+      "team": "Heerenveen",
+      "gespeeld": "16",
+      "punten": "33",
+      "saldo": "+15",
+      "pec": false
+     },
+     {
+      "plek": "3",
       "team": "Ajax",
       "gespeeld": "15",
       "punten": "32",
@@ -475,19 +486,11 @@
       "pec": false
      },
      {
-      "plek": "3",
+      "plek": "4",
       "team": "FC Twente",
       "gespeeld": "15",
       "punten": "30",
       "saldo": "+19",
-      "pec": false
-     },
-     {
-      "plek": "4",
-      "team": "Heerenveen",
-      "gespeeld": "15",
-      "punten": "30",
-      "saldo": "+12",
       "pec": false
      },
      {
@@ -509,21 +512,29 @@
      {
       "plek": "7",
       "team": "Fortuna",
-      "gespeeld": "15",
+      "gespeeld": "16",
       "punten": "24",
-      "saldo": "0",
+      "saldo": "-1",
       "pec": false
      },
      {
       "plek": "8",
-      "team": "Go Ahead Eagles",
+      "team": "Excelsior",
       "gespeeld": "15",
       "punten": "20",
-      "saldo": "-7",
+      "saldo": "-9",
       "pec": false
      },
      {
       "plek": "9",
+      "team": "Go Ahead Eagles",
+      "gespeeld": "16",
+      "punten": "20",
+      "saldo": "-10",
+      "pec": false
+     },
+     {
+      "plek": "10",
       "team": "Cambuur",
       "gespeeld": "15",
       "punten": "19",
@@ -531,15 +542,15 @@
       "pec": false
      },
      {
-      "plek": "10",
-      "team": "Excelsior",
-      "gespeeld": "14",
-      "punten": "17",
-      "saldo": "-11",
+      "plek": "11",
+      "team": "FC Utrecht",
+      "gespeeld": "16",
+      "punten": "18",
+      "saldo": "-16",
       "pec": false
      },
      {
-      "plek": "11",
+      "plek": "12",
       "team": "FC Groningen",
       "gespeeld": "15",
       "punten": "17",
@@ -547,7 +558,7 @@
       "pec": false
      },
      {
-      "plek": "12",
+      "plek": "13",
       "team": "NEC",
       "gespeeld": "15",
       "punten": "17",
@@ -555,20 +566,12 @@
       "pec": false
      },
      {
-      "plek": "13",
-      "team": "PEC Zwolle",
-      "gespeeld": "15",
-      "punten": "17",
-      "saldo": "-9",
-      "pec": true
-     },
-     {
       "plek": "14",
-      "team": "FC Utrecht",
-      "gespeeld": "15",
-      "punten": "15",
-      "saldo": "-17",
-      "pec": false
+      "team": "PEC Zwolle",
+      "gespeeld": "16",
+      "punten": "17",
+      "saldo": "-11",
+      "pec": true
      },
      {
       "plek": "15",
@@ -604,7 +607,7 @@
      }
     ]
    },
-   "aantal": 7
+   "aantal": 8
   },
   {
    "id": "natuur",
@@ -612,20 +615,12 @@
    "emoji": "🌿",
    "items": [
     {
-     "titel": "Natuurjournaal 12 december 2026",
-     "toelichting": "Als eitje op de winter wachten: sleedoornpage- en slakkeneitjes zijn sporen van leven.",
+     "titel": "Natuurjournaal 13 december 2026",
+     "toelichting": "Tepelhoren en eikelboorder: hou ze in de gaten!",
      "bron": "Nature Today",
      "tijd": "06:45",
-     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36165",
-     "sorteer": "2026-12-12T05:45:00+00:00"
-    },
-    {
-     "titel": "Galloways brengen nieuwe dynamiek langs de Noor",
-     "toelichting": "Op het hellinggrasland Kattenroth bij Noorbeek in Zuid-Limburg breekt een nieuw tijdperk aan: een kleine kudde gallowayrunderen zorgt voortaan het hele jaar voor natuurlijke begrazing. Meer soorten planten en dieren zull",
-     "bron": "Nature Today",
-     "tijd": "07:00",
-     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36159",
-     "sorteer": "2026-12-12T06:00:00+00:00"
+     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36167",
+     "sorteer": "2026-12-13T05:45:00+00:00"
     },
     {
      "titel": "Genetische visatlas moet beheer en beleid een handje helpen",
@@ -634,6 +629,14 @@
      "tijd": "12:00",
      "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36163",
      "sorteer": "2026-12-12T11:00:00+00:00"
+    },
+    {
+     "titel": "De Pracht van de Nacht",
+     "toelichting": "Vleermuizen die geruisloos tussen bomen scheren, nachtvlinders die hun weg vinden naar nachtelijk bloeiende bloemen en knaagdieren die op jacht gaan naar voedsel: ook na zonsondergang bruisen onze steden en dorpen van he",
+     "bron": "Nature Today",
+     "tijd": "07:00",
+     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36166",
+     "sorteer": "2026-12-13T06:00:00+00:00"
     },
     {
      "titel": "Fossiele kaak onthult dat Spinosaurussen elkaar hevig te lijf gingen",
@@ -657,40 +660,40 @@
    "emoji": "🌤️",
    "items": [],
    "weer": {
-    "nu": 4.6,
-    "gevoel": 1.9,
-    "wind": "ZW 2",
+    "nu": 8.6,
+    "gevoel": 5.8,
+    "wind": "WZW 3",
     "station": "Heino",
-    "bericht": "De komende dagen is het grijs en zacht tot zeer zacht weer voor de tijd van het jaar. Ook de nachten verlopen uitzonderlijk zacht. Daarbij is het overwegend bewolkt met af en toe wat regen of motregen.Vanavond is het aanvankelijk droog en neemt vanuit het noordwesten de bewolking toe.",
-    "vandaag": "Vanavond is het aanvankelijk droog en neemt vanuit het noordwesten de bewolking toe. De laagste temperatuur wordt vanavond al bereikt, die varieert van 2 graden in het oosten en zuidoosten tot 6 graden aan zee.",
-    "temperatuur": "",
+    "bericht": "De komende tijd wordt de aangevoerde lucht zachter. Winterliefhebbers hoeven dan ook voorlopig niet te rekenen op sneeuw en ijs. Een groot deel van het land houdt het vandaag droog.",
+    "vandaag": "Een groot deel van het land houdt het vandaag droog. Vanochtend krijgt de zon in het westen en daarna ook in het midden van het land wat vaker de ruimte en blijft het droog.",
+    "temperatuur": "Aan het eind van de nacht was het zacht, met temperaturen die uiteenliepen van 6 graden in het oosten tot 10 graden in het zuidwesten.",
     "zwolle": {
-     "zin": "Voor Zwolle zelf: 3 tot 7 graden, 35% kans op neerslag, ruim 4 uur zon, wind uit het zuidwesten, kracht 3.",
-     "max": 7,
-     "min": 3,
-     "regenkans": 35,
-     "omschrijving": "lichte motregen"
+     "zin": "Voor Zwolle zelf: lichte regen, 4 tot 10 graden, 100% kans op neerslag, weinig zon, wind uit het westen, kracht 5.",
+     "max": 10,
+     "min": 4,
+     "regenkans": 100,
+     "omschrijving": "lichte regen"
     },
     "vooruit": "Wisselvallig met veel bewolking en af en toe regen. Vooral dinsdag zacht en tijdelijk droger.",
-    "omslag": null,
-    "min": "2",
-    "max": "7",
+    "omslag": "Vanaf dinsdag droog: de regenkans zakt van 100% naar 30%.",
+    "min": "6",
+    "max": "9",
     "regenkans": 100,
-    "zonkans": 30,
-    "omschrijving": "Afwisselend bewolkt met (mogelijk) wat lichte regen",
+    "zonkans": 0,
+    "omschrijving": "Zwaar bewolkt en regen",
     "morgen": {
      "omschrijving": "Zwaar bewolkt en regen",
-     "min": "6",
-     "max": "9",
+     "min": "7",
+     "max": "10",
      "regenkans": 100
     }
    }
   }
  ],
  "status": {
-  "ronde": "Avondbriefing",
-  "opgehaald": "18:00",
-  "blokken": 8,
+  "ronde": "Ochtendbriefing",
+  "opgehaald": "07:00",
+  "blokken": 7,
   "berichten": 35,
   "problemen": []
  }
