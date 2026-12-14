@@ -1,6 +1,6 @@
 {
- "naam": "Avondbriefing",
- "datum": "2026-12-13",
+ "naam": "Ochtendbriefing",
+ "datum": "2026-12-14",
  "blokken": [
   {
    "id": "duiding",
@@ -9,58 +9,64 @@
    "items": [],
    "duiding": [
     {
-     "titel": "ASML en eigen zeggenschap",
-     "tekst": "Oud-ASML-topman Wennink zegt een jaar na zijn rapport over de Nederlandse economie dat onze zelfbeschikking meer dan ooit in het gedrang is. Hij wijst onder meer naar de Straat van Hormuz. De Volkskrant schrijft dat de strijd om ASML en het Internationaal Strafhof laat zien hoe kwetsbaar middelgrote landen zijn.",
+     "titel": "Dodental aardbeving China liep op",
+     "tekst": "Trouw meldde om 03.38 uur 39 doden door de aardbeving in Gansu. De NOS en de Volkskrant hadden enkele uren later 61 doden en 121 gewonden. De berichten spreken elkaar niet tegen: het getal steeg in de loop van de nacht, en volgens de NOS kan het nog verder oplopen.",
      "verwijzingen": [
       {
-       "titel": "Strijd om ASML en Internationaal Strafhof etaleert kwetsbaarheid van middenmachten",
-       "link": "https://www.volkskrant.nl/buitenland/strijd-om-asml-en-internationaal-strafhof-etaleert-kwetsbaarheid-van-middenmachten~b3f2e3cb/",
+       "titel": "Tientallen doden en gewonden bij aardbeving in noorden van China",
+       "link": "https://nos.nl/l/2643745",
+       "bron": "NOS",
+       "tijd": "02:17"
+      },
+      {
+       "titel": "Reddingswerkers in China op zoek naar overlevenden aardbeving; dodental loopt op naar 61",
+       "link": "https://www.volkskrant.nl/buitenland/reddingswerkers-in-china-op-zoek-naar-overlevenden-aardbeving-dodental-loopt-op-naar-61~bec4c9d5/",
        "bron": "de Volkskrant",
-       "tijd": "06:00"
+       "tijd": "06:30"
       },
       {
-       "titel": "Onze soevereiniteit staat op het spel, stelt oud-ASML-topman Peter Wennink",
-       "link": "https://nos.nl/l/2643578",
-       "bron": "NOS",
-       "tijd": "01:51"
+       "titel": "Aardbeving met kracht van 5.8 in noordwesten van China eist vooralsnog 39 levens",
+       "link": "https://www.trouw.nl/buitenland/aardbeving-met-kracht-van-5-8-in-noordwesten-van-china-eist-vooralsnog-39-levens~bec4c9d5/",
+       "bron": "Trouw",
+       "tijd": "03:38"
       }
      ],
      "geschreven": "07:00"
     },
     {
-     "titel": "Asiel in Zwolle en Den Haag",
-     "tekst": "Op bedrijventerrein Voorsterpoort komt een azc naast een school. De school wilde de ingang op afstand hebben, en het COA heeft de ingangen van het terrein daarop aangepast. In de Tweede Kamer staat dinsdag een kort debat over het asielbeleid op de agenda, als vervolg op een overleg van eind oktober.",
+     "titel": "Salland 40 uur zonder stroom",
+     "tekst": "In Raalte en omgeving viel de stroom zeker 40 uur uit. Het tijdstip waarop alles weer zou werken schoof steeds op, en winkels gooiden karren vol gekoelde producten weg. Door dezelfde storing liep zaterdag langs de N337 een ontsnapte emoe.",
      "verwijzingen": [
       {
-       "titel": "School wilde de azc-ingang op afstand, het COA biedt daar een oplossing voor",
-       "link": "https://www.destentor.nl/zwolle/school-wilde-de-azc-ingang-op-afstand-het-coa-biedt-daar-een-oplossing-voor~aabcc966/",
+       "titel": "Stroomstoring legde niet alleen huizen plat, ook een emoe zag zijn kans schoon",
+       "link": "https://www.destentor.nl/zwolle/stroomstoring-legde-niet-alleen-huizen-plat-ook-een-emoe-zag-zijn-kans-schoon~aa7aa246/",
        "bron": "de Stentor",
-       "tijd": "08:00"
+       "tijd": "22:41"
       },
       {
-       "titel": "Tweeminutendebat Vreemdelingen- en asielbeleid (CD 29/10)",
-       "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A08078",
-       "bron": "Plenair debat (tweeminutendebat)",
-       "tijd": "dinsdag 15/12 16:50"
+       "titel": "Steeds schuift de eindtijd op: zo ging Salland om met een stroomcrisis van zeker 40 uur",
+       "link": "https://www.destentor.nl/raalte/steeds-schuift-de-eindtijd-op-zo-ging-salland-om-met-een-stroomcrisis-van-zeker-40-uur~abcba610/",
+       "bron": "de Stentor",
+       "tijd": "17:00"
       }
      ],
      "geschreven": "07:00"
     },
     {
-     "titel": "Nieuw spoorjaar, haperende start",
-     "tekst": "Vandaag gaat de nieuwe dienstregeling van NS in, met onder meer een directe spitstrein van Enschede naar Amsterdam. De nieuwe lijn van Coevorden naar Duitsland liep zaterdag bij de eerste ritten flinke vertraging op. De Duitse vervoerder spreekt van harde aanwijzingen voor sabotage.",
+     "titel": "Kamer praat over wegen en verzorgingsplaatsen",
+     "tekst": "De Kamer bespreekt deze week twee onderwerpen over wegen en vervoer. Maandag gaat het over het meerjarenplan voor infrastructuur, ruimte en vervoer. Dinsdag komt een wet aan bod over wie voorzieningen mag aanbieden op de verzorgingsplaatsen langs de snelweg. Het zijn agendapunten, er is nog niets besloten.",
      "verwijzingen": [
       {
-       "titel": "Nieuwe dienstregeling van NS van start met extra treinen en lijnnummers",
-       "link": "https://nos.nl/l/2643581",
-       "bron": "NOS",
-       "tijd": "05:58"
+       "titel": "Meerjarenprogramma Infrastructuur, Ruimte en Transport (MIRT) - reservering voor mogelijke voortzetting notaoverleg 7…",
+       "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A06719",
+       "bron": "Notaoverleg",
+       "tijd": "maandag 14/12 10:00"
       },
       {
-       "titel": "Vermoedelijk sabotage op nieuwe treinverbinding met Duitsland: flinke vertraging",
-       "link": "https://nos.nl/l/2643579",
-       "bron": "NOS",
-       "tijd": "03:12"
+       "titel": "Regels over de marktordening van het aanbod van voorzieningen op verzorgingsplaatsen (Wet voorzieningen…",
+       "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A07702",
+       "bron": "Plenair debat (wetgeving)",
+       "tijd": "dinsdag 15/12 17:15"
       }
      ],
      "geschreven": "07:00"
@@ -74,76 +80,67 @@
    "emoji": "🌍",
    "items": [
     {
-     "titel": "Ontplofte Servische fabriek produceerde mogelijk munitie voor Oekraïne",
-     "context": "Een dag na de ontploffing in de Servische plaats Baric is er nog steeds rook te zien op de plek waar de munitiefabriek stond. Van een groot gedeelte van de fabriek is niets meer over. In het plaatsje zelf zijn vandaag nog kleinere explosies te horen. Door de kracht van de ontploffingen van gisternacht is munitie die lag opgeslagen in de fabriek overal in Baric terechtgekomen. Gespecialiseerde redd",
+     "titel": "Nigeria is wereldwijd het dodelijkste land na Oekraïne, blijkt uit rapport",
+     "context": "Elke 34 minuten komt er in Nigeria iemand om het leven door een gewelddadig conflict. Dat staat in een rapport van het Armed Conflict Location & Event Data project (ACLED), een onafhankelijke organisatie die wereldwijd conflicten monitort. Daarmee is het West-Afrikaanse land het dodelijkste land ter wereld na Oekraïne. In Nigeria werden in het afgelopen jaar ruim 15.300 doden geregistreerd als gev",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2643647",
+     "link": "https://nos.nl/l/2643746",
      "bron": "NOS",
-     "tijd": "15:45",
-     "sorteer": "2026-12-13T15:45:01+01:00"
+     "tijd": "02:50",
+     "sorteer": "2026-12-14T02:50:04+01:00"
     },
     {
-     "titel": "Eisenkot kondigt langverwacht onderzoek aan naar fouten rond Hamas-aanval",
-     "context": "Israël lijkt aan de vooravond te staan van flinke veranderingen. Zo komt de nieuwe Israëlische premier Eisenkot zijn belofte na om een onderzoek te doen naar de terreuraanval van Hamas op 7 oktober 2023. En de nieuwe minister Lapid van Buitenlandse Zaken kondigde aan de banden met Spanje en Ierland te gaan herstellen. Eisenkots voorganger Netanyahu wist een onafhankelijk onderzoek naar de Hamas-aa",
+     "titel": "Tientallen doden en gewonden bij aardbeving in noorden van China",
+     "context": "In het noordwesten van China zijn zeker 61 doden gevallen en 121 mensen gewond geraakt door een aardbeving. Dat melden Chinese staatsmedia. Het aantal slachtoffers kan nog oplopen. De aardbeving was om 05.13 uur (lokale tijd) in de provincie Gansu, op zo'n 140 kilometer van de hoofdstad Lanzhou. De aardbeving had een kracht van 5,8, volgens staatsmedia. Het Amerikaanse geologische centrum USGS sch",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2643643",
+     "link": "https://nos.nl/l/2643745",
      "bron": "NOS",
-     "tijd": "15:21",
-     "sorteer": "2026-12-13T15:21:11+01:00"
+     "tijd": "02:17",
+     "sorteer": "2026-12-14T02:17:36+01:00"
     },
     {
-     "titel": "Ruim maand na tussentijdse verkiezingen VS zijn de laatste uitslagen bekend",
-     "context": "De laatste uitslagen van de tussentijdse verkiezingen in de VS zijn bekend. Twee Republikeinen wonnen zetels in de staat Louisiana, waar dit weekend tweede rondes werden gehouden voor zetels in het Huis van Afgevaardigden. In Louisiana moeten alle kandidaten, ongeacht hun partij, het tegen elkaar opnemen in de eerste ronde van de verkiezingen, begin november. Wint niemand gelijk een meerderheid va",
+     "titel": "Tientallen mijnwerkers vast in Indiase kolenmijn na explosie, twee doden",
+     "context": "In India zitten tientallen mijnwerkers na een explosie vast in een kolenmijn. Een reddingsoperatie is gaande. Volgens het persbureau Reuters zijn vijf personen gered, van wie twee later zijn overleden. De explosie was in de Chinakuri No. 3-kolenmijn in de industriestad Asansol, in de deelstaat West-Bengalen. De oorzaak wordt nog onderzocht, maar er wordt gewezen naar een mogelijk lek van methaanga",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2643625",
+     "link": "https://nos.nl/l/2643742",
      "bron": "NOS",
-     "tijd": "13:30",
-     "sorteer": "2026-12-13T13:30:03+01:00"
+     "tijd": "00:12",
+     "sorteer": "2026-12-14T00:12:42+01:00"
     },
     {
-     "titel": "Syriërs vieren twee jaar vrijheid, maar economisch herstel verloopt traag",
-     "context": "Op het Omayyadenplein in Damascus wapperden afgelopen dinsdag duizenden vlaggen met drie rode sterren boven een mensenmassa. De Syriërs vierden er de val van het Assad-regime, deze week twee jaar geleden, net als op veel andere plekken in het land. \"Het is werkelijk waar prachtig\", zegt de Syrische fotojournalist Omar Haj Kadour. \"Voor het eerst zie ik dat het land trots is op een nationale feestd",
+     "titel": "Servië schroeft veiligheidsmaatregelen op, dodental van explosies naar 14",
+     "context": "Servië heeft de beveiliging bij militaire locaties en faciliteiten van de defensie-industrie opgeschroefd. Interim-president Cupic heeft dat bekendgemaakt na een bijeenkomst van de Nationale Veiligheidsraad, een dag na de verwoestende ontploffingen in een munitiefabriek. Cupic zei dat hij niet wil speculeren over de oorzaak van de explosies , maar dat hij wel zorgen heeft over de veiligheid van an",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2643615",
+     "link": "https://nos.nl/l/2643717",
      "bron": "NOS",
-     "tijd": "11:56",
-     "sorteer": "2026-12-13T11:56:43+01:00"
+     "tijd": "21:13",
+     "sorteer": "2026-12-13T21:13:50+01:00"
     },
     {
-     "titel": "Twee doden bij dancefestival Sydney, drie andere bezoekers naar ziekenhuis",
-     "context": "Bij een dancefestival in Sydney zijn dit weekend twee doden gevallen. Drie andere bezoekers van EPIK raakten ook onwel en moesten in het ziekenhuis worden opgenomen. Er is nog niet bekendgemaakt wat er is gebeurd, maar in Australische media wordt gespeculeerd over het gebruik van drugs. Mogelijk is er iets fout gegaan in combinatie met de hoge zomertemperaturen in het land. De politie doet daar mo",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2643612",
-     "bron": "NOS",
-     "tijd": "11:18",
-     "sorteer": "2026-12-13T11:18:35+01:00"
-    },
-    {
-     "titel": "Britse klokkenluider Maggie Oliver krijgt na 20 jaar eindelijk erkenning",
+     "titel": "Reddingswerkers in China op zoek naar overlevenden aardbeving; dodental loopt op naar 61",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/britse-klokkenluider-maggie-oliver-krijgt-na-20-jaar-eindelijk-erkenning~b5066fe1/",
+     "link": "https://www.volkskrant.nl/buitenland/reddingswerkers-in-china-op-zoek-naar-overlevenden-aardbeving-dodental-loopt-op-naar-61~bec4c9d5/",
      "bron": "de Volkskrant",
-     "tijd": "17:41",
-     "sorteer": "2026-12-13T16:41:00+00:00"
+     "tijd": "06:30",
+     "sorteer": "2026-12-14T05:30:00+00:00"
     },
     {
-     "titel": "Financiers van ‘prins’ Andrew reisden in 2011 naar Noord-Korea, schrijft BBC na inzage in e-mails",
+     "titel": "In Ruslands grootste dronefabriek bepalen computerspellen en paintballtoernooien het salaris",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/financiers-van-prins-andrew-reisden-in-2011-naar-noord-korea-schrijft-bbc-na-inzage-in-e-mails~b61a3c8c0/",
+     "link": "https://www.volkskrant.nl/buitenland/in-ruslands-grootste-dronefabriek-bepalen-computerspellen-en-paintballtoernooien-het-salaris~b931e270/",
      "bron": "de Volkskrant",
-     "tijd": "17:35",
-     "sorteer": "2026-12-13T16:35:38+00:00"
+     "tijd": "05:00",
+     "sorteer": "2026-12-14T04:00:04+00:00"
     },
     {
-     "titel": "Doden door Houthi-aanval in zuidelijke kuststad in Jemen",
+     "titel": "Aardbeving met kracht van 5.8 in noordwesten van China eist vooralsnog 39 levens",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.trouw.nl/buitenland/live-oorlog-midden-oosten-iran-vijf-tankers-op-mijnen-gelopen-in-straat-van-hormuz~b4cda6da/",
+     "link": "https://www.trouw.nl/buitenland/aardbeving-met-kracht-van-5-8-in-noordwesten-van-china-eist-vooralsnog-39-levens~bec4c9d5/",
      "bron": "Trouw",
-     "tijd": "17:59",
-     "sorteer": "2026-12-13T16:59:00+00:00"
+     "tijd": "03:38",
+     "sorteer": "2026-12-14T02:38:00+00:00"
     }
    ]
   },
@@ -153,49 +150,40 @@
    "emoji": "🇳🇱",
    "items": [
     {
-     "titel": "Fietser in Alkmaar zwaargewond door explosie bij prullenbak in park",
-     "context": "In Alkmaar is gisterochtend iemand zwaargewond geraakt door een explosie in een park. Volgens de politie fietste het slachtoffer in de vroege ochtend langs een prullenbak toen daarin een explosief afging. De explosie in het park aan de Oosterhoutlaan was rond 05.45 uur. De fietser is met ernstige verwondingen naar het ziekenhuis gebracht, schrijft de regionale omroep NH . Over de identiteit en de ",
+     "titel": "Boze Feyenoord-supporters proberen spelersbus te openen bij trainingscomplex",
+     "context": "Een grote groep boze Feyenoord-supporters heeft zondagavond de spelersbus opgewacht bij trainingscomplex 1908. Dat gebeurde nadat Feyenoord eerder op de dag met 6-5 onderuit was gegaan bij FC Groningen. De supporters zijn woedend nu hun club al elf wedstrijden op rij niet heeft gewonnen. Ze trokken meermaals de deur van de geblindeerde bus open, maar de beveiliger die in de bus aanwezig was kon de",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2643674",
+     "link": "https://nos.nl/l/2643727",
      "bron": "NOS",
-     "tijd": "17:14",
-     "sorteer": "2026-12-13T17:14:12+01:00"
+     "tijd": "21:52",
+     "sorteer": "2026-12-13T21:52:59+01:00"
     },
     {
-     "titel": "13/12 in Nieuwsuur: Wel Poetin, geen Zekensky bij G20 niet • Nationale Opera in Kyiv weer open",
-     "context": "Poetin neemt deel aan G20, Zelensky niet De Russische president Vladimir Poetin zal online deelnemen aan de G20-top morgen in Miami, Florida. Poetin is sinds de grootschalige Russische invasie in Oekraïne in februari 2022 niet meer bij een G20-top geweest. De Oekraïense president Volodymyr Zelensky is naar eigen zeggen niet uitgenodigd voor de top, Donald Trump gasttheer is. Zelensky uitte gistere",
+     "titel": "Eeuwenoude, dikke zomereik in Laren omgevallen: 'Wortels konden hem niet meer dragen'",
+     "context": "De Dikke Boom in het Gelderse Laren is niet meer. De zomereik, die stamt uit de tijd van Willem van Oranje en Shakespeare, viel in de nacht van zaterdag op zondag om. De boom gold als de dikste eik in Nederland. \"Ongelofelijk, Dikke Boom is omgevallen. Wie kent hem niet\", zegt de eigenaresse van de boom, Sophia van der Borch, in een filmpje op sociale media. Volgens haar konden de wortels de boom,",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2643655",
+     "link": "https://nos.nl/l/2643719",
      "bron": "NOS",
-     "tijd": "16:05",
-     "sorteer": "2026-12-13T16:05:46+01:00"
+     "tijd": "21:28",
+     "sorteer": "2026-12-13T21:28:28+01:00"
     },
     {
-     "titel": "Gemeenten waarschuwen: straks tekort van 4 miljard per jaar voor jeugdzorg",
-     "context": "Het minderheidskabinet krijgt een miljardenclaim van gemeenten op zijn bordje. Gemeenten zeggen zo'n 4 miljard euro per jaar extra nodig te hebben om de jeugdzorg te kunnen betalen. Komt dat geld er niet, dan stappen ze naar de rechter. Tien jaar geleden is afgesproken dat de gemeenten de jeugdzorg regelen en betalen. Zij krijgen geld van de landelijke overheid, maar gebleken is dat het minder is ",
+     "titel": "Zacht en nog zachter: koud weer in geen velden of wegen te bekennen",
+     "context": "De dagen zijn kort en overal klinkt al kerstmuziek, maar kou en sneeuw zijn in Nederland voorlopig ver te zoeken. Het is zacht met een graad of 10 en de komende dagen wordt het alleen nog maar zachter. Eerlijk is eerlijk, voor sneeuw en ijs in december heb je behoorlijk wat geluk nodig, want de gemiddelde temperatuur overdag in december is tegenwoordig ruim 6,5 graden. Van de drie wintermaanden is",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2643654",
+     "link": "https://nos.nl/l/2643706",
      "bron": "NOS",
-     "tijd": "16:03",
-     "sorteer": "2026-12-13T16:03:09+01:00"
+     "tijd": "19:31",
+     "sorteer": "2026-12-13T19:31:57+01:00"
     },
     {
-     "titel": "Vrachtschip vastgelopen op Westerschelde, poging tot vlottrekken mislukt",
-     "context": "Op de Westerschelde is ter hoogte van het dorp Hoofdplaat een groot containerschip vastgelopen. Het gaat om het schip Ambition dat onderweg is naar Antwerpen. Het volgeladen vrachtschip van ruim 350 meter lang is vanochtend vroeg net buiten de vaargeul vastgelopen. Hoe dit kon gebeuren is niet bekend. Rond 08.45 uur is met meerdere sleepboten een poging gedaan het schip vlot te trekken, maar omdat",
+     "titel": "Sleepboten trekken vastgelopen containerschip op Westerschelde los",
+     "context": "Het grote containerschip dat zondagochtend op de Westerschelde vastliep, is weer losgetrokken, meldt Rijkswaterstaat. Het schip, de Ambition, was onderweg naar Antwerpen. Ter hoogte van het dorp Hoofdplaat voer het op een zandbank. Mogelijk had het schip te maken met motorproblemen waardoor het buiten de vaargeul was geraakt, schrijft Omroep Zeeland . Zo werd het schip losgetrokken: Eerdere poging",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2643614",
+     "link": "https://nos.nl/l/2643681",
      "bron": "NOS",
-     "tijd": "11:30",
-     "sorteer": "2026-12-13T11:30:47+01:00"
-    },
-    {
-     "titel": "Fietser (26) overleden na ongeluk in centrum Amsterdam",
-     "context": "Na een ongeluk op de Amsterdamse Vijzelgracht is gisteravond een 26-jarige fietser overleden. Het slachtoffer moest worden gereanimeerd en is naar het ziekenhuis overgebracht, waar hij later overleed. Het is volgens de politie niet duidelijk wat er is misgegaan. De man uit Hilversum kwam rond 22.30 uur ten val in de buurt van de tramrails in de straat; het is nog niet duidelijk waardoor. Er wordt ",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2643603",
-     "bron": "NOS",
-     "tijd": "10:23",
-     "sorteer": "2026-12-13T10:23:59+01:00"
+     "tijd": "18:00",
+     "sorteer": "2026-12-13T18:00:40+01:00"
     },
     {
      "titel": "Foto met kat leverde politicus Aad Kosto na aanslag golf van sympathie op",
@@ -207,31 +195,31 @@
      "sorteer": "2026-12-13T17:10:44+01:00"
     },
     {
-     "titel": "‘De puzzel viel in elkaar: we hebben hier een seriemoordenaar’",
+     "titel": "Jaarlijks honderden verzoeken om juridische hulp na conflict met rijschool",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/mensen/de-puzzel-viel-in-elkaar-we-hebben-hier-een-seriemoordenaar~bb4195d1/",
+     "link": "https://www.volkskrant.nl/binnenland/jaarlijks-honderden-verzoeken-om-juridische-hulp-na-conflict-met-rijschool~b2af0793/",
      "bron": "de Volkskrant",
-     "tijd": "17:00",
-     "sorteer": "2026-12-13T16:00:04+00:00"
+     "tijd": "06:00",
+     "sorteer": "2026-12-14T05:00:15+00:00"
     },
     {
-     "titel": "Oud-staatssecretaris Aad Kosto overleden, overleefde bomaanslag",
+     "titel": "Als de gemeente niet luistert, doen de buren het gewoon zelf: buurtwerk nieuwe stijl is in opkomst",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/binnenland/oud-staatssecretaris-aad-kosto-overleden-overleefde-bomaanslag~bb949761/",
+     "link": "https://www.volkskrant.nl/binnenland/als-de-gemeente-niet-luistert-doen-de-buren-het-gewoon-zelf-buurtwerk-nieuwe-stijl-is-in-opkomst~ba0ba3a8/",
      "bron": "de Volkskrant",
-     "tijd": "15:24",
-     "sorteer": "2026-12-13T14:24:35+00:00"
+     "tijd": "05:00",
+     "sorteer": "2026-12-14T04:00:11+00:00"
     },
     {
-     "titel": "Wat betekent het voor nabestaanden als een moordzaak verandert in entertainment?",
+     "titel": "Waarom wordt de ene XR-demonstrant wel veroordeeld en de andere niet?",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.trouw.nl/binnenland/wat-betekent-het-voor-nabestaanden-als-een-moordzaak-verandert-in-entertainment~b05d25fe/",
+     "link": "https://www.trouw.nl/binnenland/waarom-wordt-de-ene-xr-demonstrant-wel-veroordeeld-en-de-andere-niet~b142d957/",
      "bron": "Trouw",
-     "tijd": "15:02",
-     "sorteer": "2026-12-13T14:02:00+00:00"
+     "tijd": "22:00",
+     "sorteer": "2026-12-13T21:00:18+00:00"
     }
    ]
   },
@@ -240,6 +228,33 @@
    "titel": "Zwolle en omgeving",
    "emoji": "📍",
    "items": [
+    {
+     "titel": "Stroomstoring legde niet alleen huizen plat, ook een emoe zag zijn kans schoon",
+     "context": "Een loslopende hond of kat, daar kijkt de dierenambulance niet van op. Maar zaterdag kwam een melding binnen van een heel ander dier: langs de N337 liep een ontsnapte emoe.",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/zwolle/stroomstoring-legde-niet-alleen-huizen-plat-ook-een-emoe-zag-zijn-kans-schoon~aa7aa246/",
+     "bron": "de Stentor",
+     "tijd": "22:41",
+     "sorteer": "2026-12-13T21:41:00+00:00"
+    },
+    {
+     "titel": "Trijntje (83) parkeert haar auto pal voor de Zwolse trots, maar dat gaat straks niet meer: ‘Ze vergeten de oude mensen’",
+     "context": "Trijntje Otten zet haar auto nu al buiten de parkeervakken bij de Peperbus. Volgens haar is er tijdens de mis nauwelijks een plekje te vinden. Toch kiest de gemeente Zwolle ervoor 65 parkeerplaatsen rond het Zwolse icoon te schrappen, om het prettiger te maken voor fietsers en voetgangers.",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/zwolle/trijntje-83-parkeert-haar-auto-pal-voor-de-zwolse-trots-maar-dat-gaat-straks-niet-meer-ze-vergeten-de-oude-mensen~a3b776f5/",
+     "bron": "de Stentor",
+     "tijd": "20:00",
+     "sorteer": "2026-12-13T19:00:00+00:00"
+    },
+    {
+     "titel": "De voetballers van Heino en hun trainer zijn nog niet op elkaar uitgekeken en juist daarom vertrekt hij",
+     "context": "Na drie seizoenen vertrekt Jacob Grooten bij Heino. De Dalfsenaar gaat volgend seizoen bij Staphorst aan de slag. Na zijn afscheidstournee als trainer van Heino hoopt hij vooral door de voordeur naar buiten te kunnen.",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/amateurvoetbal/de-voetballers-van-heino-en-hun-trainer-zijn-nog-niet-op-elkaar-uitgekeken-en-juist-daarom-vertrekt-hij~a96f5edf/",
+     "bron": "de Stentor",
+     "tijd": "18:00",
+     "sorteer": "2026-12-13T17:00:00+00:00"
+    },
     {
      "titel": "Steeds schuift de eindtijd op: zo ging Salland om met een stroomcrisis van zeker 40 uur",
      "context": "Mensen met zaklampen op hun voorhoofd. Karren vol gekoelde producten die in de container gaan. En een deadline die blijft verschuiven. Reconstructie van twee dagen stroomcrisis in Raalte en omgeving.",
@@ -259,31 +274,30 @@
      "sorteer": "2026-12-13T13:30:17+00:00"
     },
     {
-     "titel": "Nieuwe spoorlijn naar Duitsland chaotisch van start: mogelijk sabotage en uitval van treinen",
-     "context": "De Duitse politie vermoedt dat de nieuwe treinverbinding tussen Coevorden en het Duitse Bad Bentheim is gesaboteerd. Treinreizigers uit de regio kunnen via deze verbinding snel en gemakkelijk naar Duitse kerstmarkten reizen.",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/binnenland/nieuwe-spoorlijn-naar-duitsland-chaotisch-van-start-mogelijk-sabotage-en-uitval-van-treinen~a537bb00/",
-     "bron": "de Stentor",
-     "tijd": "13:39",
-     "sorteer": "2026-12-13T12:39:00+00:00"
+     "titel": "Camperbusje botst tegen vangrail op toerit A28",
+     "context": "Op de toerit van de A28 bij Zwolle, in de richting van Amersfoort, heeft zondagmiddag rond 15.45 uur een eenzijdig ongeval plaatsgevonden. Een camperbusje gleed ... Lees meer",
+     "rubrieken": [
+      "112",
+      "Zwolle"
+     ],
+     "link": "https://1zwolle.nl/nieuws/219928/camperbusje-botst-tegen-vangrail-op-toerit-a28.html",
+     "bron": "Weblog Zwolle",
+     "tijd": "20:21",
+     "sorteer": "2026-12-13T19:21:27+00:00"
     },
     {
-     "titel": "Daar is het lelijkste gezicht van PEC Zwolle ineens weer: ‘Gewoon dingen durven, speel met ballen’",
-     "context": "Wanneer je voetballer van PEC Zwolle bent, kun je altijd een wedstrijd verliezen. Tegen Excelsior (0-2) gaat het om de manier waarop, omdat het zelfs doet denken aan die horrormiddag tegen Feyenoord. Hoe is dat nu weer mogelijk?",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/pec-zwolle/daar-is-het-lelijkste-gezicht-van-pec-zwolle-ineens-weer-gewoon-dingen-durven-speel-met-ballen~af921f50/",
-     "bron": "de Stentor",
-     "tijd": "12:51",
-     "sorteer": "2026-12-13T11:51:00+00:00"
-    },
-    {
-     "titel": "Dit jubileum verdient eigenlijk geen aandacht, vindt de theaterschool die er al 25 jaar vrijwel zonder subsidie zit",
-     "context": "Al 25 jaar draait theaterschool Xapp in Zwolle naar eigen zeggen vrijwel zonder subsidie. Dat jubileum viert de school met een aanpak die al die jaren onveranderd is gebleven: „Het belangrijkste is dat je jezelf kunt zijn.”",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/zwolle/dit-jubileum-verdient-eigenlijk-geen-aandacht-vindt-de-theaterschool-die-er-al-25-jaar-vrijwel-zonder-subsidie-zit~a69a7294/",
-     "bron": "de Stentor",
-     "tijd": "12:00",
-     "sorteer": "2026-12-13T11:00:49+00:00"
+     "titel": "De Oversteek #6: ‘We mogen niet starten!’",
+     "context": "Tweeënhalf jaar hebben Carla, Ineke en Trea toegewerkt naar dit moment. 12 december stond al die tijd met grote letters in hun agenda: de dag ... Lees meer",
+     "rubrieken": [
+      "Algemeen",
+      "grannies on waves",
+      "worlds toughest row",
+      "Zwartewaterland"
+     ],
+     "link": "https://1zwolle.nl/nieuws/219911/de-oversteek-6-we-mogen-niet-starten.html",
+     "bron": "Weblog Zwolle",
+     "tijd": "20:09",
+     "sorteer": "2026-12-13T19:09:07+00:00"
     },
     {
      "titel": "Na 2,5 jaar maakt De Vier Jaargetijden in Zwolle eindelijk comeback",
@@ -312,31 +326,6 @@
      "bron": "Weblog Zwolle",
      "tijd": "12:30",
      "sorteer": "2026-12-13T11:30:19+00:00"
-    },
-    {
-     "titel": "Circustent in het centrum van Zwolle: tonnen beton en een vleugje Hollywood",
-     "context": "Als je over de Rodetorenbrug de Zwolse binnenstad inloopt, kun je er niet omheen. Op het plein staat een grote witte circustent. Organisator Frens Jorian ... Lees meer",
-     "rubrieken": [
-      "Algemeen"
-     ],
-     "link": "https://1zwolle.nl/nieuws/219634/circustent-in-het-centrum-van-zwolle-tonnen-beton-en-een-vleugje-hollywood.html",
-     "bron": "Weblog Zwolle",
-     "tijd": "11:01",
-     "sorteer": "2026-12-13T10:01:00+00:00"
-    },
-    {
-     "titel": "Wandeltocht voor chocoholics voor vijfde keer in Zwolse binnenstad",
-     "context": "Chocolade snoepen en wandelen langs de verlichting in de historische binnenstad kan op woensdag 30 december. Bonbonnerie Borrel organiseert dan voor de vijfde keer de ... Lees meer",
-     "rubrieken": [
-      "Algemeen",
-      "ChocolateWalk",
-      "Winters Zwolle",
-      "Zwolle"
-     ],
-     "link": "https://1zwolle.nl/nieuws/219705/wandeltocht-voor-chocoholics-voor-vijfde-keer-in-zwolse-binnenstad.html",
-     "bron": "Weblog Zwolle",
-     "tijd": "09:03",
-     "sorteer": "2026-12-13T08:03:00+00:00"
     }
    ]
   },
@@ -417,7 +406,7 @@
    "emoji": "⚽",
    "items": [],
    "voetbal": {
-    "bijgewerkt": "18:00",
+    "bijgewerkt": "07:00",
     "uitslagen": [
      {
       "thuis": "PSV",
@@ -426,7 +415,7 @@
       "tijd": "12:15",
       "bezig": "",
       "pec": false,
-      "wanneer": "vandaag 12:15"
+      "wanneer": "gisteren 12:15"
      },
      {
       "thuis": "FC Groningen",
@@ -435,7 +424,7 @@
       "tijd": "14:30",
       "bezig": "",
       "pec": false,
-      "wanneer": "vandaag 14:30"
+      "wanneer": "gisteren 14:30"
      },
      {
       "thuis": "Willem II",
@@ -444,25 +433,25 @@
       "tijd": "14:30",
       "bezig": "",
       "pec": false,
-      "wanneer": "vandaag 14:30"
+      "wanneer": "gisteren 14:30"
      },
      {
       "thuis": "AZ Alkmaar",
       "uit": "NEC",
       "score": "0 - 1",
       "tijd": "16:45",
-      "bezig": "57'",
+      "bezig": "",
       "pec": false,
-      "wanneer": "vandaag 16:45"
+      "wanneer": "gisteren 16:45"
      },
      {
       "thuis": "Ajax",
       "uit": "Cambuur",
-      "score": "",
+      "score": "2 - 1",
       "tijd": "20:00",
-      "bezig": "Scheduled",
+      "bezig": "",
       "pec": false,
-      "wanneer": "vandaag 20:00"
+      "wanneer": "gisteren 20:00"
      },
      {
       "thuis": "FC Utrecht",
@@ -471,7 +460,7 @@
       "tijd": "16:30",
       "bezig": "",
       "pec": false,
-      "wanneer": "gisteren 16:30"
+      "wanneer": "zaterdag 16:30"
      },
      {
       "thuis": "Heerenveen",
@@ -480,7 +469,7 @@
       "tijd": "18:45",
       "bezig": "",
       "pec": false,
-      "wanneer": "gisteren 18:45"
+      "wanneer": "zaterdag 18:45"
      },
      {
       "thuis": "PEC Zwolle",
@@ -489,7 +478,7 @@
       "tijd": "21:00",
       "bezig": "",
       "pec": true,
-      "wanneer": "gisteren 21:00"
+      "wanneer": "zaterdag 21:00"
      }
     ],
     "stand": [
@@ -503,18 +492,18 @@
      },
      {
       "plek": "2",
-      "team": "Heerenveen",
+      "team": "Ajax",
       "gespeeld": "16",
-      "punten": "33",
-      "saldo": "+15",
+      "punten": "35",
+      "saldo": "+25",
       "pec": false
      },
      {
       "plek": "3",
-      "team": "Ajax",
-      "gespeeld": "15",
-      "punten": "32",
-      "saldo": "+24",
+      "team": "Heerenveen",
+      "gespeeld": "16",
+      "punten": "33",
+      "saldo": "+15",
       "pec": false
      },
      {
@@ -528,9 +517,9 @@
      {
       "plek": "5",
       "team": "AZ Alkmaar",
-      "gespeeld": "15",
+      "gespeeld": "16",
       "punten": "27",
-      "saldo": "+11",
+      "saldo": "+10",
       "pec": false
      },
      {
@@ -567,6 +556,14 @@
      },
      {
       "plek": "10",
+      "team": "NEC",
+      "gespeeld": "16",
+      "punten": "20",
+      "saldo": "-1",
+      "pec": false
+     },
+     {
+      "plek": "11",
       "team": "Go Ahead Eagles",
       "gespeeld": "16",
       "punten": "20",
@@ -574,27 +571,19 @@
       "pec": false
      },
      {
-      "plek": "11",
-      "team": "Cambuur",
-      "gespeeld": "15",
-      "punten": "19",
-      "saldo": "-2",
-      "pec": false
-     },
-     {
       "plek": "12",
-      "team": "FC Utrecht",
+      "team": "Cambuur",
       "gespeeld": "16",
-      "punten": "18",
-      "saldo": "-16",
+      "punten": "19",
+      "saldo": "-3",
       "pec": false
      },
      {
       "plek": "13",
-      "team": "NEC",
-      "gespeeld": "15",
-      "punten": "17",
-      "saldo": "-2",
+      "team": "FC Utrecht",
+      "gespeeld": "16",
+      "punten": "18",
+      "saldo": "-16",
       "pec": false
      },
      {
@@ -647,20 +636,20 @@
    "emoji": "🌿",
    "items": [
     {
-     "titel": "Natuurjournaal 13 december 2026",
-     "toelichting": "Tepelhoren en eikelboorder: hou ze in de gaten!",
+     "titel": "Natuurjournaal 14 december 2026",
+     "toelichting": "Drieteenstrandloper heeft permanent wintertenen en zandtulpje houdt poot stijf in de zeereep.",
      "bron": "Nature Today",
      "tijd": "06:45",
-     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36167",
-     "sorteer": "2026-12-13T05:45:00+00:00"
+     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36168",
+     "sorteer": "2026-12-14T05:45:00+00:00"
     },
     {
-     "titel": "De Pracht van de Nacht",
-     "toelichting": "Vleermuizen die geruisloos tussen bomen scheren, nachtvlinders die hun weg vinden naar nachtelijk bloeiende bloemen en knaagdieren die op jacht gaan naar voedsel: ook na zonsondergang bruisen onze steden en dorpen van he",
+     "titel": "Lange winteravonden? Larvenhuidjes determineren!",
+     "toelichting": "De winter is geen libellentijd. De twee soorten winterjuffers zitten weggekropen en alle andere komen als larve of eitje de winter door. Toch kun je nog wel aan libellen werken, want de lange avonden zijn prima om larven",
      "bron": "Nature Today",
      "tijd": "07:00",
-     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36166",
-     "sorteer": "2026-12-13T06:00:00+00:00"
+     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36170",
+     "sorteer": "2026-12-14T06:00:00+00:00"
     },
     {
      "titel": "Kustwetenschapper Romy Hulskamp over de natuur zijn gang laten gaan: ”De zandmotor is een grote inspiratiebron”",
@@ -684,35 +673,35 @@
    "emoji": "🌤️",
    "items": [],
    "weer": {
-    "nu": 8.3,
-    "gevoel": 5.8,
-    "wind": "W 3",
+    "nu": 7.9,
+    "gevoel": 6.0,
+    "wind": "ZW 2",
     "station": "Heino",
-    "bericht": "De komende tijd wordt de aangevoerde lucht zachter. Winterliefhebbers hoeven dan ook voorlopig niet te rekenen op sneeuw en ijs. Een groot deel van het land houdt het vandaag droog.",
-    "vandaag": "Een groot deel van het land houdt het vandaag droog. Vanavond domineert de bewolking, maar met name in het noorden en westen kan het ook af en toe helder zijn.",
-    "temperatuur": "De middagtemperatuur varieert van 9 graden in het oosten tot 11 graden in Zeeland.",
+    "bericht": "De komende dagen staan geheel in het teken van hoge temperaturen voor de tijd van het jaar. Vandaag moet rekening worden gehouden met druilerig weer met regen en motregen, later vanmiddag voornamelijk in het noorden en oosten van het land.Vanochtend is het bewolkt met in het noorden en oosten regenachtig weer. In de loop van de ochtend breidt de regen zich vanuit het noordwesten uit richting het zuidoosten, met af en toe regen en motregen.",
+    "vandaag": "Vandaag moet rekening worden gehouden met druilerig weer met regen en motregen, later vanmiddag voornamelijk in het noorden en oosten van het land. Vanochtend is het bewolkt met in het noorden en oosten regenachtig weer.",
+    "temperatuur": "Het is zacht met een middagtemperatuur die uiteenloopt van 9 graden in het uiterste noordoosten tot 11 graden in de zuidwestelijke helft van het land.",
     "zwolle": null,
-    "vooruit": "Vrij zacht, bewolkt en wisselvallig weer met elke dag regen of buien m.u.v. dinsdag en woensdag. Vrijdag en zaterdag ook vrij veel wind.",
-    "omslag": "Vanaf dinsdag droog: de regenkans zakt van 80% naar 20%.",
-    "min": "6",
+    "vooruit": "Vrij zacht, overwegend bewolkt en wisselvallig weer met elke dag grote kans op regen m.u.v. dinsdag en woensdag. In het weekend ook vrij veel wind.",
+    "omslag": "Vanaf morgen droog: de regenkans zakt van 100% naar 30%.",
+    "min": "7",
     "max": "10",
     "regenkans": 100,
     "zonkans": 0,
     "omschrijving": "Zwaar bewolkt en regen",
     "morgen": {
-     "omschrijving": "Zwaar bewolkt en regen",
-     "min": "7",
-     "max": "10",
-     "regenkans": 80
+     "omschrijving": "Zwaar bewolkt",
+     "min": "10",
+     "max": "11",
+     "regenkans": 30
     }
    }
   }
  ],
  "status": {
-  "ronde": "Avondbriefing",
-  "opgehaald": "18:00",
-  "blokken": 8,
-  "berichten": 38,
+  "ronde": "Ochtendbriefing",
+  "opgehaald": "07:00",
+  "blokken": 7,
+  "berichten": 36,
   "problemen": [
    "weer Dalfsen: HTTP 503"
   ]
