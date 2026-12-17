@@ -1,6 +1,6 @@
 {
- "naam": "Avondbriefing",
- "datum": "2026-12-16",
+ "naam": "Ochtendbriefing",
+ "datum": "2026-12-17",
  "blokken": [
   {
    "id": "duiding",
@@ -9,101 +9,70 @@
    "items": [],
    "duiding": [
     {
-     "titel": "Gebarentaal bij kabinet en 112",
-     "tekst": "De Kamer nam twee voorstellen aan om doven en slechthorenden beter te bereiken: een gebarentolk bij alle persconferenties van het kabinet, en 112 dag en nacht bereikbaar via een tolk gebarentaal. Aanleiding voor het eerste was dat de recente kabinetscrisis voor hen moeilijk te volgen was.",
+     "titel": "Zwolle krijgt dubbele opvangopdracht",
+     "tekst": "Zwolle moet 841 opvangplekken voor asielzoekers regelen, bijna het dubbele van de 445 die de gemeente bij de provincie had aangeboden. Hardenberg, tientallen kilometers verderop, hoeft er geen enkele nieuwe plek bij te regelen. De Stentor legt in een analyse uit hoe de minister de opvang over Oost-Nederland verdeelt.",
      "verwijzingen": [
       {
-       "titel": "Kabinet moet gebarentolk regelen bij alle persconferenties, vindt de Kamer",
-       "link": "https://nos.nl/l/2644064",
-       "bron": "NOS politiek",
-       "tijd": "18:56"
+       "titel": "Zo verdeelt de minister de asielopvang in Oost-Nederland",
+       "link": "https://www.destentor.nl/binnenland/zo-verdeelt-de-minister-de-asielopvang-in-oost-nederland~a5e2e11d/",
+       "bron": "de Stentor",
+       "tijd": "19:00"
       },
       {
-       "titel": "Motie van het lid Maeijer over zorgen dat 112 zo snel mogelijk dag en nacht via een tolk Nederlandse Gebarentaal bereikbaar is",
-       "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z28040",
-       "bron": "motie aangenomen",
-       "tijd": ""
+       "titel": "Zwolle moet meer plekken regelen voor asielzoekers",
+       "link": "https://1zwolle.nl/nieuws/220371/zwolle-moet-meer-plekken-regelen-voor-asielzoekers.html",
+       "bron": "Weblog Zwolle",
+       "tijd": "17:33"
       }
      ],
      "geschreven": "07:00"
     },
     {
-     "titel": "Trump ontvangt wereld in Florida",
-     "tekst": "Trump ontving wereldleiders op zijn golfresort bij Miami voor de G20, waar de verschillen over Oekraïne, klimaat en AI scherp bovenkwamen. Ook dineerde hij met Xi, hun vierde ontmoeting binnen een jaar. Dat Trump bereid is meer chips naar China te sturen, komt van Beijing.",
+     "titel": "Trump vecht op twee fronten",
+     "tekst": "Trump heeft zijn veto uitgesproken over een wet die Justitie verplicht meer documenten over Epstein openbaar te maken. Hij noemt die wet ongrondwettelijk, terwijl ze brede steun had in het Congres. Tegelijk neemt het Hooggerechtshof zijn beroep in behandeling tegen ruim 77 miljoen euro schadevergoeding aan columniste Carroll.",
      "verwijzingen": [
       {
-       "titel": "G20-top in achtertuin Trump legt verdeeldheid over Oekraïne, klimaat en AI bloot",
-       "link": "https://nos.nl/l/2644099",
+       "titel": "Trump spreekt veto uit over wet die openbaarmaking Epstein-documenten verplicht",
+       "link": "https://nos.nl/l/2644293",
        "bron": "NOS",
-       "tijd": "02:51"
+       "tijd": "06:39"
       },
       {
-       "titel": "Volgens Beijing is Trump bereid om meer chips te exporteren naar China",
-       "link": "https://www.volkskrant.nl/buitenland/volgens-beijing-is-trump-bereid-om-meer-chips-te-exporteren-naar-china~bb2fbd20/",
+       "titel": "Hooggerechtshof neemt beroep Trump in smaadzaak columniste in behandeling",
+       "link": "https://nos.nl/l/2644240",
+       "bron": "NOS",
+       "tijd": "20:41"
+      },
+      {
+       "titel": "Live: Trump spreekt veto uit tegen nieuwe Epsteinwet",
+       "link": "https://www.volkskrant.nl/buitenland/liveblog-politiek-vs-trump-amerika~be80fb9e/",
        "bron": "de Volkskrant",
        "tijd": "06:20"
-      },
-      {
-       "titel": "Trump en Xi dineren uitgebreid in Florida tijdens vierde ontmoeting binnen een jaar",
-       "link": "https://www.volkskrant.nl/buitenland/trump-en-xi-dineren-uitgebreid-in-florida-tijdens-vierde-ontmoeting-binnen-een-jaar~bd812460/",
-       "bron": "de Volkskrant",
-       "tijd": "05:15"
       }
      ],
      "geschreven": "07:00"
     },
     {
-     "titel": "Kamer stemt over belastingen",
-     "tekst": "De Kamer sloot zich aan bij de oproep van zes EU-landen voor een belasting op overwinsten. Ook wil ze dat de afdeling van de Belastingdienst die het geld int buiten de bezuinigingen blijft. Een voorstel over informatie rond belastingontwijking haalde het niet.",
+     "titel": "Slachtoffers die geen aangifte doen",
+     "tekst": "Een rij-instructeur uit Rhenen, die eind vorige maand werd veroordeeld voor verkrachting, is opnieuw opgepakt. Pas toen zijn zaak in het nieuws kwam, deden meer slachtoffers aangifte. Van de sekswerkers die geweld meemaken, doet volgens de Volkskrant maar 4,2 procent aangifte.",
      "verwijzingen": [
       {
-       "titel": "Gewijzigde motie van het lid Jimmy Dijk over aansluiten bij de oproep van zes EU-landen om een overwinstbelasting voor…",
-       "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z28567",
-       "bron": "motie aangenomen",
-       "tijd": ""
-      },
-      {
-       "titel": "Gewijzigde motie van de leden Stultiens en Kostić over de afdeling invordering bij de Belastingdienst ontzien van bezuinigingen…",
-       "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z28575",
-       "bron": "motie aangenomen",
-       "tijd": ""
-      },
-      {
-       "titel": "Motie van de leden Bushoff en Stultiens over zorgen dat fiscaal relevante informatie over belastingontwijkingsconstructies…",
-       "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z28050",
-       "bron": "motie verworpen",
-       "tijd": ""
-      }
-     ],
-     "geschreven": "07:00"
-    },
-    {
-     "titel": "Drugs van rechtszaal tot Zwolle",
-     "tekst": "Drugsbaron Piet S. kreeg in hoger beroep ruim twaalf jaar cel, minder dan de zeventien jaar die het OM eiste. In Zwolle sluit de burgemeester een woning en kelderbox voor drie maanden, nadat de politie er naast gestolen brandweergereedschap veel harddrugs vond. Vandaag debatteert de Kamer kort over drugspreventie.",
-     "verwijzingen": [
-      {
-       "titel": "Drugsbaron Piet S. in hoger beroep veroordeeld tot ruim twaalf jaar cel",
-       "link": "https://nos.nl/l/2644041",
+       "titel": "Voor verkrachting veroordeelde rij-instructeur weer opgepakt na nieuwe aangiftes",
+       "link": "https://nos.nl/l/2644284",
        "bron": "NOS",
-       "tijd": "16:55"
+       "tijd": "00:18"
       },
       {
-       "titel": "Gestolen gereedschap van de brandweer en heel veel harddrugs: woning in Zwolle gaat op slot",
-       "link": "https://www.destentor.nl/zwolle/gestolen-gereedschap-van-de-brandweer-en-heel-veel-harddrugs-woning-in-zwolle-gaat-op-slot~a0ab26f4/",
-       "bron": "de Stentor",
-       "tijd": "20:05"
-      },
-      {
-       "titel": "Tweeminutendebat Drugspreventie/verslavingszorg (CD 26/11)",
-       "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A08982",
-       "bron": "Plenair debat (tweeminutendebat)",
-       "tijd": "woensdag 16/12 11:50"
+       "titel": "Geweld tegen sekswerkers blijft vaak onbestraft: slechts 4,2 procent doet aangifte",
+       "link": "https://www.volkskrant.nl/binnenland/geweld-tegen-sekswerkers-blijft-vaak-onbestraft-slechts-4-2-procent-doet-aangifte~bbbfdf93/",
+       "bron": "de Volkskrant",
+       "tijd": "05:00"
       }
      ],
      "geschreven": "07:00"
     }
    ],
-   "aantal": 4
+   "aantal": 3
   },
   {
    "id": "internationaal",
@@ -111,76 +80,58 @@
    "emoji": "🌍",
    "items": [
     {
-     "titel": "Jaar voorwaardelijk voor Britse extreemrechtse activist na intimidatie journalisten",
-     "context": "De Britse extreemrechtse activist Tommy Robinson (44) is veroordeeld tot een voorwaardelijke celstraf van een jaar. Hij kreeg de straf voor intimidatie van twee journalisten van de Britse tabloidkrant de Daily Mail. Robinson, wiens echte naam Stephen Yaxley-Lennon is, viel de journalisten lastig nadat de Daily Mail in augustus 2024 een artikel over hem had gepubliceerd. Daarin werd Robinson ervan ",
+     "titel": "Trump spreekt veto uit over wet die openbaarmaking Epstein-documenten verplicht",
+     "context": "De Amerikaanse president Trump heeft zijn veto uitgesproken over een wet die hem dwingt meer informatie naar buiten te brengen over kindermisbruiker Jeffrey Epstein. Trump noemt de wet ongrondwettelijk, maar de kans is groot dat het Congres die alsnog erdoorheen drukt. Er was brede steun voor de wet in het Congres, die Justitie verplicht nog meer documenten over de zaak-Epstein naar buiten te bren",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2644202",
+     "link": "https://nos.nl/l/2644293",
      "bron": "NOS",
-     "tijd": "17:48",
-     "sorteer": "2026-12-16T17:48:20+01:00"
+     "tijd": "06:39",
+     "sorteer": "2026-12-17T06:39:04+01:00"
     },
     {
-     "titel": "Roemeense F-16 haalt met raket onbekende weerballon neer",
-     "context": "Een Roemeense F-16 heeft in het zuidwesten van het land met een raket een weerballon neergehaald die het Roemeense luchtruim was binnengedrongen. Het ministerie van Defensie heeft over de herkomst van de weerballonnen niets bekendgemaakt. Gisteravond om 19.44 uur werd voor het eerst een onbekend object op een radarbewakingssysteem ontdekt. Dat gebeurde toen de ballon in het noorden de grens met Oe",
+     "titel": "Zweedse juf beboet voor het dichtplakken van monden van 6-jarige leerlingen",
+     "context": "Een lerares in het basisonderwijs in de Zweedse stad Göteborg zat het duidelijk erg hoog toen zij overging tot een opmerkelijke stap: de 54-jarige vrouw plakte de monden dicht van vijf van haar 6-jarige leerlingen met tape. Twee andere kinderen kregen post-it-briefjes op het voorhoofd geplakt met daarop het cijfer nul. De vrouw deed dat naar eigen zeggen om de orde in de klas te herstellen en rust",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2644195",
+     "link": "https://nos.nl/l/2644286",
      "bron": "NOS",
-     "tijd": "16:59",
-     "sorteer": "2026-12-16T16:59:55+01:00"
+     "tijd": "01:36",
+     "sorteer": "2026-12-17T01:36:59+01:00"
     },
     {
-     "titel": "Israëlische aanval treft VN-post in zuiden van Syrië, drie doden",
-     "context": "Het Israëlische leger heeft bij aanvallen in het zuiden van Syrië een post van de Verenigde Naties geraakt. Volgens Israëlische media zijn daarbij drie VN-medewerkers om het leven gekomen. Het Israëlische leger erkent dat er een artilleriegranaat \"onbedoeld\" een VN-post heeft geraakt. Dat zou zijn gebeurd in de buurt van de Hermonberg, bij de grens met Libanon. De slachtoffers zouden blauwhelmen v",
+     "titel": "Ontslag voor luchtverkeersleiders die uitklokten voor fatale crash New York",
+     "context": "Het Amerikaanse ministerie van Transport heeft twee luchtverkeersleiders ontslagen voor hun rol in een dodelijke crash op het LaGuardia-vliegveld van New York. De twee klokten al voor het eind van hun dienst uit, waardoor ze niet meer aan het werk waren ten tijde van het ongeluk. In maart botste een vliegtuig van Air Canada Express na de landing op een brandweervoertuig. De gezagvoerder en de copi",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2644192",
+     "link": "https://nos.nl/l/2644260",
      "bron": "NOS",
-     "tijd": "16:40",
-     "sorteer": "2026-12-16T16:40:06+01:00"
+     "tijd": "21:55",
+     "sorteer": "2026-12-16T21:55:22+01:00"
     },
     {
-     "titel": "President Sierra Leone erkent impliciet dat Jos Leijdekkers in zijn land is",
-     "context": "President Bio heeft, zij het niet uitdrukkelijk, toegegeven dat de veroordeelde drugscrimineel Jos Leijdekkers in Sierra Leone verblijft. \"Ik erken het belang dat Nederland hecht aan zijn uitleveringsverzoek\", zei Bio deze week in een toespraak bij een ontmoeting met EU-vertegenwoordigers. Tegelijkertijd eist hij dat Nederland een Sierra Leoner die in Eindhoven zou verblijven met de naam 'Adebayor",
+     "titel": "Hooggerechtshof neemt beroep Trump in smaadzaak columniste in behandeling",
+     "context": "Het Amerikaanse Hooggerechtshof stemt ermee in een hoger beroep door president Trump in behandeling te nemen. De zaak draait om een schadevergoeding van ruim 77 miljoen euro die columniste E. Jean Carroll toegekend had gekregen in een smaadzaak. Trump vecht dat aan. Carroll schreef in 2019 in haar memoires dat ze door Trump in de jaren 90 was aangerand in een pashokje van een luxe warenhuis in New",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2644190",
+     "link": "https://nos.nl/l/2644240",
      "bron": "NOS",
-     "tijd": "16:29",
-     "sorteer": "2026-12-16T16:29:03+01:00"
+     "tijd": "20:41",
+     "sorteer": "2026-12-16T20:41:19+01:00"
     },
     {
-     "titel": "AfD in Saksen-Anhalt zet mes in publieke omroep, contracten worden opgezegd",
-     "context": "Het deelstaatparlement van Saksen-Anhalt heeft ingestemd met de omstreden omroepplannen van de AfD, die sinds vorige week een minderheidsregering vormt in de Oost-Duitse deelstaat. De partij wil de publieke omroep MDR vervangen door een nieuwe omroep, die meer het wereldbeeld van de partij uitdraagt. Als eerste stap wordt een reeks omroepcontracten opgezegd, waardoor naast de MDR ook de landelijke",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2644188",
-     "bron": "NOS",
-     "tijd": "16:03",
-     "sorteer": "2026-12-16T16:03:00+01:00"
-    },
-    {
-     "titel": "Iedere Brit moet gaan meebetalen aan de BBC, zelfs mensen zonder televisie",
+     "titel": "Live: Trump spreekt veto uit tegen nieuwe Epsteinwet",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/iedere-brit-moet-gaan-meebetalen-aan-de-bbc-zelfs-mensen-zonder-televisie~b2ccdb39/",
+     "link": "https://www.volkskrant.nl/buitenland/liveblog-politiek-vs-trump-amerika~be80fb9e/",
      "bron": "de Volkskrant",
-     "tijd": "16:01",
-     "sorteer": "2026-12-16T15:01:07+00:00"
+     "tijd": "06:20",
+     "sorteer": "2026-12-17T05:20:00+00:00"
     },
     {
-     "titel": "Trump geeft groen licht: Turkije kan gevechtsvliegtuig F-35 kopen",
+     "titel": "Live: Amnesty: VS verstopten militairen Iranoorlog in woonwijken",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/trump-geeft-groen-licht-turkije-kan-gevechtsvliegtuig-f-35-kopen~b4456d8f/",
+     "link": "https://www.volkskrant.nl/buitenland/live-amnesty-vs-verstopten-militairen-iranoorlog-in-woonwijken~b6440ed1/",
      "bron": "de Volkskrant",
-     "tijd": "14:50",
-     "sorteer": "2026-12-16T13:50:32+00:00"
-    },
-    {
-     "titel": "Een podium voor Poetin, angst voor AI, en diverse handelsdeals: dit was de G20",
-     "context": "",
-     "rubrieken": [],
-     "link": "https://www.trouw.nl/buitenland/een-podium-voor-poetin-angst-voor-ai-en-diverse-handelsdeals-dit-was-de-g20~b13f410dd/",
-     "bron": "Trouw",
-     "tijd": "17:59",
-     "sorteer": "2026-12-16T16:59:06+00:00"
+     "tijd": "02:08",
+     "sorteer": "2026-12-17T01:08:00+00:00"
     }
    ]
   },
@@ -190,85 +141,76 @@
    "emoji": "🇳🇱",
    "items": [
     {
-     "titel": "Griepgolf in Nederland eerder begonnen dan in voorgaande jaren",
-     "context": "De griepgolf is in Nederland eerder begonnen dan in voorgaande jaren, meldt het Rijksinstituut voor Volksgezondheid en Milieu (RIVM). De afgelopen twee weken werd het griepvirus vaker teruggezien in de monsters van mensen die de huisarts bezochten, meldt het RIVM. Vorige week zei het RIVM al dat het aantal mensen met luchtweginfecties snel toenam. Behalve om griep (influenza) gaat het ook om infec",
+     "titel": "Tweede keer explosie in week tijd in centrum Schiedam, brandweer rukt uit",
+     "context": "In een winkelstraat in het centrum van Schiedam is afgelopen nacht een explosie geweest, meldt de politie op sociale media. Dit gebeurde rond 03.00 uur bij een tabakszaak. Daarna ontstond een uitslaande brand. Op foto's is te zien dat de pui van de winkel zwaar beschadigd is. De brandweer rukte uit om de brand te blussen. Wat de oorzaak is van de explosie is niet bekend. Ook is niet duidelijk of e",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2644204",
+     "link": "https://nos.nl/l/2644288",
      "bron": "NOS",
-     "tijd": "17:53",
-     "sorteer": "2026-12-16T17:53:26+01:00"
+     "tijd": "05:39",
+     "sorteer": "2026-12-17T05:39:32+01:00"
     },
     {
-     "titel": "President Sierra Leone erkent impliciet dat Jos Leijdekkers in zijn land is",
-     "context": "President Bio heeft, zij het niet uitdrukkelijk, toegegeven dat de veroordeelde drugscrimineel Jos Leijdekkers in Sierra Leone verblijft. \"Ik erken het belang dat Nederland hecht aan zijn uitleveringsverzoek\", zei Bio deze week in een toespraak bij een ontmoeting met EU-vertegenwoordigers. Tegelijkertijd eist hij dat Nederland een Sierra Leoner die in Eindhoven zou verblijven met de naam 'Adebayor",
+     "titel": "Weer honderden gestolen boodschappen gevonden in een vakantiehuisje in Brabant",
+     "context": "In Noord-Brabant zijn de afgelopen tijd in drie vakantiewoningen in drie verschillende dorpen grote hoeveelheden gestolen boodschappen gevonden. De laatste vondst werd gisteren gedaan in Deurne. Boa's die daar in de buurt van een recreatiepark waren, zagen een verdachte situatie met auto en waarschuwden de politie. Toen de agenten de auto doorzochten, werden grote hoeveelheden gestolen boodschappe",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2644190",
+     "link": "https://nos.nl/l/2644287",
      "bron": "NOS",
-     "tijd": "16:29",
-     "sorteer": "2026-12-16T16:29:03+01:00"
+     "tijd": "03:43",
+     "sorteer": "2026-12-17T03:43:48+01:00"
     },
     {
-     "titel": "Opnieuw stopt Amsterdam met jeugdzorgclub, jongeren worden overgeplaatst",
-     "context": "Tientallen jongeren worden weggehaald bij de Amsterdamse jeugdhulpaanbieder Multi Plus Zorg. De gemeente stopt de samenwerking omdat er \"onvoldoende vertrouwen\" is. Sommige jongeren waren recent nog bij deze aanbieder geplaatst omdat ze werden weggehaald bij een andere aanbieder waarmee de gemeente ook is gestopt. Multi Plus Zorg is met name in de Randstad actief. Vorig jaar ging zo'n 12 miljoen e",
+     "titel": "Voor verkrachting veroordeelde rij-instructeur weer opgepakt na nieuwe aangiftes",
+     "context": "Een rij-instructeur uit Rhenen, die eind vorige maand al was veroordeeld tot drie jaar cel voor verkrachting en aanranding van leerlingen die les bij hem hadden, is opnieuw aangehouden. Nadat de zaak tegen de 63-jarige man in het nieuws was gekomen, deden meerdere andere slachtoffers ook aangifte tegen hem. Het gaat volgens het Openbaar Ministerie om feiten van vóór de vorige veroordeling. De poli",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2644189",
+     "link": "https://nos.nl/l/2644284",
      "bron": "NOS",
-     "tijd": "16:16",
-     "sorteer": "2026-12-16T16:16:35+01:00"
+     "tijd": "00:18",
+     "sorteer": "2026-12-17T00:18:01+01:00"
     },
     {
-     "titel": "Podcast De Dag: Ons (probleem met) vuurwerk",
-     "context": "Oud en nieuw is in zicht, en dit jaar mag je zelf op straat geen vuurwerk meer afsteken. Maar daar heeft niet iedereen een boodschap aan. De verwachting is dat er toch een hoop de lucht in zal gaan - al was het maar omdat er in aanloop naar de feestdag grote partijen illegaal vuurwerk worden ontdekt. We weten al jaren dat je van vuurwerk gewond kunt raken, dat het slecht is voor het milieu en dat ",
+     "titel": "Van Weel haalt uit naar president Sierra Leone: 'Influencer is gelegenheidsexcuus'",
+     "context": "Justitieminister Van Weel is verrast dat Sierra Leone opnieuw vraagt om influencer 'Adebayor' uit te leveren. President Bio impliceert dat de man mogelijk geruild kan worden voor de beruchte drugscrimineel Jos Leijdekkers. Maar volgens Van Weel gebruikt Bio een \"gelegenheidsexcuus\" voor het niet uitleveren van Leijdekkers alias Bolle Jos. Van Weel heeft veel contact gehad met de autoriteiten in Si",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2644178",
+     "link": "https://nos.nl/l/2644280",
      "bron": "NOS",
-     "tijd": "15:18",
-     "sorteer": "2026-12-16T15:18:59+01:00"
+     "tijd": "23:42",
+     "sorteer": "2026-12-16T23:42:04+01:00"
     },
     {
-     "titel": "Gegevens van 148.000 klanten VodafoneZiggo op straat na cyberaanval",
-     "context": "De gegevens van zo'n 148.000 klanten en werknemers van VodafoneZiggo zijn gelekt na een cyberaanval. De aanval gebeurde bij Frontwave, een externe partij waarmee het bedrijf samenwerkt voor het uitgeven van tegoedbonnen voor onder meer welkomstcadeaus en kortingen. VodafoneZiggo zegt dat namen en e-mailadressen zijn gelekt. Ook zijn mobiele telefoonnummers, klantnummers en vouchergegevens in sommi",
+     "titel": "Staatssecretaris Erkens wil verplichte elektrakeuring tegen stalbranden",
+     "context": "Boeren moeten de elektrische installatie in hun stallen verplicht om de drie tot vijf jaar laten keuren. Dat heeft staatssecretaris Erkens van Landbouw besloten. Hij hoopt hiermee het aantal stalbranden terug te dringen. In de meeste stallen zijn de afgelopen jaren al elektrakeuringen geweest, onder meer omdat verzekeraars daarom vragen. Maar door het in de wet vast te leggen wil Erkens ervoor zor",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2644175",
-     "bron": "NOS",
-     "tijd": "14:45",
-     "sorteer": "2026-12-16T14:45:28+01:00"
-    },
-    {
-     "titel": "Omroep ON per 1 januari van de buis, volgens minister niet vanwege programma's",
-     "context": "De programma's van de omroep Ongehoord Nederland zullen per 1 januari 2027 niet meer te zien zijn bij de publieke omroep. Vanmorgen werd al bekend dat minister Letschert van Onderwijs definitief de vergunning intrekt en dat betekent dus al over twee weken. Het is een historisch besluit, omdat een Nederlandse publieke omroep nog nooit tussentijds uit het publieke bestel is gezet. De minister spreek",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2644172",
+     "link": "https://nos.nl/l/2644290",
      "bron": "NOS politiek",
-     "tijd": "14:20",
-     "sorteer": "2026-12-16T14:20:55+01:00"
+     "tijd": "06:30",
+     "sorteer": "2026-12-17T06:30:15+01:00"
     },
     {
-     "titel": "NS-treinen te vaak te druk door stakingen, storingen, sabotage en slecht weer",
+     "titel": "De 6-jarige Ghaith uit Gaza mag niet naar Nederland komen voor levensreddende hartoperatie: ‘Dit jongetje is het slachtoffer van partijpolitiek’",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/binnenland/ns-treinen-te-vaak-te-druk-door-stakingen-storingen-sabotage-en-slecht-weer~b0e85224/",
+     "link": "https://www.volkskrant.nl/binnenland/de-6-jarige-ghaith-uit-gaza-mag-niet-naar-nederland-komen-voor-levensreddende-hartoperatie-dit-jongetje-is-het-slachtoffer-van-partijpolitiek~b92e5cf3/",
      "bron": "de Volkskrant",
-     "tijd": "17:55",
-     "sorteer": "2026-12-16T16:55:04+00:00"
+     "tijd": "05:00",
+     "sorteer": "2026-12-17T04:00:25+00:00"
     },
     {
-     "titel": "De stormachtige opkomst en ondergang van Ongehoord Nederland",
+     "titel": "Geweld tegen sekswerkers blijft vaak onbestraft: slechts 4,2 procent doet aangifte",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/binnenland/de-stormachtige-opkomst-en-ondergang-van-ongehoord-nederland~beea63e4/",
+     "link": "https://www.volkskrant.nl/binnenland/geweld-tegen-sekswerkers-blijft-vaak-onbestraft-slechts-4-2-procent-doet-aangifte~bbbfdf93/",
      "bron": "de Volkskrant",
-     "tijd": "17:39",
-     "sorteer": "2026-12-16T16:39:15+00:00"
+     "tijd": "05:00",
+     "sorteer": "2026-12-17T04:00:21+00:00"
     },
     {
-     "titel": "‘Erasmusschutter’ Fouad L. krijgt 30 jaar cel en tbs in hoger beroep",
+     "titel": "Helft van lager opgeleiden twijfelt regelmatig aan betrouwbaarheid van bekende nieuwsmedia",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.trouw.nl/binnenland/erasmusschutter-fouad-l-krijgt-30-jaar-cel-en-tbs-in-hoger-beroep~becc7a5d2/",
+     "link": "https://www.trouw.nl/binnenland/helft-van-lager-opgeleiden-twijfelt-regelmatig-aan-betrouwbaarheid-van-bekende-nieuwsmedia~bc1e72ec/",
      "bron": "Trouw",
-     "tijd": "18:00",
-     "sorteer": "2026-12-16T17:00:00+00:00"
+     "tijd": "06:15",
+     "sorteer": "2026-12-17T05:15:00+00:00"
     }
    ]
   },
@@ -277,6 +219,42 @@
    "titel": "Zwolle en omgeving",
    "emoji": "📍",
    "items": [
+    {
+     "titel": "Joram Hendriks kijkt niet om in wrok na vertrek bij Sparta Nijkerk: ‘Pijnlijk dat het zo is gelopen’",
+     "context": "Derdedivisionist Sparta Nijkerk nam dinsdag vroegtijdig afscheid van coach Joram Hendriks. Na de schlemielige 3-4 nederlaag drie dagen eerder tegen ACV was een vertrek onvermijdelijk, concludeert de Zwolse coach (39). „Dat zijn nou eenmaal de harde wetten van het voetbal.”",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/amateurvoetbal/joram-hendriks-kijkt-niet-om-in-wrok-na-vertrek-bij-sparta-nijkerk-pijnlijk-dat-het-zo-is-gelopen~a0efc11e/",
+     "bron": "de Stentor",
+     "tijd": "06:00",
+     "sorteer": "2026-12-17T05:00:15+00:00"
+    },
+    {
+     "titel": "Michel Mulder raakt na hersenoperatie doof aan zijn rechteroor, maar geeft zijn grootste droom niet op",
+     "context": "Na een hersenoperatie hoort oud-olympisch kampioen Michel Mulder (40) niets meer met zijn rechteroor. Toch wil de Zwollenaar blijven doen wat hij het liefste doet: sporten, leven en zelfs zingen.",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/zwolle/michel-mulder-raakt-na-hersenoperatie-doof-aan-zijn-rechteroor-maar-geeft-zijn-grootste-droom-niet-op~af11881f/",
+     "bron": "de Stentor",
+     "tijd": "06:00",
+     "sorteer": "2026-12-17T05:00:03+00:00"
+    },
+    {
+     "titel": "Stichting Voor Elkaar Zwolle vindt in Arjan Gosker nieuwe directeur",
+     "context": "Arjan Gosker wordt per 1 januari de nieuwe directeur van Stichting Voor Elkaar Zwolle (SVEZ). Hij volgt het interim-directieduo Suzan de With-Bloemendaal en Marcel Schutte op.",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/zwolle/stichting-voor-elkaar-zwolle-vindt-in-arjan-gosker-nieuwe-directeur~a6458966/",
+     "bron": "de Stentor",
+     "tijd": "20:30",
+     "sorteer": "2026-12-16T19:30:00+00:00"
+    },
+    {
+     "titel": "Zo verdeelt de minister de asielopvang in Oost-Nederland",
+     "context": "Hardenberg hoeft geen enkele nieuwe opvangplek voor asielzoekers te regelen. Tientallen kilometers verderop, in Zwolle, is de situatie totaal anders. Hoe zit dat? Een analyse in vier delen.",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/binnenland/zo-verdeelt-de-minister-de-asielopvang-in-oost-nederland~a5e2e11d/",
+     "bron": "de Stentor",
+     "tijd": "19:00",
+     "sorteer": "2026-12-16T18:00:00+00:00"
+    },
     {
      "titel": "Hoogste rechter: definitief 24 jaar celstraf voor oudejaarsmoord in Zwolle",
      "context": "De 50-jarige Michel B. alias De Gier is definitief veroordeeld voor de moord op Henk Wolters in Zwolle. De Hoge Raad houdt de celstraf van 24 jaar in stand. Wolters werd op oudejaarsavond 2019 doorzeefd met kogels.",
@@ -287,40 +265,20 @@
      "sorteer": "2026-12-16T16:34:12+00:00"
     },
     {
-     "titel": "Frens maakt in Zwolle zijn grote droom waar: ‘Als kind zeurde ik al om mee te mogen’",
-     "context": "Van vrijkaartjes verzamelen bij de slagerij van zijn ouders tot eindeloos bladeren door kinderboeken waarin een circus voorkwam: Frens Jorian (34) was als kind al bezeten. Waar zijn broers in een Duits circus werken, maakt hij in Zwolle zijn droom waar.",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/zwolle/frens-maakt-in-zwolle-zijn-grote-droom-waar-als-kind-zeurde-ik-al-om-mee-te-mogen~afca0d7f/",
-     "bron": "de Stentor",
-     "tijd": "17:00",
-     "sorteer": "2026-12-16T16:00:39+00:00"
-    },
-    {
-     "titel": "Nog meer miljoenen uit aandelen op komst? Dit vertelt de directie van PEC Zwolle over de jaarcijfers",
-     "context": "Aandeelhouders investeren miljoenen in PEC Zwolle en de omzet van de club stijgt. Daar staat tegenover dat de KNVB de financiële situatie van PEC slechts een krappe voldoende geeft. Algemeen directeur Joost Broerse en technisch directeur Gerry Hamstra gaan in op vijf thema’s rondom de jaarcijfers.",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/pec-zwolle/nog-meer-miljoenen-uit-aandelen-op-komst-dit-vertelt-de-directie-van-pec-zwolle-over-de-jaarcijfers~a8d6ae78/",
-     "bron": "de Stentor",
-     "tijd": "16:00",
-     "sorteer": "2026-12-16T15:00:00+00:00"
-    },
-    {
-     "titel": "Grote evenemen­ten dreigden te verdwijnen in Zwolle: nu bouwt de stad aan iets groters",
-     "context": "Na corona dreigden grote evenementen in Zwolle te verdwijnen. Ondernemers konden het minder goed opbrengen. Nu krijgt de stad een eigen evenementenorganisatie, met vast team en geld van de gemeente. Met een groot feest in het vizier: 800 jaar Zwolle.",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/zwolle/grote-evenementen-dreigden-te-verdwijnen-in-zwolle-nu-bouwt-de-stad-aan-iets-groters~ab64e6c9/",
-     "bron": "de Stentor",
-     "tijd": "11:30",
-     "sorteer": "2026-12-16T10:30:00+00:00"
-    },
-    {
-     "titel": "Zwollenaren vanavond op tv: Bas Tietema in Top 2000-quiz, De Librije in De Opvolging",
-     "context": "Wie woensdagavond 16 december gaat zappen, heeft een grote kans om een Zwollenaar op de beeldbuis te zien. Zowel Bas Tietema als onder meer Thérèse Boer van De Librije zijn primetime op tv te zien.",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/zwolle/zwollenaren-vanavond-op-tv-bas-tietema-in-top-2000-quiz-de-librije-in-de-opvolging~a145e58f/",
-     "bron": "de Stentor",
-     "tijd": "11:11",
-     "sorteer": "2026-12-16T10:11:59+00:00"
+     "titel": "Zelfmoordgedachten door woningnood: Gerard (63) deelt zijn verhaal",
+     "context": "Na een onverwachte scheiding dreigt de 63-jarige Gerard uit Zwolle op straat te belanden. Hij verdient te veel voor veel sociale huurwoningen, maar te weinig ... Lees meer",
+     "rubrieken": [
+      "Algemeen",
+      "Politiek",
+      "dossier: woningnood",
+      "Nieuws",
+      "woning",
+      "Zwolle"
+     ],
+     "link": "https://1zwolle.nl/nieuws/219343/zelfmoordgedachten-door-woningnood-gerard-63-deelt-zijn-verhaal.html",
+     "bron": "Weblog Zwolle",
+     "tijd": "18:02",
+     "sorteer": "2026-12-16T17:02:00+00:00"
     },
     {
      "titel": "Zwolle moet meer plekken regelen voor asielzoekers",
@@ -339,7 +297,7 @@
     },
     {
      "titel": "Vier auto’s betrokken bij aanrijding",
-     "context": "Op de Zwolseweg (N764) tussen Zwolle en IJsselmuiden heeft woensdagmiddag, even voor 15.00 uur, een aanrijding plaatsgevonden tussen drie personenauto’s. Hoe het ongeval precies heeft ... Lees meer",
+     "context": "Op de Zwolseweg (N764) tussen Zwolle en IJsselmuiden heeft woensdagmiddag, even voor 15.00 uur, een aanrijding plaatsgevonden tussen vier personenauto’s. Hoe het ongeval precies heeft ... Lees meer",
      "rubrieken": [
       "112",
       "Zwolle"
@@ -365,21 +323,6 @@
      "bron": "Weblog Zwolle",
      "tijd": "15:03",
      "sorteer": "2026-12-16T14:03:00+00:00"
-    },
-    {
-     "titel": "Gevoelige documenten over kritieke infrastructuur online, NCSC: ‘Structureel probleem’",
-     "context": "Foto’s van een openstaand sleutelkastje, informatie over beveiligingscamera’s en technische tekeningen: overheden zetten gevoelige informatie over bruggen en sluizen online. Het Nationaal Cyber Security Centrum ... Lees meer",
-     "rubrieken": [
-      "Algemeen",
-      "Kampen",
-      "Nieuws",
-      "Reeve",
-      "RTV Oost"
-     ],
-     "link": "https://1zwolle.nl/nieuws/220314/gevoelige-documenten-over-kritieke-infrastructuur-online-ncsc-structureel-probleem.html",
-     "bron": "Weblog Zwolle",
-     "tijd": "13:08",
-     "sorteer": "2026-12-16T12:08:00+00:00"
     }
    ]
   },
@@ -389,59 +332,11 @@
    "emoji": "🏛️",
    "items": [
     {
-     "titel": "Tweeminutendebat Beleidsreactie op de evaluatie Wet ambulancezorgvoorzieningen (35471-45)",
-     "bron": "Plenair debat (tweeminutendebat)",
-     "kop": "Komende week",
-     "tijd": "woensdag 16/12 10:45",
-     "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A07365",
-     "sorteer": "2026-12-16T10:45"
-    },
-    {
-     "titel": "Tweeminutendebat Drugspreventie/verslavingszorg (CD 26/11)",
-     "bron": "Plenair debat (tweeminutendebat)",
-     "kop": "Komende week",
-     "tijd": "woensdag 16/12 11:50",
-     "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A08982",
-     "sorteer": "2026-12-16T11:50"
-    },
-    {
-     "titel": "Verkeersveiligheid",
-     "bron": "Commissiedebat",
-     "kop": "Komende week",
-     "tijd": "woensdag 16/12 13:00",
-     "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A02813",
-     "sorteer": "2026-12-16T13:00"
-    },
-    {
-     "titel": "Publieke gezondheidszorg / pandemische paraatheid (incl. PAIS)",
-     "bron": "Commissiedebat",
-     "kop": "Komende week",
-     "tijd": "woensdag 16/12 13:30",
-     "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2023A04478",
-     "sorteer": "2026-12-16T13:30"
-    },
-    {
      "titel": "Wijziging van de Omgevingswet (spoedwet vervangen omgevingswaarden stikstofdepositie door omgevingswaarden…",
      "bron": "Plenair debat (wetgeving)",
      "kop": "Komende week",
-     "tijd": "woensdag 16/12 14:01",
-     "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09457",
-     "sorteer": "2026-12-16T14:01"
-    },
-    {
-     "titel": "Gevolgen AI voor het concurrentievermogen en de nationale veiligheid",
-     "bron": "Commissiedebat",
-     "kop": "Komende week",
-     "tijd": "woensdag 16/12 15:00",
-     "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A07284",
-     "sorteer": "2026-12-16T15:00"
-    },
-    {
-     "titel": "Tweeminutendebat Mondiale gezondheid (CD 5/11)",
-     "bron": "Plenair debat (tweeminutendebat)",
-     "kop": "Komende week",
      "tijd": "donderdag 17/12 10:16",
-     "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A08319",
+     "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09593",
      "sorteer": "2026-12-17T10:16"
     },
     {
@@ -460,7 +355,7 @@
    "emoji": "⚽",
    "items": [],
    "voetbal": {
-    "bijgewerkt": "18:00",
+    "bijgewerkt": "07:00",
     "uitslagen": [
      {
       "thuis": "PSV",
@@ -690,20 +585,12 @@
    "emoji": "🌿",
    "items": [
     {
-     "titel": "Natuurjournaal 16 december 2026: glibberige snotjes op takken, en hoe herken je de es?",
-     "toelichting": "Glibberige snotjes op takken, en hoe herken je de es?",
+     "titel": "Natuurjournaal 17 december 2026",
+     "toelichting": "Een moment geduld alstublieft, schar en schol liggen plat.",
      "bron": "Nature Today",
      "tijd": "06:45",
-     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=31681",
-     "sorteer": "2026-12-16T05:45:00+00:00"
-    },
-    {
-     "titel": "OpSporen: Paddenstoelen zoeken in Nieuwegein",
-     "toelichting": "Wat vertellen paddenstoelen over de kwaliteit van de natuur in een woonwijk? Afgelopen herfst gingen bewoners van de Nieuwegeinse wijk Batau in Utrecht op onderzoek uit. Met ruim 750 waarnemingen, 93 verschillende soorte",
-     "bron": "Nature Today",
-     "tijd": "07:00",
-     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36161",
-     "sorteer": "2026-12-16T06:00:00+00:00"
+     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36175",
+     "sorteer": "2026-12-17T05:45:00+00:00"
     },
     {
      "titel": "Programma Nature Today Masterclass ‘Kracht van de natuur’ bekend",
@@ -712,6 +599,14 @@
      "tijd": "10:00",
      "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36186",
      "sorteer": "2026-12-16T09:00:00+00:00"
+    },
+    {
+     "titel": "Minder waterinsecten? KRW en NDFF data: Er leeft meer dan je denkt!",
+     "toelichting": "De biodiversiteit van waterinsecten (macrofauna) in de beken van waterschap Aa en Maas in Noord-Brabant staat onder druk. Uit data van Kaderrichtlijn Water (KRW) blijkt dat de dichtheid aan waterinsecten in de afgelopen ",
+     "bron": "Nature Today",
+     "tijd": "12:00",
+     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36182",
+     "sorteer": "2026-12-16T11:00:00+00:00"
     }
    ]
   },
@@ -721,41 +616,41 @@
    "emoji": "🌤️",
    "items": [],
    "weer": {
-    "nu": 10.0,
-    "gevoel": 8.2,
+    "nu": 7.6,
+    "gevoel": 5.1,
     "wind": "ZZW 3",
     "station": "Heino",
-    "bericht": "De bewolking neemt toe en vannacht en morgenochtend regent het. Vanuit het westen breekt vooral in de middag de zon op veel plaatsen door. Vrijdag en het weekend verlopen wisselvallig met de meeste wind en regen op zaterdag.",
-    "vandaag": "De bewolking neemt toe en vannacht en morgenochtend regent het. Vanavond is het nog droog en zijn er opklaringen maar vanuit het westen neemt langzaamaan de bewolking wat verder toe.",
-    "temperatuur": "De minimumtemperatuur ligt rond de 6 of 7 graden.",
+    "bericht": "Begint de dag nog bewolkt met af en toe wat regen, later op de dag komt vanuit het westen ook de zon er geregeld door. Het wordt vanmiddag 9 of 10 graden. Vanochtend valt in het oosten en zuidoosten eerst nog af en toe wat regen, maar in het westen en noorden wordt het al droog.",
+    "vandaag": "Het wordt vanmiddag 9 of 10 graden. Vanochtend valt in het oosten en zuidoosten eerst nog af en toe wat regen, maar in het westen en noorden wordt het al droog.",
+    "temperatuur": "",
     "zwolle": {
-     "zin": "Voor Zwolle zelf: lichte motregen, 8 tot 11 graden, 43% kans op neerslag, ruim 2 uur zon, wind uit het zuidwesten, kracht 4.",
-     "max": 11,
+     "zin": "Voor Zwolle zelf: motregen, 8 tot 10 graden, 100% kans op neerslag, ruim 3 uur zon, wind uit het zuiden, kracht 3.",
+     "max": 10,
      "min": 8,
-     "regenkans": 43,
-     "omschrijving": "lichte motregen"
+     "regenkans": 100,
+     "omschrijving": "motregen"
     },
-    "vooruit": "Vrij zacht, overwegend bewolkt en (licht) wisselvallig weer. Zaterdag regenachtig.",
+    "vooruit": "Vrij zacht, overwegend bewolkt en (licht) wisselvallig weer.",
     "omslag": null,
     "min": "7",
-    "max": "10",
-    "regenkans": 50,
-    "zonkans": 0,
-    "omschrijving": "Zwaar bewolkt en regen",
+    "max": "9",
+    "regenkans": 100,
+    "zonkans": 50,
+    "omschrijving": "Afwisselend bewolkt met (mogelijk) wat lichte regen",
     "morgen": {
-     "omschrijving": "Afwisselend bewolkt met (mogelijk) wat lichte regen",
-     "min": "5",
-     "max": "9",
-     "regenkans": 100
+     "omschrijving": "Zwaar bewolkt en regen",
+     "min": "7",
+     "max": "11",
+     "regenkans": 70
     }
    }
   }
  ],
  "status": {
-  "ronde": "Avondbriefing",
-  "opgehaald": "18:00",
-  "blokken": 8,
-  "berichten": 37,
+  "ronde": "Ochtendbriefing",
+  "opgehaald": "07:00",
+  "blokken": 7,
+  "berichten": 28,
   "problemen": []
  }
 }
