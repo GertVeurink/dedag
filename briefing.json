@@ -1,6 +1,6 @@
 {
- "naam": "Avondbriefing",
- "datum": "2026-12-19",
+ "naam": "Ochtendbriefing",
+ "datum": "2026-12-20",
  "blokken": [
   {
    "id": "duiding",
@@ -9,58 +9,64 @@
    "items": [],
    "duiding": [
     {
-     "titel": "Hulp aan huis wordt duurder",
-     "tekst": "Gisteravond stemde de Tweede Kamer in met een hogere eigen bijdrage voor hulp aan huis, zoals een scootmobiel of traplift. Nu betaalt iedereen een vast bedrag van zo'n 21 euro per maand. Het gaat om bijna 1,3 miljoen mensen. In Kampen blijft de vervoersservice de komende jaren bestaan: de gemeente en WijZ Welzijn hebben een oplossing gevonden.",
+     "titel": "Munitie en militaire hulp in Europa",
+     "tekst": "Volgens The New York Times wijzen Amerikaanse inlichtingendiensten naar Rusland voor de ontploffing in een Servische munitiefabriek, waarbij zeker zestien doden vielen. Op dezelfde dag meldt de NOS dat Nederland België wil helpen bij het onderhoud van Oekraïense F-16's.",
      "verwijzingen": [
       {
-       "titel": "Tot wel vijftien keer meer betalen voor hulp aan huis: 'Stapeling zorgkosten gaat maar door'",
-       "link": "https://nos.nl/l/2644572",
+       "titel": "'Inlichtingendiensten VS beschuldigen Rusland van sabotage munitiedepot Servië'",
+       "link": "https://nos.nl/l/2644704",
        "bron": "NOS",
-       "tijd": "22:02"
+       "tijd": "21:58"
       },
       {
-       "titel": "Vervoersservice blijft behouden voor inwoners van Kampen",
-       "link": "https://1zwolle.nl/nieuws/220651/vervoersservice-blijft-behouden-voor-inwoners-van-kampen.html",
-       "bron": "Weblog Zwolle",
-       "tijd": "13:03"
-      }
-     ],
-     "geschreven": "07:00"
-    },
-    {
-     "titel": "Nederland dieper betrokken bij Oekraïne",
-     "tekst": "Moskou reageerde met dreigende berichten op het nieuws dat Nederland meedoet in een groep Noord-Europese landen die met sabotage de Russische oorlog in Oekraïne verstoort. Tegelijk wil Nederland volgens bronnen van de NOS een deel van het onderhoud aan de geschonken F-16's naar Woensdrecht halen, omdat België achterloopt.",
-     "verwijzingen": [
-      {
-       "titel": "Nederland wil deel onderhoud Oekraïense F-16's overnemen vanwege achterstand in België",
-       "link": "https://nos.nl/l/2644581",
-       "bron": "NOS",
-       "tijd": "23:01"
-      },
-      {
-       "titel": "Podcast De Stemming: James Bond, Legoland en een krabbenmand",
-       "link": "https://nos.nl/l/2644555",
-       "bron": "NOS politiek",
-       "tijd": "19:20"
-      }
-     ],
-     "geschreven": "07:00"
-    },
-    {
-     "titel": "Kerstdrukte achter de schermen",
-     "tekst": "Een verslaggever van de Volkskrant werkte undercover in een sorteercentrum van PostNL en kreeg rugpijn op plekken waar hij nog nooit pijn had gehad. De Stentor volgde een slagersfamilie die deze week om vier uur 's ochtends opstaat. Ze draaien duizenden rollades en pakken kerstpakketten in.",
-     "verwijzingen": [
-      {
-       "titel": "Undercover in het PostNL-sorteercentrum: ‘Ik krijg pijn in mijn rug op plekken waar ik nog nooit pijn heb gevoeld’",
-       "link": "https://www.volkskrant.nl/binnenland/undercover-in-het-postnl-sorteercentrum-ik-krijg-pijn-in-mijn-rug-op-plekken-waar-ik-nog-nooit-pijn-heb-gevoeld~b76e2e4b/",
+       "titel": "Nederland wil België helpen bij onderhoud Oekraïense F-16’s, meldt NOS",
+       "link": "https://www.volkskrant.nl/binnenland/nederland-wil-belgie-helpen-bij-onderhoud-oekraiense-f-16-s-meldt-nos~b1173b40/",
        "bron": "de Volkskrant",
-       "tijd": "05:00"
+       "tijd": "11:48"
+      }
+     ],
+     "geschreven": "07:00"
+    },
+    {
+     "titel": "Twee gezochte mannen buiten Nederland opgepakt",
+     "tekst": "Twee mannen die met Nederland te maken hebben, zijn over de grens aangehouden. De ontsnapte Duitse tbs'er, voor wie hier werd gewaarschuwd, is in Bonn opgepakt en verzette zich niet. In Marokko zit Said K. vast. Volgens Het Parool had hij een grote rol bij de aanval in Overasselt.",
+     "verwijzingen": [
+      {
+       "titel": "Ontsnapte Duitse tbs'er voor wie in Nederland gewaarschuwd werd, opgepakt in Bonn",
+       "link": "https://nos.nl/l/2644696",
+       "bron": "NOS",
+       "tijd": "20:18"
       },
       {
-       "titel": "Om 04.00 uur staat de slagersfamilie op, en ze gaan door tot het werk klaar is",
-       "link": "https://www.destentor.nl/dalfsen/om-04-00-uur-staat-de-slagersfamilie-op-en-ze-gaan-door-tot-het-werk-klaar-is~ada152fc/",
+       "titel": "Parool: man opgepakt in Marokko, mogelijk betrokken bij aansturing aanval Overasselt",
+       "link": "https://nos.nl/l/2644720",
+       "bron": "NOS",
+       "tijd": "01:49"
+      }
+     ],
+     "geschreven": "07:00"
+    },
+    {
+     "titel": "Zwolle maakt zich klaar voor kerst",
+     "tekst": "In Zwolle staat het weekend in het teken van iets voor een ander doen. In de Wensboom hangen verzoeken die een groep vrienden nog voor kerst wil vervullen. RTV Hattem en 1Zwolle maken op Tweede Kerstdag samen een radioprogramma. De stadsdichter van Zwolle schreef met drie andere stadsdichters een kerstgedicht.",
+     "verwijzingen": [
+      {
+       "titel": "Neem een paar minuten rust met de woorden van deze vier stadsdichters (en stuur daarna ook jóúw gedicht in)",
+       "link": "https://www.destentor.nl/home/neem-een-paar-minuten-rust-met-de-woorden-van-deze-vier-stadsdichters-en-stuur-daarna-ook-jouw-gedicht-in~a2998793/",
        "bron": "de Stentor",
        "tijd": "19:30"
+      },
+      {
+       "titel": "Chocola voor zieke vriend of een nieuwe tv: Zwolle hangt wensen in de boom",
+       "link": "https://www.destentor.nl/zwolle/chocola-voor-zieke-vriend-of-een-nieuwe-tv-zwolle-hangt-wensen-in-de-boom~ae7dc779/",
+       "bron": "de Stentor",
+       "tijd": "19:00"
+      },
+      {
+       "titel": "RTV Hattem en 1Zwolle zenden samen kerstspecial Confetti uit",
+       "link": "https://1zwolle.nl/nieuws/220714/rtv-hattem-en-1zwolle-zenden-samen-kerstspecial-confetti-uit.html",
+       "bron": "Weblog Zwolle",
+       "tijd": "13:04"
       }
      ],
      "geschreven": "07:00"
@@ -74,76 +80,67 @@
    "emoji": "🌍",
    "items": [
     {
-     "titel": "19 lichamen gevonden na zinken migrantenboot bij Lampedusa",
-     "context": "Het dodental na het zinken van een rubberboot voor de kust van Lampedusa is opgelopen tot negentien. De brandweer heeft onder andere de lichamen gevonden van twee kinderen en een tiener aan zuidkust van het Italiaanse eiland. Gisteren werd bekendgemaakt dat de boot met migranten op de rotsen was gevaren. Aanvankelijk werd gesproken over zeker veertien doden . Nog eens drie migranten uit Afrika wor",
+     "titel": "Negen mensen in Jordanië opgehangen, onder wie daders aanslag op kerk",
+     "context": "Jordanië heeft vanochtend vroeg negen mensen opgehangen die waren veroordeeld voor terrorisme, melden staatsmedia. Onder de negen mensen die werden geëxecuteerd waren ook de drie mannen die in oktober een aanslag pleegden op kerkgangers. Zij openden het vuur op bezoekers van een Grieks-orthodoxe kerk in het dorp Hamoud in de regio Karak, ruim 120 kilometer ten zuiden van hoofdstad Amman. Daarbij k",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2644665",
+     "link": "https://nos.nl/l/2644723",
      "bron": "NOS",
-     "tijd": "17:18",
-     "sorteer": "2026-12-19T17:18:26+01:00"
+     "tijd": "05:43",
+     "sorteer": "2026-12-20T05:43:00+01:00"
     },
     {
-     "titel": "Vermoedelijk dronken man rijdt honderden meters met auto door tramtunnel Stuttgart",
-     "context": "Een vermoedelijk dronken automobilist is vannacht in de Duitse stad Stuttgart een ondergrondse tramtunnel in gereden. Na het passeren van meerdere haltes, kwam hij met lekke banden tot stilstand. De 39-jarige man reed volgens getuigen iets voor 02.00 uur bij de halte Olgaeck de tunnel in, in de richting van Charlottenplatz. Hij zou langs meerdere ondergrondse haltes zijn gereden, waaronder die bij",
+     "titel": "Aanhangers Netanyahu opnieuw de straat op in Israël, meerdere agenten gewond",
+     "context": "Duizenden aanhangers van de voormalige Israëlische premier Netanyahu en van andere voormalige regeringspartijen zijn zaterdagavond de straat op gegaan in Israël. Ze blokkeerden een snelweg in Tel Aviv en gooiden stenen, vuurwerk en andere voorwerpen naar de politie. Zeker 29 agenten raakten gewond. Meerdere van hen moesten vanwege hun verwondingen naar het ziekenhuis. De politie gebruikte onder me",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2644660",
+     "link": "https://nos.nl/l/2644721",
      "bron": "NOS",
-     "tijd": "16:56",
-     "sorteer": "2026-12-19T16:56:11+01:00"
+     "tijd": "03:53",
+     "sorteer": "2026-12-20T03:53:15+01:00"
     },
     {
-     "titel": "Belgisch postplatform Bpost gehackt, PostNL neemt deel service over",
-     "context": "Het Belgische postbedrijf Bpost is gehackt. Daardoor kunnen veel webshops in België op dit moment geen verzendlabels maken. Dat zegt een woordvoerder van Bpost tegen persbureau ANP. De webshop van het postbedrijf en het platform om postkaartjes te maken zijn ook niet beschikbaar. 'Onbevoegden toegang gekregen' De woordvoerder zegt tegen ANP dat onbevoegden toegang hebben gekregen tot de platforms ",
+     "titel": "Familie mag 'vermiste' ontdekkingsreiziger mogelijk weer bezoeken na Brits vonnis",
+     "context": "Familie van de 82-jarige Britse ontdekkingsreiziger Ranulph Fiennes mag hem waarschijnlijk na bijna twee jaar weer bezoeken na een uitspraak van een rechter. Fiennes is een zeer bekende ontdekkingsreiziger. Zo maakte hij deel uit van de eerste expeditie die voor een groot deel over land een rondreis om de aarde maakte via de Noord- en Zuidpool (tussen 1979 en 1982). Ook leidde hij een expeditie di",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2644654",
+     "link": "https://nos.nl/l/2644719",
      "bron": "NOS",
-     "tijd": "16:32",
-     "sorteer": "2026-12-19T16:32:20+01:00"
+     "tijd": "01:07",
+     "sorteer": "2026-12-20T01:07:56+01:00"
     },
     {
-     "titel": "Smokkelballonnen met sigaretten raken geparkeerd Ryanair-vliegtuig in Litouwen",
-     "context": "Smokkelballonnen met meer dan 3000 pakjes sigaretten hebben een geparkeerd vliegtuig van Ryanair geraakt in Litouwen. Het toestel stond op het vliegveld van Kaunas. Een ander vliegtuig moest de landing uitstellen door de verstoring. Smokkelaars gebruiken de ballonnen om sigaretten het land in te krijgen. De met helium of waterstof gevulde ballonnen kunnen een hoogte van 3 tot 4 kilometer bereiken,",
+     "titel": "'Inlichtingendiensten VS beschuldigen Rusland van sabotage munitiedepot Servië'",
+     "context": "Volgens Amerikaanse inlichtingendiensten zat Rusland achter de ontploffing van een Servische munitiefabriek vorig weekend, schrijft The New York Times (NYT). De krant baseert zich op anonieme Amerikaanse bronnen en een functionaris van een veiligheidsdienst in een niet nader genoemd bevriend land. Bij de verwoestende explosie in Baric kwamen vorige week zeker zestien mensen om het leven, 1700 ande",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2644652",
+     "link": "https://nos.nl/l/2644704",
      "bron": "NOS",
-     "tijd": "16:28",
-     "sorteer": "2026-12-19T16:28:36+01:00"
+     "tijd": "21:58",
+     "sorteer": "2026-12-19T21:58:27+01:00"
     },
     {
-     "titel": "Duitse tbs'er (53) ontsnapt tijdens verlof, mogelijk naar Nederland gevlucht",
-     "context": "Een 53-jarige Duitse gedetineerde die in een psychiatrische kliniek in Keulen verbleef, is tijdens een begeleid verlof ontsnapt . De politie houdt er rekening mee dat de man naar Nederland is gevlucht. Hij kreeg in de kliniek een behandeling die vergelijkbaar is met tbs in Nederland. De ontsnapping gebeurde gisterochtend in het centrum van Keulen. De man werd voor het laatst gezien rond 11.20 uur.",
+     "titel": "Ontsnapte Duitse tbs'er voor wie in Nederland gewaarschuwd werd, opgepakt in Bonn",
+     "context": "De 53-jarige Duitse gedetineerde die gisteren ontsnapte tijdens een begeleid verlof in Keulen, is vanmiddag weer gearresteerd. De man werd rond 15.30 uur aangehouden in de wijk Tannenbusch in Bonn, meldt de Duitse politie. Na tips van getuigen troffen agenten de man aan in een park in Bonn, zo'n 28 kilometer ten zuiden van Keulen. Hij verzette zich niet tegen zijn aanhouding en is teruggebracht na",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2644646",
+     "link": "https://nos.nl/l/2644696",
      "bron": "NOS",
-     "tijd": "15:33",
-     "sorteer": "2026-12-19T15:33:23+01:00"
+     "tijd": "20:18",
+     "sorteer": "2026-12-19T20:18:02+01:00"
     },
     {
-     "titel": "Live: Huis VS stemt maandag over exportrestricties voor chips, meldt Politico",
+     "titel": "Het einde is in zicht voor het oudste Indiase restaurant van het Verenigd Koninkrijk",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/liveblog-politiek-vs-trump-amerika~be80fb9e/",
+     "link": "https://www.volkskrant.nl/buitenland/het-einde-is-in-zicht-voor-het-oudste-indiase-restaurant-van-het-verenigd-koninkrijk~b6b337d2/",
      "bron": "de Volkskrant",
-     "tijd": "16:47",
-     "sorteer": "2026-12-19T15:47:00+00:00"
+     "tijd": "06:00",
+     "sorteer": "2026-12-20T05:00:05+00:00"
     },
     {
-     "titel": "Trump eist dat Zuid-Korea meer betaalt voor troepenmacht VS en dreigt militairen terug te trekken",
+     "titel": "Opnieuw vier doden bij aanval op vermeende drugsboot in Caribisch gebied",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/trump-eist-dat-zuid-korea-meer-betaalt-voor-troepenmacht-vs-en-dreigt-militairen-terug-te-trekken~ba9d66ae/",
-     "bron": "de Volkskrant",
-     "tijd": "16:03",
-     "sorteer": "2026-12-19T15:03:10+00:00"
-    },
-    {
-     "titel": "New York Times: regering-Trump wil voor bijna 7 miljard dollar wapens verkopen aan Israël, ondanks bezwaren Congres",
-     "context": "",
-     "rubrieken": [],
-     "link": "https://www.trouw.nl/buitenland/live-vs-huis-vs-stemt-maandag-over-exportcontroles-chips~bbc0cf3d/",
+     "link": "https://www.trouw.nl/buitenland/live-vs-opnieuw-vier-doden-bij-aanval-op-vermeende-drugsboot-in-caribisch-gebied~bbc0cf3d/",
      "bron": "Trouw",
-     "tijd": "17:57",
-     "sorteer": "2026-12-19T16:57:00+00:00"
+     "tijd": "04:32",
+     "sorteer": "2026-12-20T03:32:00+00:00"
     }
    ]
   },
@@ -152,6 +149,33 @@
    "titel": "Nederland",
    "emoji": "🇳🇱",
    "items": [
+    {
+     "titel": "Parool: man opgepakt in Marokko, mogelijk betrokken bij aansturing aanval Overasselt",
+     "context": "In Marokko is een man aangehouden die volgens criminele bronnen een grote rol had bij het organiseren van de aanval in Overasselt, meldt Het Parool . Volgens de krant gaat het om de 34-jarige Said K. die niet alleen betrokken zou zijn bij de zaak-Overasselt maar mogelijk ook bij pogingen tot liquidatie in Haarlem en Amsterdam en handel in drugs. Daarbij worden tieners uit Scandinavië ingevlogen om",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2644720",
+     "bron": "NOS",
+     "tijd": "01:49",
+     "sorteer": "2026-12-20T01:49:01+01:00"
+    },
+    {
+     "titel": "3FM Serious Request haalt na één dag ruim 4,2 miljoen op voor Brandwonden Stichting",
+     "context": "De 3FM-actie Serious Request in Arnhem heeft na één dag ruim 4,2 miljoen euro opgehaald voor de Nederlandse Brandwonden Stichting. Dat werd vanavond bekendgemaakt op NPO 3FM. Serious Request is de jaarlijkse geldinzamelingsactie van de radiozender. De 3FM-dj's Nellie Benner (PowNed), Wijnand Speelman (KRO-NCRV) en Barend van Deelen (PowNed) lieten zich gisteren opsluiten in het Glazen Huis. Ze mak",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2644701",
+     "bron": "NOS",
+     "tijd": "21:00",
+     "sorteer": "2026-12-19T21:00:32+01:00"
+    },
+    {
+     "titel": "Winkels liggen vol met 'licht' vuurwerk, maar experts maken zich grote zorgen",
+     "context": "Oogarts Willem Birkhoff zag ze van de week nog 's avonds door zijn woonwijk trekken in Den Haag: jonge jongens met legaal vuurwerk. Sierfonteinen, knallers en grondbloemen, die waarschijnlijk even daarvoor waren gekocht in de winkel. Ze droegen geen veiligheidsbrillen en er waren geen volwassenen bij om de kinderen te begeleiden. En daar wringt de schoen, zegt Birkhoff die werkt voor het Oogzieken",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2644674",
+     "bron": "NOS",
+     "tijd": "18:08",
+     "sorteer": "2026-12-19T18:08:29+01:00"
+    },
     {
      "titel": "19/12 in Nieuwsuur: Turning Point conferentie • Bevoegdheden inlichtingendiensten • Oekraïense energiesector",
      "context": "Conferentie Turning Point USA Op de jaarlijkse conferentie van de rechtse jongerenorganisatie Turning Point USA in Phoenix wordt vandaag de verdeeldheid binnen de MAGA-beweging zichtbaar. Onder meer de oorlog met Iran, de steun aan Israël en de hoge kosten van levensonderhoud leiden tot discussie. Ondertussen begint de strijd om de politieke erfenis van Donald Trump. Vanavond bespreken we de toeko",
@@ -169,33 +193,6 @@
      "bron": "NOS",
      "tijd": "16:23",
      "sorteer": "2026-12-19T16:23:24+01:00"
-    },
-    {
-     "titel": "Veteraan Johan Geneuglijk (105) overleden, laatste overlevende Slag in Javazee",
-     "context": "Veteraan Johan Geneuglijk is op 105-jarige leeftijd overleden. Dat heeft zijn familie laten weten aan de NOS. Geneuglijk was de laatste overlevende die de Slag in de Javazee nog kon navertellen. Die zeeslag op 27 februari 1942 liep voor geallieerden, waaronder Nederland, slecht af. Vier Nederlandse oorlogsschepen probeerden de landing van Japanse troepen op Java te voorkomen, maar dat mislukte. In",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2644645",
-     "bron": "NOS",
-     "tijd": "15:27",
-     "sorteer": "2026-12-19T15:27:24+01:00"
-    },
-    {
-     "titel": "Wintipriesteres Marian Markelo, die jarenlang plengoffer Keti Koti verzorgde, overleden",
-     "context": "Wintipriesteres Marian Markelo, die jarenlang een belangrijke rol speelde bij de herdenking in Amsterdam van de afschaffing van de slavernij, is op 70-jarige leeftijd onverwacht overleden. Dat laat haar zus Vastie Markelo weten aan de NOS. Sinds 2002 verzorgde Marian Markelo elk jaar op 1 juli tijdens Keti Koti in het Oosterpark het plengoffer, een winti-ritueel ter ere van de voorouders. Afgelope",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2644641",
-     "bron": "NOS",
-     "tijd": "15:13",
-     "sorteer": "2026-12-19T15:13:56+01:00"
-    },
-    {
-     "titel": "Podcast De Stemming: James Bond, Legoland en een krabbenmand",
-     "context": "Met Kerstmis voor de deur denk je meestal aan vrede op aarde, maar ineens was de gedachte over oorlog veel prominenter. Moskou was boos toen bleek dat Nederland in een coalitie zit van Noord Europese landen die sabotageacties uitvoeren om de Russische oorlogsvoering in Oekraïne te ontregelen. De Russen plaatsten vervolgens een paar tweets met dreigende taal gericht aan Nederland. Hoe kijkt de poli",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2644555",
-     "bron": "NOS politiek",
-     "tijd": "19:20",
-     "sorteer": "2026-12-18T19:20:00+01:00"
     },
     {
      "titel": "Nederland wil België helpen bij onderhoud Oekraïense F-16’s, meldt NOS",
@@ -216,13 +213,13 @@
      "sorteer": "2026-12-19T06:17:23+00:00"
     },
     {
-     "titel": "Wie zei wat in 2026? Puzzel het jaar door in 23 citaten",
+     "titel": "Winti-priesteres Marian Markelo (1956-2026) verzorgde ruim twee decennia het plengoffer bij Keti Koti",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.trouw.nl/binnenland/wie-zei-wat-in-2026-puzzel-het-jaar-door-in-23-citaten~be26c711/",
+     "link": "https://www.trouw.nl/binnenland/winti-priesteres-marian-markelo-1956-2026-verzorgde-ruim-twee-decennia-het-plengoffer-bij-keti-koti~b3edc300/",
      "bron": "Trouw",
-     "tijd": "12:03",
-     "sorteer": "2026-12-19T11:03:00+00:00"
+     "tijd": "19:10",
+     "sorteer": "2026-12-19T18:10:00+00:00"
     }
    ]
   },
@@ -231,6 +228,24 @@
    "titel": "Zwolle en omgeving",
    "emoji": "📍",
    "items": [
+    {
+     "titel": "Neem een paar minuten rust met de woorden van deze vier stadsdichters (en stuur daarna ook jóúw gedicht in)",
+     "context": "Kijk naar elkaar. Wees licht. Zulke woorden geven de stadsdichters van Harderwijk, Lelystad, Zwolle en Deventer je mee voor kerst en nieuwjaar. De Stentor vroeg ze om een kerstgedicht te maken. Benieuwd naar het resultaat? Lees of beluister hun werk hier .✒️ Daarna ben jíj aan de beurt! Schrijf een gedicht over jouw 2026 en stuur het in . De mooiste publiceren we.",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/home/neem-een-paar-minuten-rust-met-de-woorden-van-deze-vier-stadsdichters-en-stuur-daarna-ook-jouw-gedicht-in~a2998793/",
+     "bron": "de Stentor",
+     "tijd": "19:30",
+     "sorteer": "2026-12-19T18:30:00+00:00"
+    },
+    {
+     "titel": "Chocola voor zieke vriend of een nieuwe tv: Zwolle hangt wensen in de boom",
+     "context": "Ondernemer Albert Reussink hangt in Zwolle de eerste boodschap in de Wensboom. „Een mooi chocoladepakket voor iemand die heel ernstig ziek is.” Een groep vrienden gaat nog voor kerst op pad om de soms bijzondere verzoeken uit te laten komen.",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/zwolle/chocola-voor-zieke-vriend-of-een-nieuwe-tv-zwolle-hangt-wensen-in-de-boom~ae7dc779/",
+     "bron": "de Stentor",
+     "tijd": "19:00",
+     "sorteer": "2026-12-19T18:00:14+00:00"
+    },
     {
      "titel": "Instapklaar en uit 2026: deze Zwolse woningen staan nu al op Funda",
      "context": "Op zoek naar een gloednieuwe woning waar je zo in kunt trekken? De Zwolse woningen in dit artikel zijn dit jaar nog opgeleverd en helemaal instapklaar.",
@@ -259,22 +274,28 @@
      "sorteer": "2026-12-19T08:00:35+00:00"
     },
     {
-     "titel": "‘Walk of shame’ voor linkerkant PEC Zwolle: waarom vroegtijdige wissels niet uit de lucht komen vallen",
-     "context": "Met het wisselen van Damian van der Haar en Elias Sørensen slachtofferde de trainer van PEC Zwolle afgelopen weekend de complete linkerkant. En dat na nog geen half uur spelen. Pijnlijker krijg je het niet, maar dat moment komt niet uit de lucht vallen.",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/pec-zwolle/walk-of-shame-voor-linkerkant-pec-zwolle-waarom-vroegtijdige-wissels-niet-uit-de-lucht-komen-vallen~a1a9b95b/",
-     "bron": "de Stentor",
-     "tijd": "07:30",
-     "sorteer": "2026-12-19T06:30:22+00:00"
+     "titel": "Fietser gewond na aanrijding met auto op rotonde",
+     "context": "Op de rotonde van de Nieuwleusenerdijk met de Ravensburgstraat in Zwolle heeft zaterdagavond een aanrijding plaatsgevonden tussen een automobilist en een fietser. De automobilist verleende ... Lees meer",
+     "rubrieken": [
+      "112",
+      "Zwolle"
+     ],
+     "link": "https://1zwolle.nl/nieuws/220878/fietser-gewond-na-aanrijding-met-auto-op-rotonde.html",
+     "bron": "Weblog Zwolle",
+     "tijd": "00:17",
+     "sorteer": "2026-12-19T23:17:07+00:00"
     },
     {
-     "titel": "Bekende horecazaak in Zwolle mag 2,5 jaar na sluiting weer open",
-     "context": "„Eindelijk”, verzucht Cees Meekers. 2,5 jaar na de sluiting van De Vier Jaargetijden in Zwolle, mag hij de deuren van de horecazaak openen. De vergunning liep vertraging op door onderzoek naar de achtergrond van de nieuwe eigenaar.",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/zwolle/bekende-horecazaak-in-zwolle-mag-2-5-jaar-na-sluiting-weer-open~ac5eb7a9e/",
-     "bron": "de Stentor",
-     "tijd": "07:00",
-     "sorteer": "2026-12-19T06:00:16+00:00"
+     "titel": "Automobilist belandt na botsing met boom in de sloot",
+     "context": "Op de Rijksstraatweg tussen Zwolle en Wijhe heeft zaterdagavond een eenzijdig ongeval plaatsgevonden. Een automobilist raakte met een van de wielen in de berm, verloor ... Lees meer",
+     "rubrieken": [
+      "112",
+      "Zwolle"
+     ],
+     "link": "https://1zwolle.nl/nieuws/220871/automobilist-belandt-na-botsing-met-boom-in-de-sloot.html",
+     "bron": "Weblog Zwolle",
+     "tijd": "00:02",
+     "sorteer": "2026-12-19T23:02:59+00:00"
     },
     {
      "titel": "Gemeente Kampen wil 100.000 euro extra uittrekken voor Sail in 2028",
@@ -305,34 +326,6 @@
      "bron": "Weblog Zwolle",
      "tijd": "13:04",
      "sorteer": "2026-12-19T12:04:00+00:00"
-    },
-    {
-     "titel": "Zwols initiatief Van vlucht naar een nieuwe toekomst: ‘Niet oordelen maar elkaar leren kennen’",
-     "context": "Wat betekent het om alles achter te laten en in een vreemd land opnieuw te beginnen? Het Zwolse project ‘Van Vlucht naar een nieuwe toekomst’ ... Lees meer",
-     "rubrieken": [
-      "Algemeen",
-      "Beeldvorming",
-      "vluchtelingen",
-      "Zwolle"
-     ],
-     "link": "https://1zwolle.nl/nieuws/220670/zwols-initiatief-van-vlucht-naar-een-nieuwe-toekomst-niet-oordelen-maar-elkaar-leren-kennen.html",
-     "bron": "Weblog Zwolle",
-     "tijd": "11:03",
-     "sorteer": "2026-12-19T10:03:00+00:00"
-    },
-    {
-     "titel": "Zwolle wil meer passende en betaalbare woningen in sterke wijken",
-     "context": "De gemeente Zwolle wil dat zeven op de tien nieuwbouwwoningen in de stad betaalbaar zijn. Het gaat om sociale huur, middenhuur en betaalbare koopwoningen. Dat ... Lees meer",
-     "rubrieken": [
-      "Algemeen",
-      "Koersdocument Wonen",
-      "Nieuwbouw",
-      "Zwolle"
-     ],
-     "link": "https://1zwolle.nl/nieuws/220695/zwolle-wil-zeven-op-de-tien-nieuwe-woningen-betaalbaar-houden.html",
-     "bron": "Weblog Zwolle",
-     "tijd": "08:46",
-     "sorteer": "2026-12-19T07:46:00+00:00"
     }
    ]
   },
@@ -348,34 +341,79 @@
    "emoji": "⚽",
    "items": [],
    "voetbal": {
-    "bijgewerkt": "18:00",
+    "bijgewerkt": "07:00",
     "uitslagen": [
+     {
+      "thuis": "NEC",
+      "uit": "ADO Den Haag",
+      "score": "",
+      "tijd": "12:15",
+      "bezig": "Scheduled",
+      "pec": false,
+      "wanneer": "vandaag 12:15"
+     },
+     {
+      "thuis": "Feyenoord",
+      "uit": "FC Twente",
+      "score": "",
+      "tijd": "14:30",
+      "bezig": "Scheduled",
+      "pec": false,
+      "wanneer": "vandaag 14:30"
+     },
+     {
+      "thuis": "Cambuur",
+      "uit": "FC Groningen",
+      "score": "",
+      "tijd": "14:30",
+      "bezig": "Scheduled",
+      "pec": false,
+      "wanneer": "vandaag 14:30"
+     },
+     {
+      "thuis": "Go Ahead Eagles",
+      "uit": "Ajax",
+      "score": "",
+      "tijd": "16:45",
+      "bezig": "Scheduled",
+      "pec": false,
+      "wanneer": "vandaag 16:45"
+     },
+     {
+      "thuis": "PSV",
+      "uit": "PEC Zwolle",
+      "score": "",
+      "tijd": "20:00",
+      "bezig": "Scheduled",
+      "pec": true,
+      "wanneer": "vandaag 20:00"
+     },
      {
       "thuis": "Excelsior",
       "uit": "AZ Alkmaar",
-      "score": "1 - 2",
+      "score": "1 - 3",
       "tijd": "16:30",
-      "bezig": "72'",
+      "bezig": "",
       "pec": false,
-      "wanneer": "vandaag 16:30"
+      "wanneer": "gisteren 16:30"
      },
      {
       "thuis": "Fortuna",
       "uit": "Sparta",
-      "score": "",
+      "score": "1 - 2",
       "tijd": "18:45",
-      "bezig": "Scheduled",
+      "bezig": "",
       "pec": false,
-      "wanneer": "vandaag 18:45"
+      "wanneer": "gisteren 18:45"
      },
      {
       "thuis": "FC Utrecht",
       "uit": "Heerenveen",
-      "score": "",
+      "score": "0 - 0",
       "tijd": "21:00",
-      "bezig": "Scheduled",
+      "bezig": "",
       "pec": false,
-      "wanneer": "vandaag 21:00"
+      "wanneer": "gisteren 21:00"
      },
      {
       "thuis": "Telstar",
@@ -384,52 +422,7 @@
       "tijd": "20:00",
       "bezig": "",
       "pec": false,
-      "wanneer": "gisteren 20:00"
-     },
-     {
-      "thuis": "PSV",
-      "uit": "Telstar",
-      "score": "4 - 1",
-      "tijd": "12:15",
-      "bezig": "",
-      "pec": false,
-      "wanneer": "zondag 12:15"
-     },
-     {
-      "thuis": "FC Groningen",
-      "uit": "Feyenoord",
-      "score": "6 - 5",
-      "tijd": "14:30",
-      "bezig": "",
-      "pec": false,
-      "wanneer": "zondag 14:30"
-     },
-     {
-      "thuis": "Willem II",
-      "uit": "ADO Den Haag",
-      "score": "0 - 0",
-      "tijd": "14:30",
-      "bezig": "",
-      "pec": false,
-      "wanneer": "zondag 14:30"
-     },
-     {
-      "thuis": "AZ Alkmaar",
-      "uit": "NEC",
-      "score": "0 - 1",
-      "tijd": "16:45",
-      "bezig": "",
-      "pec": false,
-      "wanneer": "zondag 16:45"
-     },
-     {
-      "thuis": "Ajax",
-      "uit": "Cambuur",
-      "score": "2 - 1",
-      "tijd": "20:00",
-      "bezig": "",
-      "pec": false,
-      "wanneer": "zondag 20:00"
+      "wanneer": "vrijdag 20:00"
      }
     ],
     "stand": [
@@ -452,8 +445,8 @@
      {
       "plek": "3",
       "team": "Heerenveen",
-      "gespeeld": "16",
-      "punten": "33",
+      "gespeeld": "17",
+      "punten": "34",
       "saldo": "+15",
       "pec": false
      },
@@ -468,9 +461,9 @@
      {
       "plek": "5",
       "team": "AZ Alkmaar",
-      "gespeeld": "16",
-      "punten": "27",
-      "saldo": "+10",
+      "gespeeld": "17",
+      "punten": "30",
+      "saldo": "+12",
       "pec": false
      },
      {
@@ -484,21 +477,13 @@
      {
       "plek": "7",
       "team": "Fortuna",
-      "gespeeld": "16",
+      "gespeeld": "17",
       "punten": "24",
-      "saldo": "-1",
+      "saldo": "-2",
       "pec": false
      },
      {
       "plek": "8",
-      "team": "Excelsior",
-      "gespeeld": "15",
-      "punten": "20",
-      "saldo": "-9",
-      "pec": false
-     },
-     {
-      "plek": "9",
       "team": "FC Groningen",
       "gespeeld": "16",
       "punten": "20",
@@ -506,7 +491,7 @@
       "pec": false
      },
      {
-      "plek": "10",
+      "plek": "9",
       "team": "NEC",
       "gespeeld": "16",
       "punten": "20",
@@ -514,11 +499,19 @@
       "pec": false
      },
      {
-      "plek": "11",
+      "plek": "10",
       "team": "Go Ahead Eagles",
       "gespeeld": "16",
       "punten": "20",
       "saldo": "-10",
+      "pec": false
+     },
+     {
+      "plek": "11",
+      "team": "Excelsior",
+      "gespeeld": "16",
+      "punten": "20",
+      "saldo": "-11",
       "pec": false
      },
      {
@@ -532,8 +525,8 @@
      {
       "plek": "13",
       "team": "FC Utrecht",
-      "gespeeld": "16",
-      "punten": "18",
+      "gespeeld": "17",
+      "punten": "19",
       "saldo": "-16",
       "pec": false
      },
@@ -547,18 +540,18 @@
      },
      {
       "plek": "15",
-      "team": "Telstar",
-      "gespeeld": "17",
-      "punten": "14",
-      "saldo": "-11",
+      "team": "Sparta",
+      "gespeeld": "16",
+      "punten": "16",
+      "saldo": "-14",
       "pec": false
      },
      {
       "plek": "16",
-      "team": "Sparta",
-      "gespeeld": "15",
-      "punten": "13",
-      "saldo": "-15",
+      "team": "Telstar",
+      "gespeeld": "17",
+      "punten": "14",
+      "saldo": "-11",
       "pec": false
      },
      {
@@ -587,12 +580,12 @@
    "emoji": "🌿",
    "items": [
     {
-     "titel": "Natuurjournaal 19 december 2026",
-     "toelichting": "Laatste run op kerstbomen en ontdek jij roestende ransuilen?",
+     "titel": "Natuurjournaal 20 december 2026",
+     "toelichting": "De das drukt snuitputjes in de grond en de hulstvlieg graaft blaasmijnen in hulstbladeren.",
      "bron": "Nature Today",
      "tijd": "06:45",
-     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36206",
-     "sorteer": "2026-12-19T05:45:00+00:00"
+     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36207",
+     "sorteer": "2026-12-20T05:45:00+00:00"
     },
     {
      "titel": "Stille vlucht zorgt voor nattigheid",
@@ -616,13 +609,6 @@
      "bron": "Scientias",
      "tijd": "15:00",
      "link": "https://scientias.nl/de-plassende-gevlekte-lantaarnvlieg-heeft-een-verrassend-trucje/"
-    },
-    {
-     "titel": "Een hapje technologie: deze reddingsrobot is eetbaar",
-     "toelichting": "Een robot die je niet alleen te hulp schiet, maar die je vervolgens ook kunt opeten. Chinese wetenschappers hebben zo’n robot ontwikkeld, in de hoop er in de toekomst slachtoffers van natuurrampen mee te kunnen helpen. W",
-     "bron": "Scientias",
-     "tijd": "15:00",
-     "link": "https://scientias.nl/een-hapje-technologie-deze-reddingsrobot-is-eetbaar/"
     }
    ]
   },
@@ -632,41 +618,41 @@
    "emoji": "🌤️",
    "items": [],
    "weer": {
-    "nu": 8.7,
-    "gevoel": 6.9,
-    "wind": "ZO 2",
+    "nu": 5.4,
+    "gevoel": 3.2,
+    "wind": "OZO 2",
     "station": "Heino",
-    "bericht": "De komende dagen blijft het licht wisselvallig. Morgen is het droger met iets meer ruimte voor de zon. Tot en met de kerstdagen blijft het aan de zachte kant.Vanavond klaart het vanuit het zuiden verder op.",
-    "vandaag": "Vanavond klaart het vanuit het zuiden verder op. Het koelt vanavond af naar 6 à 7 graden.",
-    "temperatuur": "",
+    "bericht": "Vandaag valt in het zuidwesten af en toe regen. Elders blijft het vrijwel overal droog. Het noorden krijgt vandaag de meeste zon, zo’n vijf uur.",
+    "vandaag": "Vandaag valt in het zuidwesten af en toe regen. Het noorden krijgt vandaag de meeste zon, zo’n vijf uur.",
+    "temperatuur": "Het is dan 8 à 9 graden en in Limburg misschien al 10 graden.",
     "zwolle": {
-     "zin": "Voor Zwolle zelf: motregen, 6 tot 8 graden, 100% kans op neerslag, wind uit het zuiden, kracht 4.",
-     "max": 8,
-     "min": 6,
-     "regenkans": 100,
-     "omschrijving": "motregen"
+     "zin": "Voor Zwolle zelf: 5 tot 9 graden, 12% kans op neerslag, ruim 6 uur zon, wind uit het zuidoosten, kracht 2.",
+     "max": 9,
+     "min": 5,
+     "regenkans": 12,
+     "omschrijving": "bewolkt"
     },
-    "vooruit": "Half tot zwaar bewolkt met eerst soms regen. Zacht. In de tweede helft van de week meest droog.",
-    "omslag": "Vanaf morgen droog: de regenkans zakt van 100% naar 20%.",
-    "min": "5",
+    "vooruit": "Half tot zwaar bewolkt met eerst soms regen. Donderdag en vrijdag meest droog, zaterdag regen. Vooral in de tweede helft van de week (zeer) zacht.",
+    "omslag": "Vanaf morgen regen: de kans loopt op van 30% naar 80%.",
+    "min": "3",
     "max": "9",
-    "regenkans": 100,
-    "zonkans": 0,
-    "omschrijving": "Zwaar bewolkt en regen",
+    "regenkans": 30,
+    "zonkans": 10,
+    "omschrijving": "Zwaar bewolkt",
     "morgen": {
-     "omschrijving": "Mix van opklaringen en middelbare of lage bewolking",
-     "min": "2",
-     "max": "9",
-     "regenkans": 20
+     "omschrijving": "Zwaar bewolkt en regen",
+     "min": "4",
+     "max": "8",
+     "regenkans": 80
     }
    }
   }
  ],
  "status": {
-  "ronde": "Avondbriefing",
-  "opgehaald": "18:00",
-  "blokken": 8,
-  "berichten": 30,
+  "ronde": "Ochtendbriefing",
+  "opgehaald": "07:00",
+  "blokken": 7,
+  "berichten": 28,
   "problemen": []
  }
 }
