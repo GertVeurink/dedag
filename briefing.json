@@ -1,5 +1,5 @@
 {
- "naam": "Ochtendbriefing",
+ "naam": "Middagbriefing",
  "datum": "2026-12-21",
  "blokken": [
   {
@@ -55,8 +55,17 @@
    "emoji": "🌍",
    "items": [
     {
+     "titel": "Twee ijsberen opgedoken in IJsland en gedood na urenlange zoektocht",
+     "context": "In IJsland zijn gisteren en vannacht twee ijsberen gedood na een urenlange zoektocht. Het gaat waarschijnlijk om twee vrouwtjesberen. Het is niet duidelijk waar de beren vandaan kwamen; ijsberen komen van nature niet voor op IJsland. Gisteren ontving de politie rond 12.00 uur een melding over de dieren, vertelt de politiechef in Noordwest-IJsland aan de publieke omroep RÚV . Een boer die onderweg ",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2644861",
+     "bron": "NOS",
+     "tijd": "09:14",
+     "sorteer": "2026-12-21T09:14:12+01:00"
+    },
+    {
      "titel": "Frankie Valli (92) overleden, bekend van The Four Seasons en Grease-titelsong",
-     "context": "Frankie Valli, leadzanger van de Amerikaanse popgroep The Four Seasons, is op 92-jarige leeftijd overleden. Dat meldt zijn familie in een verklaring gedeeld met het Amerikaanse tijdschrift People. Valli overleed gisteren thuis, omringd door familie en vrienden. Eerder deze maand werd hij nog opgenomen op de intensive care in een ziekenhuis in Los Angeles wegens onbekende gezondheidsproblemen. Met ",
+     "context": "Frankie Valli, leadzanger van de Amerikaanse popgroep The Four Seasons, is op 92-jarige leeftijd overleden. Dat bevestigt zijn familie. Met zijn kenmerkende falsetstem, waarmee hij uitzonderlijk hoge noten kon halen, droeg Valli er vanaf de jaren 60 aan bij dat talloze nummers van The Four Seasons uitgroeiden tot grote hits. Zoals Big Girls Don't Cry, December 1963 (Oh What a Night) en Sherry. \"Fr",
      "rubrieken": [],
      "link": "https://nos.nl/l/2644849",
      "bron": "NOS",
@@ -73,8 +82,8 @@
      "sorteer": "2026-12-21T04:05:10+01:00"
     },
     {
-     "titel": "Eurostar getroffen door cyberaanval, omvang datalek nog onbekend",
-     "context": "Spoorbedrijf Eurostar is getroffen door een cyberaanval. Volgens het bedrijf werd de aanval donderdag ontdekt en zijn alle getroffen klanten geïnformeerd. Hoeveel mensen zijn geraakt door de hack is niet bekendgemaakt. Het bedrijf zegt dat het onmiddellijk maatregelen heeft genomen om het incident in te dammen. Het datalek zou hebben plaatsgevonden in een IT-applicatie van een bedrijf waarmee Euro",
+     "titel": "Eurostar getroffen door cyberaanval, omvang databuit nog onbekend",
+     "context": "Spoorbedrijf Eurostar is getroffen door een cyberaanval. Volgens het bedrijf werd de aanval donderdag ontdekt en zijn alle getroffen klanten geïnformeerd. Hoeveel mensen zijn geraakt door de hack is niet bekendgemaakt. Het bedrijf zegt dat het onmiddellijk maatregelen heeft genomen. Het datalek zou hebben plaatsgevonden in een IT-applicatie van een bedrijf waarmee Eurostar samenwerkt. Om welk bedr",
      "rubrieken": [],
      "link": "https://nos.nl/l/2644846",
      "bron": "NOS",
@@ -82,40 +91,31 @@
      "sorteer": "2026-12-21T03:49:41+01:00"
     },
     {
-     "titel": "Amerikaanse Senaat verbiedt seksuele relaties tussen senatoren en medewerkers",
-     "context": "De Amerikaanse Senaat heeft een reglementswijziging goedgekeurd waardoor seksuele relaties tussen senatoren en medewerkers niet langer zijn toegestaan. Het besluit volgt op een reeks schandalen waarbij Congresleden werden beschuldigd van seksueel wangedrag. Volgens de nieuwe regel, die unaniem werd aangenomen, mogen senatoren geen seksuele relaties meer hebben met medewerkers, stagiairs en gedetac",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2644844",
-     "bron": "NOS",
-     "tijd": "23:57",
-     "sorteer": "2026-12-20T23:57:21+01:00"
-    },
-    {
-     "titel": "Thaise politie vindt 120 gevangengezette migranten op onbewoond eiland",
-     "context": "De Thaise politie heeft op een onbewoond eiland voor de kust van Thailand meer dan 120 migranten aangetroffen uit Bangladesh en Myanmar. Volgens Thaise media kwam de politie de mensen op het spoor nadat vrijdag twee mannen uit Bangladesh van het eiland Koh Tao Than waren ontsnapt en naar het vasteland waren gezwommen. Daar wisten ze de politie te waarschuwen. Die stelde vervolgens een onderzoek in",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2644841",
-     "bron": "NOS",
-     "tijd": "22:38",
-     "sorteer": "2026-12-20T22:38:16+01:00"
-    },
-    {
-     "titel": "Live: Verkeer op Krimbrug opnieuw stilgelegd na Oekraïense aanval",
+     "titel": "Live: Dode bij aanval op Saoedische pier in Jazan",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/live-verkeer-op-krimbrug-opnieuw-stilgelegd-na-oekraiense-aanval~bfd27ce1/",
+     "link": "https://www.volkskrant.nl/buitenland/live-dode-bij-aanval-op-saoedische-pier-in-jazan~bef8db53/",
      "bron": "de Volkskrant",
-     "tijd": "05:45",
-     "sorteer": "2026-12-21T04:45:00+00:00"
+     "tijd": "12:23",
+     "sorteer": "2026-12-21T11:23:52+00:00"
     },
     {
-     "titel": "Australische jongeren leren leven met het verbod op sociale media: ‘Ik leef nu in de echte wereld’",
+     "titel": "Live: Poolse veiligheidsdienst voorkomt brand in opslagplaats voor Oekraïens leger",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/australische-jongeren-leren-leven-met-het-verbod-op-sociale-media-ik-leef-nu-in-de-echte-wereld~b0590b19d/",
+     "link": "https://www.volkskrant.nl/buitenland/liveblog-hybride-oorlog-rusland-eu-navo~b08413ca/",
      "bron": "de Volkskrant",
-     "tijd": "05:00",
-     "sorteer": "2026-12-21T04:00:54+00:00"
+     "tijd": "11:09",
+     "sorteer": "2026-12-21T10:09:00+00:00"
+    },
+    {
+     "titel": "Hoe doe je als journalist recht aan de werkelijkheid in Afghanistan zonder mensen in gevaar te brengen?",
+     "context": "",
+     "rubrieken": [],
+     "link": "https://www.trouw.nl/buitenland/hoe-doe-je-als-journalist-recht-aan-de-werkelijkheid-in-afghanistan-zonder-mensen-in-gevaar-te-brengen~bf75c064/",
+     "bron": "Trouw",
+     "tijd": "12:00",
+     "sorteer": "2026-12-21T11:00:00+00:00"
     }
    ]
   },
@@ -125,58 +125,49 @@
    "emoji": "🇳🇱",
    "items": [
     {
-     "titel": "Twaalf automobilisten op de bon na kerstlichtjestocht in Sappemeer",
-     "context": "Met hun auto's vol kerstlampjes wilden de deelnemers tijdens een lichtjestocht mensen een hart onder de riem steken. Maar de rit door het Groningse Sappemeer eindigde vrijdagavond in mineur. Alle twaalf de automobilisten kregen een boete van 200 euro, schrijft RTV Noord . De stoet van met kerstlampjes versierde auto's was bedoeld voor bewoners die tijdens de donkere dagen voor kerst wel een steunt",
+     "titel": "Doden in Rotterdam zijn man en vrouw, buurtbewoners spreken van jong stel",
+     "context": "De twee mensen die gisteravond laat dood in een woning in Rotterdam zijn aangetroffen, zijn een man en een vrouw. Dat meldt de politie, die uitgaat van een misdrijf. Onbekend is of de politie op zoek is naar verdachten. Buurtbewoners zeggen tegen een NOS-verslaggever ter plaatse dat er in het huis aan de Gijsinglaan een stel van eind twintig woont. De politie wil daar nog niets over kwijt en meldt",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2644848",
+     "link": "https://nos.nl/l/2644873",
      "bron": "NOS",
-     "tijd": "05:16",
-     "sorteer": "2026-12-21T05:16:38+01:00"
+     "tijd": "11:22",
+     "sorteer": "2026-12-21T11:22:27+01:00"
     },
     {
-     "titel": "Twee doden in woning Rotterdam, politie houdt rekening met misdrijf",
-     "context": "In een woning aan de Gijsinglaan in Rotterdam zijn twee overleden mensen aangetroffen. De politie gaat uit van een misdrijf. De ruime omgeving van het appartementencomplex in stadsdeel Delfshaven is afgezet. De politie zegt in een bericht op sociale media onderzoek te doen. Getuigen worden opgeroepen om zich te melden. Volgens de regionale omroep Rijnmond stonden 's nachts tientallen mensen achter",
+     "titel": "Vanwege droogte en piekbuien trekt overheid waterbeheer meer naar zich toe",
+     "context": "De landelijke overheid gaat zich actiever bemoeien met het waterbeleid, onder meer op het gebied van wateroverlast, droogte en drinkwater. Dat gebeurt omdat de strijd tegen het water verandert door klimaatverandering. \"Waar we traditioneel bezig waren om droge voeten te houden, zien we nu dat we steeds meer te maken krijgen met droogte, maar ook met enorme piekbuien, zoals in Enschede in 2024\", ze",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2644845",
+     "link": "https://nos.nl/l/2644871",
      "bron": "NOS",
-     "tijd": "03:40",
-     "sorteer": "2026-12-21T03:40:59+01:00"
+     "tijd": "10:59",
+     "sorteer": "2026-12-21T10:59:29+01:00"
     },
     {
-     "titel": "Spoor tussen Coevorden en Bad Bentheim hersteld na sabotage, dienstregeling normaal",
-     "context": "Na een week van vertragingen en uitgevallen treinen rijden vanaf morgenochtend de treinen op het traject tussen Coevorden en Bad Bentheim in Duitsland weer volgens de dienstregeling. De Duitse spoorvervoerder Bentheimer Eisenbahn laat weten dat de schade langs het spoor, die door sabotage was ontstaan, is hersteld. De nieuwe treinverbinding werd vorige week vrijdag feestelijk geopend. Het was voor",
+     "titel": "Felle fietsverlichting verblindt tegenliggers, minister wil geen nieuwe regels",
+     "context": "Vandaag is het de kortste dag van het jaar. Goede fietsverlichting is in deze donkere dagen dan ook hard nodig. Maar door technologische ontwikkelingen, zoals ledverlichting, zijn fietslampen steeds feller geworden. En daar hebben andere weggebruikers last van. Uit een peiling die de ANWB vorig jaar onder zijn leden hield, blijkt dat bijna twee derde van de ondervraagden soms tot heel vaak wordt v",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2644831",
+     "link": "https://nos.nl/l/2644852",
      "bron": "NOS",
-     "tijd": "21:49",
-     "sorteer": "2026-12-20T21:49:35+01:00"
+     "tijd": "07:02",
+     "sorteer": "2026-12-21T07:02:14+01:00"
     },
     {
-     "titel": "Maastricht krijgt herdenkingsmonument voor zwarte Amerikaanse WO II-soldaten",
-     "context": "Het verwachte herdenkingsmonument voor zwarte soldaten die hebben geholpen bij de bevrijding van Nederland in de Tweede Wereldoorlog, komt in Maastricht. L1 Nieuws meldt dat er behoefte was aan zo'n monument nadat vorig jaar panelen over zwarte soldaten in Margraten zonder opgaaf van reden waren weggehaald. Het initiatief komt van de stichting Black Liberators. Op een van de panelen werd uitgelegd",
+     "titel": "Europa wil zelf cruciale grondstoffen produceren, 'maar investeert nog weinig'",
+     "context": "Op allerlei fronten wil Europa onafhankelijker worden van de VS en China. Eén daarvan is de productie van cruciale grondstoffen. Europa produceert zelf amper de grondstoffen die nodig zijn voor bijvoorbeeld de defensie-industrie, zonnepanelen en chips. Nederlandse ondernemers willen daar verandering in brengen, maar klagen over een gebrek aan steun uit Den Haag en Brussel. In het Brabantse Budel, ",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2644811",
+     "link": "https://nos.nl/l/2644851",
      "bron": "NOS",
-     "tijd": "19:02",
-     "sorteer": "2026-12-20T19:02:15+01:00"
+     "tijd": "07:00",
+     "sorteer": "2026-12-21T07:00:02+01:00"
     },
     {
-     "titel": "Witte kerst? Het wordt de komende dagen juist warmer en regenachtig",
-     "context": "Voor iedereen die nog een beetje droomde van een witte kerst: het is deze kerstvakantie erg zacht en het wordt alleen maar warmer. De kans op sneeuw en kou is op dit moment nihil. Maandag en dinsdag komt de zon maar af en toe tussen de wolken tevoorschijn. Het is meestal bewolkt en er valt soms wat regen. Door het weinige zonlicht is de uitdrukking 'donkere dagen voor kerst' in dit geval heel toep",
+     "titel": "Oud-informateur Letschert had meer tijd willen hebben voor formatie kabinet-Jetten",
+     "context": "Toen Rianne Letschert een jaar geleden begon als informateur , was de opdracht van partijleiders Jetten (D66), Yesilgöz (VVD) en Bontenbal (CDA) om snel een kabinet op het bordes te hebben staan. Een meerderheidskabinet was na de verkiezingen van oktober geen optie, doordat de VVD niet in een kabinet wilde met Pro en D66 niet met JA21. Dus bleef het minderheidskabinet als enige variant over. \"Er z",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2644806",
-     "bron": "NOS",
-     "tijd": "18:04",
-     "sorteer": "2026-12-20T18:04:06+01:00"
-    },
-    {
-     "titel": "Twee Kamerleden Groep Markuszower stappen over naar Keijzer",
-     "context": "De Kamerleden Shanna Schilder en Tamara ten Hove verlaten de fractie van de Groep Markuszower en stappen over naar de partij van Mona Keijzer. Ze vinden de koers van de Groep Markuszower te wisselend en de fractie niet stabiel. Samen met vijf andere Kamerleden stapten Schilder en Ten Hove begin dit jaar uit de PVV uit onvrede met de partij. Volgens hun verklaring van vanavond wilden ze werken \"aan",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2644829",
+     "link": "https://nos.nl/l/2644860",
      "bron": "NOS politiek",
-     "tijd": "21:12",
-     "sorteer": "2026-12-20T21:12:42+01:00"
+     "tijd": "08:54",
+     "sorteer": "2026-12-21T08:54:42+01:00"
     },
     {
      "titel": "Toen de eerste financiële bubbels knapten, was het leedvermaak groot",
@@ -188,13 +179,13 @@
      "sorteer": "2026-12-21T04:00:59+00:00"
     },
     {
-     "titel": "‘De kaartverkoop voor het concert van The Beatles werd vanuit mijn huis geregeld. Ik had er een meisje voor ingehuurd’",
+     "titel": "Donkerste dag steeds wat minder duister, mogelijk door schonere lucht",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/binnenland/de-kaartverkoop-voor-het-concert-van-the-beatles-werd-vanuit-mijn-huis-geregeld-ik-had-er-een-meisje-voor-ingehuurd~beea0450/",
+     "link": "https://www.volkskrant.nl/binnenland/donkerste-dag-steeds-wat-minder-duister-mogelijk-door-schonere-lucht~b708e8fd/",
      "bron": "de Volkskrant",
      "tijd": "05:00",
-     "sorteer": "2026-12-21T04:00:57+00:00"
+     "sorteer": "2026-12-21T04:00:54+00:00"
     },
     {
      "titel": "Oekraïners beleven vijfde kerst in de opvang. ‘Hoe kun je leven als je niet in de toekomst gelooft?’",
@@ -213,49 +204,75 @@
    "emoji": "📍",
    "items": [
     {
-     "titel": "Trein naar Duitsland rijdt maandag weer volgens het boekje, meldt vervoerder",
-     "context": "De trein tussen Coevorden en Duitsland rijdt vanaf maandag weer volgens plan, meldt Bentheimer Eisenbahn aan het ANP. De nieuwe spoorlijn kende een moeizame start door sabotageacties in Duitsland.",
+     "titel": "Zo versieren vijf families hun zelf uitgekozen kerstboom uit het Kuinderbos",
+     "context": "Voor de een is het al jarenlang een dierbare familietraditie, voor de ander het begin van iets wat elk jaar zal terugkomen: samen een kerstboom uitkiezen in het Kuinderbos.",
      "rubrieken": [],
-     "link": "https://www.destentor.nl/zwolle/trein-naar-duitsland-rijdt-maandag-weer-volgens-het-boekje-meldt-vervoerder~a9665b10/",
+     "link": "https://www.destentor.nl/noordoostpolder/zo-versieren-vijf-families-hun-zelf-uitgekozen-kerstboom-uit-het-kuinderbos~ad537823/",
      "bron": "de Stentor",
-     "tijd": "19:42",
-     "sorteer": "2026-12-20T18:42:27+00:00"
+     "tijd": "11:49",
+     "sorteer": "2026-12-21T10:49:19+00:00"
     },
     {
-     "titel": "Mohammad (34) zat jaren in een rolstoel, nu staat hij 14 uur per dag in zijn restaurant",
-     "context": "Hij zat twee jaar in een rolstoel door botbreuken in beide benen. Nu staat Mohammad Alhariri (34) 14 uur per dag te bakken in zijn eigen eethuis. Samen met neef Adnan (19) brengt hij de Libanese keuken naar Dedemsvaart.",
+     "titel": "Michiel (50) ging acht jaar over het leerlingenvervoer, dan daagt een vader hem uit",
+     "context": "Elke ochtend haalt Michiel van Willigen (50) de eerste groep kinderen op in Holtenbroek. Tot voor kort was hij wethouder in Zwolle en ging hij over precies dít leerlingenvervoer. Nu rijdt hij zelf. En dat allemaal na één opmerking.",
      "rubrieken": [],
-     "link": "https://www.destentor.nl/hardenberg/mohammad-34-zat-jaren-in-een-rolstoel-nu-staat-hij-14-uur-per-dag-in-zijn-restaurant~a06f70b5/",
+     "link": "https://www.destentor.nl/zwolle/michiel-50-ging-acht-jaar-over-het-leerlingenvervoer-dan-daagt-een-vader-hem-uit~a3a8703f/",
      "bron": "de Stentor",
-     "tijd": "19:00",
-     "sorteer": "2026-12-20T18:00:00+00:00"
+     "tijd": "11:00",
+     "sorteer": "2026-12-21T10:00:00+00:00"
     },
     {
-     "titel": "In slaapkamer van man uit Zwolle (18) ligt vuurwerk dat ‘hele straat kan opblazen’",
-     "context": "De vermoedens van de handel in drugs en vuurwerk door een 18-jarige jongeman uit Zwolle blijken correct. Precies een jaar terug vindt de politie in zijn slaapkamer een grote hoeveelheid verboden spullen. „Die bijna duizend nitraten alleen al zijn goed om de hele straat op te blazen”, zegt de officier van justitie donderdag.",
+     "titel": "Even omrijden: deze wegafsluitingen in Zwolle zijn in de kerstvakantie",
+     "context": "Waar moet je omrijden? Dat lees je in dit overzicht met wegafsluitingen in Zwolle die gelden in de kerstvakantie. Dat is van maandag 21 december tot en met zondag 3 januari 2027.",
      "rubrieken": [],
-     "link": "https://www.destentor.nl/zwolle/in-slaapkamer-van-man-uit-zwolle-18-ligt-vuurwerk-dat-hele-straat-kan-opblazen~af5dde75/",
+     "link": "https://www.destentor.nl/zwolle/even-omrijden-deze-wegafsluitingen-in-zwolle-zijn-in-de-kerstvakantie~aafe487e/",
      "bron": "de Stentor",
-     "tijd": "17:15",
-     "sorteer": "2026-12-20T16:15:23+00:00"
+     "tijd": "07:00",
+     "sorteer": "2026-12-21T06:00:32+00:00"
     },
     {
-     "titel": "Halve selectie ontbreekt als Hatto-Heim bij Dieze West moet spelen: ‘Ben de tel kwijtgeraakt’",
-     "context": "Amper een paar dagen voor Kerstmis moest Hatto Heim nog aantreden tegen Dieze West. Vakantiegangers en blessures zorgden voor een gehavende selectie, die zeker niet slecht speelt, maar de periodekampioen wel opnieuw puntverlies oplevert.",
+     "titel": "Dalfsen en VechtHorst willen overlast in buurten verminderen en uitzettingen voorkomen",
+     "context": "Twee huisuitzettingen in een jaar, dat zijn er twee te veel. Dus spreken de gemeente Dalfsen en wooncorporatie VechtHorst af dat ze elkaar eerder op de hoogte brengen als er zorgelijke ontwikkelingen in een buurt zijn.",
      "rubrieken": [],
-     "link": "https://www.destentor.nl/amateurvoetbal/halve-selectie-ontbreekt-als-hatto-heim-bij-dieze-west-moet-spelen-ben-de-tel-kwijtgeraakt~a94b7a2f/",
+     "link": "https://www.destentor.nl/dalfsen/dalfsen-en-vechthorst-willen-overlast-in-buurten-verminderen-en-uitzettingen-voorkomen~a56fb8f6/",
      "bron": "de Stentor",
-     "tijd": "17:00",
-     "sorteer": "2026-12-20T16:00:00+00:00"
+     "tijd": "07:00",
+     "sorteer": "2026-12-21T06:00:00+00:00"
     },
     {
-     "titel": "Bekeravondje CSV versterkt Zwolse hunkering naar eredivisievolleybal",
-     "context": "De wedstrijd tegen eredivionist VC Limax is een cadeautje onder de kerstboom voor de lange mannen van CSV, ook al komt de Zwolse club te kort in de achtste finale van de beker. Om eredivisievolleybal structureel terug te laten keren in Zwolle, onderzoekt CSV met VC Zwolle en Voorsterslag een fusietraject.",
+     "titel": "Of er weer kapitaal op het veld staat bij PEC Zwolle? De praktijk sluit nog niet aan bij de theorie",
+     "context": "In theorie deed PEC Zwolle afgelopen zomer wat het moest doen. Het haalde meerdere spelers en leek waarde op het veld te creëren. Nadat de eerste seizoenshelft zondag werd afgesloten met een 1-0 nederlaag tegen PSV, is het tijd om de praktijk naast de theorie te leggen.",
      "rubrieken": [],
-     "link": "https://www.destentor.nl/regiosport/bekeravondje-csv-versterkt-zwolse-hunkering-naar-eredivisievolleybal~aedaeb06/",
+     "link": "https://www.destentor.nl/pec-zwolle/of-er-weer-kapitaal-op-het-veld-staat-bij-pec-zwolle-de-praktijk-sluit-nog-niet-aan-bij-de-theorie~a5a6624e/",
      "bron": "de Stentor",
-     "tijd": "16:00",
-     "sorteer": "2026-12-20T15:00:39+00:00"
+     "tijd": "07:00",
+     "sorteer": "2026-12-21T06:00:00+00:00"
+    },
+    {
+     "titel": "‘Zoals je het 150 jaar geleden zag’: Rob Bults brengt historisch circus tot leven in Zwolle",
+     "context": "Een waarzegger, een rariteitenkabinet en bijzondere figuren: tijdens Festival WinterWarmte krijgt Zwolle een vleugje circus uit vervlogen tijden. Rob Bults wil bezoekers laten ervaren hoe ... Lees meer",
+     "rubrieken": [
+      "Algemeen",
+      "Circus",
+      "ROb Bults",
+      "WinterWarmte",
+      "Zwolle"
+     ],
+     "link": "https://1zwolle.nl/nieuws/220965/zoals-je-het-150-jaar-geleden-zag-rob-bults-brengt-historisch-circus-tot-leven-in-zwolle.html",
+     "bron": "Weblog Zwolle",
+     "tijd": "12:29",
+     "sorteer": "2026-12-21T11:29:00+00:00"
+    },
+    {
+     "titel": "Kamper volksbuurt Brunnepe heeft nu eigen documentaire",
+     "context": "In een uitverkochte bioscoop in Kampen werd de documentaire ‘Buurties uit Brunnepe’ van regisseur Jovan Avramoski afgelopen week voor het eerst vertoond. Op 29 december ... Lees meer",
+     "rubrieken": [
+      "Algemeen"
+     ],
+     "link": "https://1zwolle.nl/nieuws/220733/kamper-volksbuurt-brunnepe-heeft-nu-eigen-documentaire.html",
+     "bron": "Weblog Zwolle",
+     "tijd": "11:31",
+     "sorteer": "2026-12-21T10:31:24+00:00"
     },
     {
      "titel": "Hattemse leerlingen gaan aan de slag met vrijheid en democratie",
@@ -285,30 +302,6 @@
      "bron": "Weblog Zwolle",
      "tijd": "14:05",
      "sorteer": "2026-12-20T13:05:33+00:00"
-    },
-    {
-     "titel": "Aanrijding tussen twee auto’s op kruising",
-     "context": "Op de kruising van de IJsselallee met de Ittersumallee zijn zondagmiddag twee personenauto’s op elkaar gebotst. Vermoedelijk is één van de bestuurders door rood licht ... Lees meer",
-     "rubrieken": [
-      "112",
-      "Zwolle"
-     ],
-     "link": "https://1zwolle.nl/nieuws/220901/aanrijding-tussen-twee-autos-op-kruising.html",
-     "bron": "Weblog Zwolle",
-     "tijd": "13:45",
-     "sorteer": "2026-12-20T12:45:48+00:00"
-    },
-    {
-     "titel": "Politieauto botst tijdens achtervolging",
-     "context": "Tijdens een politieachtervolging op de Marsweg in Zwolle is een politieauto op een Volkswagen Golf gebotst. Door de aanrijding kon de politieauto niet meer verder ... Lees meer",
-     "rubrieken": [
-      "112",
-      "Zwolle"
-     ],
-     "link": "https://1zwolle.nl/nieuws/220890/politieauto-botst-tijdens-achtervolging.html",
-     "bron": "Weblog Zwolle",
-     "tijd": "11:50",
-     "sorteer": "2026-12-20T10:50:12+00:00"
     }
    ]
   },
@@ -324,7 +317,7 @@
    "emoji": "⚽",
    "items": [],
    "voetbal": {
-    "bijgewerkt": "07:00",
+    "bijgewerkt": "12:30",
     "uitslagen": [
      {
       "thuis": "NEC",
@@ -571,14 +564,6 @@
      "sorteer": "2026-12-21T05:45:00+00:00"
     },
     {
-     "titel": "Grijze zeehonden op Griend blijven verrassen",
-     "toelichting": "Het is geboortetijd voor de grijze zeehonden in de Waddenzee. Voor het dertiende jaar op rij bezoeken onderzoekers van Wageningen Marine Research in de winter Griend. In deze tweede veldwerkblog vertelt onderzoeker Sophi",
-     "bron": "Nature Today",
-     "tijd": "12:00",
-     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36198",
-     "sorteer": "2026-12-20T11:00:00+00:00"
-    },
-    {
      "titel": "Werkzaamheden geven hoop voor zeldzame vlinder",
      "toelichting": "Het gentiaanblauwtje is voor de voortplanting afhankelijk van een plant, de klokjesgentiaan, maar ook van een bos- of moerassteekmier. Door stikstof en klimaatverandering gaat het op veel plekken niet goed met de vlinder",
      "bron": "Nature Today",
@@ -587,18 +572,26 @@
      "sorteer": "2026-12-21T06:00:00+00:00"
     },
     {
+     "titel": "Niet elke sloot hoeft schoon: boeren geven natuur meer ruimte",
+     "toelichting": "Van een betere leefomgeving voor vissen, insecten en andere slootdieren tot betere waterkwaliteit. De boerensloot is een belangrijke bron van biodiversiteit. Met ecologisch slootschonen geven boeren de natuur meer ruimte",
+     "bron": "Nature Today",
+     "tijd": "12:00",
+     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36204",
+     "sorteer": "2026-12-21T11:00:00+00:00"
+    },
+    {
+     "titel": "Bomen boven alles? Hoe onze liefde voor groen de natuur kan benadelen",
+     "toelichting": "Groen grasland of kale vlakte? Mensen in zes landen waarderen groen telkens hoger, en dat duwt natuurbescherming mogelijk richting bossen. Schrijf je in voor de nieuwsbrief! Ook elke dag vers het laatste wetenschapsnieuw",
+     "bron": "Scientias",
+     "tijd": "08:30",
+     "link": "https://scientias.nl/bomen-boven-alles-hoe-onze-liefde-voor-groen-de-natuur-kan-benadelen/"
+    },
+    {
      "titel": "Zeldzaam fossiel van de ‘pitbull onder de roofdinosaurussen’ gevonden in Canada",
      "toelichting": "Onderzoekers hebben in Alberta, een provincie in Canada, twee gefossiliseerde schedelbotten van een roofdinosaurus gevonden. Waarschijnlijk behoorden de botten toe aan de Atrociraptor marshalli, een dinosaurus waarvan to",
      "bron": "Scientias",
      "tijd": "15:00",
      "link": "https://scientias.nl/zeldzaam-fossiel-van-de-pitbull-onder-de-roofdinosaurussen-gevonden-in-canada/"
-    },
-    {
-     "titel": "De plassende gevlekte lantaarnvlieg heeft een verrassend trucje",
-     "toelichting": "De gevlekte lantaarnvlieg is een berucht invasief insect in de Verenigde Staten. De soort, die oorspronkelijk uit Azië komt, blijkt ook een bijzondere inspiratiebron voor ingenieurs. Dat heeft alles te maken met de manie",
-     "bron": "Scientias",
-     "tijd": "15:00",
-     "link": "https://scientias.nl/de-plassende-gevlekte-lantaarnvlieg-heeft-een-verrassend-trucje/"
     }
    ]
   },
@@ -608,22 +601,22 @@
    "emoji": "🌤️",
    "items": [],
    "weer": {
-    "nu": 5.9,
-    "gevoel": 5.9,
-    "wind": "WZW 1",
+    "nu": 5.6,
+    "gevoel": 4.0,
+    "wind": "ZZW 2",
     "station": "Heino",
-    "bericht": "De dag begint grijs, met plaatselijk (dichte) mist die in het noordoosten de hele dag kan blijven hangen. Verderop in de week wordt het steeds zachter. Op eerste kerstdag kan het 13 graden worden.Vanochtend is het op veel plaatsen grijs.",
-    "vandaag": "Vanochtend is het op veel plaatsen grijs. Vanmiddag blijft het in het noordoosten grijs en mistig.",
+    "bericht": "De dag begint grijs, met plaatselijk mist die vooral in het oosten de hele dag kan blijven hangen. Verderop in de week wordt het steeds zachter. Op eerste kerstdag kan het 13 graden worden.Vanmiddag is in het oosten mistig begonnen, elders is het bewolkt en grijs.",
+    "vandaag": "Vanmiddag is in het oosten mistig begonnen, elders is het bewolkt en grijs. Vanavond is het bewolkt en in het noordoosten nog mistig.",
     "temperatuur": "Op eerste kerstdag kan het 13 graden worden.",
     "zwolle": {
-     "zin": "Voor Zwolle zelf: 3 tot 7 graden, 33% kans op neerslag, wind uit het zuiden, kracht 3.",
+     "zin": "Voor Zwolle zelf: 2 tot 7 graden, 25% kans op neerslag, wind uit het zuiden, kracht 3.",
      "max": 7,
-     "min": 3,
-     "regenkans": 33,
-     "omschrijving": "lichte motregen"
+     "min": 2,
+     "regenkans": 25,
+     "omschrijving": "mistig"
     },
     "vooruit": "Wisselvallig. Vrijdag waarschijnlijk droog. Vooral in de tweede helft van de week (zeer) zacht.",
-    "omslag": null,
+    "omslag": "Vanaf vrijdag droog: de regenkans zakt van 80% naar 20%.",
     "min": "1",
     "max": "8",
     "regenkans": 60,
@@ -632,17 +625,17 @@
     "morgen": {
      "omschrijving": "Zwaar bewolkt en regen",
      "min": "5",
-     "max": "8",
-     "regenkans": 90
+     "max": "7",
+     "regenkans": 100
     }
    }
   }
  ],
  "status": {
-  "ronde": "Ochtendbriefing",
-  "opgehaald": "07:00",
-  "blokken": 7,
-  "berichten": 30,
+  "ronde": "Middagbriefing",
+  "opgehaald": "12:30",
+  "blokken": 8,
+  "berichten": 29,
   "problemen": []
  }
 }
