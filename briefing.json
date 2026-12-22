@@ -1,6 +1,6 @@
 {
- "naam": "Avondbriefing",
- "datum": "2026-12-21",
+ "naam": "Ochtendbriefing",
+ "datum": "2026-12-22",
  "blokken": [
   {
    "id": "duiding",
@@ -9,39 +9,45 @@
    "items": [],
    "duiding": [
     {
-     "titel": "Treinlijn naar Duitsland rijdt weer",
-     "tekst": "De nieuwe spoorlijn van Coevorden naar Bad Bentheim ging vorige week vrijdag open en had meteen last van sabotage aan Duitse kant. Volgens vervoerder Bentheimer Eisenbahn is de schade hersteld en rijden de treinen vanaf vandaag weer volgens de dienstregeling. De Stentor brengt hetzelfde bericht voor de regio.",
+     "titel": "Aanvallen rond de Perzische Golf",
+     "tekst": "In het zuiden van Irak kwamen vier mensen om bij een droneaanval op een auto. Een Amerikaanse functionaris zegt tegen Axios dat de VS erachter zit. Iran raakte een luchtbasis in Koeweit. In de Straat van Hormuz vlogen twee schepen in brand na een aanval met een onbekend projectiel.",
      "verwijzingen": [
       {
-       "titel": "Spoor tussen Coevorden en Bad Bentheim hersteld na sabotage, dienstregeling normaal",
-       "link": "https://nos.nl/l/2644831",
+       "titel": "Vier doden bij droneaanval op auto in Irak, Iran raakt luchtbasis in Koeweit",
+       "link": "https://nos.nl/l/2644956",
        "bron": "NOS",
-       "tijd": "21:49"
+       "tijd": "03:46"
       },
       {
-       "titel": "Trein naar Duitsland rijdt maandag weer volgens het boekje, meldt vervoerder",
-       "link": "https://www.destentor.nl/zwolle/trein-naar-duitsland-rijdt-maandag-weer-volgens-het-boekje-meldt-vervoerder~a9665b10/",
-       "bron": "de Stentor",
-       "tijd": "19:42"
+       "titel": "Brand uitgebroken op twee schepen in Straat van Hormuz na aanval met onbekend projectiel",
+       "link": "https://www.trouw.nl/buitenland/live-oorlog-midden-oosten-iran-zegt-dat-het-militaire-basis-in-koeweit-heeft-aangevallen~b4cda6da/",
+       "bron": "Trouw",
+       "tijd": "02:56"
       }
      ],
      "geschreven": "07:00"
     },
     {
-     "titel": "Oekraïne in de vijfde winter",
-     "tekst": "Bij de Krimbrug ligt het verkeer opnieuw stil na een Oekraïense aanval, meldt de Volkskrant. Trouw beschrijft hoe Oekraïners in Nederland hun vijfde kerst in de opvang doorbrengen. Een van hen vraagt hoe je kunt leven als je niet in de toekomst gelooft.",
+     "titel": "Kerst in en rond Zwolle",
+     "tekst": "De Stentor zet op een rij wat voor weer Zwolle met kerst krijgt. Kerst in Oud Kampen had bij de 26e keer voor het eerst een eigen schaatsbaan. 1Zwolle laat een bemiddelaar tips geven aan wie het samenzijn met familie niet vanzelf gezellig vindt.",
      "verwijzingen": [
       {
-       "titel": "Live: Verkeer op Krimbrug opnieuw stilgelegd na Oekraïense aanval",
-       "link": "https://www.volkskrant.nl/buitenland/live-verkeer-op-krimbrug-opnieuw-stilgelegd-na-oekraiense-aanval~bfd27ce1/",
-       "bron": "de Volkskrant",
-       "tijd": "05:45"
+       "titel": "Let it snow! Of toch niet? Dit wordt het weer tijdens kerst in Zwolle",
+       "link": "https://www.destentor.nl/zwolle/kerstweer-2026-witte-kerst-zwolle~a940e4a6/",
+       "bron": "de Stentor",
+       "tijd": "16:00"
       },
       {
-       "titel": "Oekraïners beleven vijfde kerst in de opvang. ‘Hoe kun je leven als je niet in de toekomst gelooft?’",
-       "link": "https://www.trouw.nl/religie-filosofie/oekrainers-beleven-vijfde-kerst-in-de-opvang-hoe-kun-je-leven-als-je-niet-in-de-toekomst-gelooft~be559ea3/",
-       "bron": "Trouw",
-       "tijd": "22:00"
+       "titel": "Kerst in Oud Kampen voor het eerst met eigen schaatsbaan",
+       "link": "https://1zwolle.nl/nieuws/220976/kerst-in-oud-kampen-voor-het-eerst-met-eigen-schaatsbaan.html",
+       "bron": "Weblog Zwolle",
+       "tijd": "15:03"
+      },
+      {
+       "titel": "Zwolle zonder Kerstfilter #1: Verplicht gezellig doen? Mediator geeft tips om familievrede te bewaren",
+       "link": "https://1zwolle.nl/nieuws/220934/zwolle-zonder-kerstfilter-verplicht-gezellig-doen-mediator-geeft-tips-om-familievrede-te-bewaren.html",
+       "bron": "Weblog Zwolle",
+       "tijd": "13:35"
       }
      ],
      "geschreven": "07:00"
@@ -55,76 +61,67 @@
    "emoji": "🌍",
    "items": [
     {
-     "titel": "Moeder en dochter (4) uit Syrië verblijven al weken in luchthaven van München",
-     "context": "Een vrouw en haar kind uit Syrië verblijven al meer dan een maand in een opvangcentrum op de luchthaven van München omdat ze Duitsland niet in mogen. Zaterdag mislukte een poging om hen terug te sturen naar Syrië omdat de piloot weigerde hen aan boord te nemen. Het is niet bekend waarom de piloot weigerde. De Koerdisch-Syrische vrouw en haar 4-jarige dochter kwamen op 14 november zonder geldige re",
+     "titel": "Een van twee koelsystemen ruimtestation ISS uitgevallen",
+     "context": "Een van de twee externe koelsystemen van het internationale ruimtestation ISS is gisteren uitgevallen. Ruimtevaartorganisatie NASA meldt dat het andere koelsysteem nog werkt en dat de bemanning ongedeerd is. Op dit moment zijn er zeven mensen aan boord van het ISS. Teams op aarde werken eraan om het koelsysteem weer aan de praat te krijgen, maar tot nu toe is dat niet gelukt. Volgens NASA zit het ",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2644920",
+     "link": "https://nos.nl/l/2644958",
      "bron": "NOS",
-     "tijd": "17:27",
-     "sorteer": "2026-12-21T17:27:06+01:00"
+     "tijd": "05:27",
+     "sorteer": "2026-12-22T05:27:52+01:00"
     },
     {
-     "titel": "Zestien nieuwe slachtoffers van fatbike-aanranding in Amsterdam melden zich bij politie",
-     "context": "Nog eens zestien slachtoffers en een getuige hebben zich bij de politie in Amsterdam gemeld nadat eind vorige week een jongen van 17 en een man 18 jaar werden aangehouden op verdenking van een serie aanrandingen in Amsterdam-Oost. Eerder hadden al elf slachtoffers aangifte gedaan van aanranding in de Watergraafsmeer en omgeving. Van de nieuwe slachtoffers hebben er acht al aangifte gedaan, de ande",
+     "titel": "Richard Portnow (79), bekend van rol als advocaat in serie The Sopranos, overleden",
+     "context": "De Amerikaanse acteur Richard Portnow, die met name bekend was van zijn rol als advocaat in de serie The Sopranos , is op 79-jarige leeftijd overleden. Zijn familie heeft zijn overlijden bevestigd. Entertainment-nieuwssite TMZ meldt op basis van bronnen dat hij op zondag door zelfdoding om het leven is gekomen in zijn woning in West Hollywood in Los Angeles. Portnow werd geboren in New York en stu",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2644919",
+     "link": "https://nos.nl/l/2644957",
      "bron": "NOS",
-     "tijd": "17:12",
-     "sorteer": "2026-12-21T17:12:38+01:00"
+     "tijd": "04:26",
+     "sorteer": "2026-12-22T04:26:58+01:00"
     },
     {
-     "titel": "Oud-premier van Servië opgepakt in corruptieonderzoek",
-     "context": "In Servië is oud-premier Milos Vucevic opgepakt op verdenking van corruptie. Ook acht anderen, onder wie ambtenaren, zijn gearresteerd. Vucevic was een van de grootste vertrouwelingen van oud-president Aleksandar Vucic. Vucevic was premier van mei 2024 tot en met januari 2025. Daarvoor was hij tien jaar burgemeester van Novi Sad, de tweede stad van het land. Hij wordt ervan verdacht gerommeld te h",
+     "titel": "Vier doden bij droneaanval op auto in Irak, Iran raakt luchtbasis in Koeweit",
+     "context": "Bij een droneaanval op een auto in het zuiden van Irak zijn vier mensen om het leven gekomen. Dat bevestigt de Iraakse premier Ali al-Zaidi. Hij spreekt van een \"grove schending van het internationaal recht\". Een Amerikaanse functionaris heeft aan een journalist van de nieuwssite Axios bevestigd dat de VS achter de aanval zit. Het voertuig was onderweg van Karbala naar Basra toen het geraakt werd ",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2644910",
+     "link": "https://nos.nl/l/2644956",
      "bron": "NOS",
-     "tijd": "16:07",
-     "sorteer": "2026-12-21T16:07:32+01:00"
+     "tijd": "03:46",
+     "sorteer": "2026-12-22T03:46:16+01:00"
     },
     {
-     "titel": "In Mali overstemt het gekletter van Russische en Turkse wapens het geluid van Europa",
-     "context": "Het reisadvies voor de Malinese hoofdstad Bamako ging van rood naar oranje. Toch is buiten Bamako een militair konvooi nodig om veilig het terrein te bereiken waar wapens worden getest en verkocht. Mali ligt in de Sahel, een regio die al jarenlang geteisterd wordt door jihadistisch geweld. De militaire machtshebbers, die na staatsgrepen in 2020 en 2021 aan de macht kwamen, beloofden korte metten t",
+     "titel": "Amerikaanse 'momfluencer' die haar kinderen mishandelde, voorlopig niet vrij",
+     "context": "Ruby Franke, een Amerikaanse 'momfluencer' die bekend was van haar YouTube-video's over het opvoeden van kinderen, blijft nog zeker tot 2032 in de gevangenis vastzitten. In 2024 kreeg ze een gevangenisstraf van 4 tot 30 jaar opgelegd wegens kindermishandeling. De reclassering van de staat Utah heeft bepaald dat ze voorlopig blijft vastzitten. In 2032 kan ze opnieuw verzoeken om eerder vrij te kome",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2644908",
+     "link": "https://nos.nl/l/2644955",
      "bron": "NOS",
-     "tijd": "16:00",
-     "sorteer": "2026-12-21T16:00:22+01:00"
+     "tijd": "02:21",
+     "sorteer": "2026-12-22T02:21:52+01:00"
     },
     {
-     "titel": "Nederlandse drugsverdachte die 6 jaar op de vlucht was uitgeleverd door Emiraten",
-     "context": "De Verenigde Arabische Emiraten hebben afgelopen donderdag een Nederlandse man uitgeleverd die wordt verdacht van internationale drugssmokkel en witwassen. De man werd al lange tijd gezocht. De 43-jarige Amsterdammer wordt verdacht van de invoer van 545 kilo cocaïne uit Ecuador naar Nederland. Welke rol hij precies zou hebben gehad, is niet bekendgemaakt. De kustwacht onderschepte die partij drugs",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2644906",
-     "bron": "NOS",
-     "tijd": "15:52",
-     "sorteer": "2026-12-21T15:52:39+01:00"
-    },
-    {
-     "titel": "Live: Europese Commissie ‘diep verontrust’ door Amerikaanse analyse dat Rusland mogelijk achter explosie Servië zat",
+     "titel": "Oekraïne ging in 2026 succesvol in de tegenaanval, maar achter het front hebben burgers het zwaar",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/liveblog-hybride-oorlog-rusland-eu-navo~b08413ca/",
+     "link": "https://www.volkskrant.nl/buitenland/oekraine-ging-in-2026-succesvol-in-de-tegenaanval-maar-achter-het-front-hebben-burgers-het-zwaar~bb4a71c8/",
      "bron": "de Volkskrant",
-     "tijd": "17:50",
-     "sorteer": "2026-12-21T16:50:00+00:00"
+     "tijd": "05:00",
+     "sorteer": "2026-12-22T04:00:28+00:00"
     },
     {
-     "titel": "Levenslang opgelegd in geruchtmakende Britse zedenzaak",
+     "titel": "Gewelddadige demonstraties in Israël? Netanyahu is ‘pas net begonnen’",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/levenslang-opgelegd-in-geruchtmakende-britse-zedenzaak~b90523cc/",
+     "link": "https://www.volkskrant.nl/buitenland/gewelddadige-demonstraties-in-israel-netanyahu-is-pas-net-begonnen~b07ce0ca/",
      "bron": "de Volkskrant",
-     "tijd": "17:41",
-     "sorteer": "2026-12-21T16:41:00+00:00"
+     "tijd": "05:00",
+     "sorteer": "2026-12-22T04:00:24+00:00"
     },
     {
-     "titel": "Geen rode loper in Beijing voor ‘Dune: Part Three’",
+     "titel": "Brand uitgebroken op twee schepen in Straat van Hormuz na aanval met onbekend projectiel",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.trouw.nl/buitenland/geen-rode-loper-in-beijing-voor-dune-part-three~bf8ffafd/",
+     "link": "https://www.trouw.nl/buitenland/live-oorlog-midden-oosten-iran-zegt-dat-het-militaire-basis-in-koeweit-heeft-aangevallen~b4cda6da/",
      "bron": "Trouw",
-     "tijd": "17:56",
-     "sorteer": "2026-12-21T16:56:55+00:00"
+     "tijd": "02:56",
+     "sorteer": "2026-12-22T01:56:00+00:00"
     }
    ]
   },
@@ -134,49 +131,40 @@
    "emoji": "🇳🇱",
    "items": [
     {
-     "titel": "Lijnbus stort meters naar beneden van viaduct in Rotterdam-Charlois",
-     "context": "Een lijnbus van de RET is vanmiddag van een viaduct gereden bij busstation Zuidplein in Rotterdam-Charlois. De bus stortte door een nog onbekende reden vier meter naar beneden. De bus was op het moment van het ongeluk vrijwel leeg. Alleen de chauffeur raakte gewond. Volgens de politie was hij nog aanspreekbaar toen hij naar het ziekenhuis werd gebracht. Op foto's is te zien dat de bus door het met",
+     "titel": "Een van twee koelsystemen ruimtestation ISS uitgevallen",
+     "context": "Een van de twee externe koelsystemen van het internationale ruimtestation ISS is gisteren uitgevallen. Ruimtevaartorganisatie NASA meldt dat het andere koelsysteem nog werkt en dat de bemanning ongedeerd is. Op dit moment zijn er zeven mensen aan boord van het ISS. Teams op aarde werken eraan om het koelsysteem weer aan de praat te krijgen, maar tot nu toe is dat niet gelukt. Volgens NASA zit het ",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2644916",
+     "link": "https://nos.nl/l/2644958",
      "bron": "NOS",
-     "tijd": "16:51",
-     "sorteer": "2026-12-21T16:51:14+01:00"
+     "tijd": "05:27",
+     "sorteer": "2026-12-22T05:27:52+01:00"
     },
     {
-     "titel": "Taakstraf voor eigenaar Saints & Stars na illegaal laten werken schoonmakers",
-     "context": "Tom Moos, de eigenaar van de luxe Amsterdamse sportschoolketen Saints & Stars, krijgt een taakstraf van 180 uur, omdat zijn bedrijf illegaal schoonmakers in dienst had. Ook krijgt hij een boete van 25.000 euro. Het bedrijf Saints & Stars krijgt een boete van 150.000 euro. Volgens het OM waren vorig jaar in een periode van tweeënhalve maand 23 schoonmakers bij de keten aan het werk zonder een juist",
+     "titel": "Kind omgekomen bij mogelijk verkeersongeluk Noordwolde, verdachte aangehouden",
+     "context": "In Noordwolde, in Friesland, is een kind omgekomen. Wat er precies is gebeurd, is niet duidelijk. De politie spreekt van een incident, \"mogelijk een verkeersongeval\". De politie Fryslân schrijft op X dat een man is aangehouden op verdenking van betrokkenheid bij het incident. Hij wordt verhoord over zijn rol en de toedracht van het incident. De politie doet daar nog verder onderzoek naar en roept ",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2644909",
+     "link": "https://nos.nl/l/2644944",
      "bron": "NOS",
-     "tijd": "16:01",
-     "sorteer": "2026-12-21T16:01:35+01:00"
+     "tijd": "21:21",
+     "sorteer": "2026-12-21T21:21:50+01:00"
     },
     {
-     "titel": "Nederlandse drugsverdachte die 6 jaar op de vlucht was uitgeleverd door Emiraten",
-     "context": "De Verenigde Arabische Emiraten hebben afgelopen donderdag een Nederlandse man uitgeleverd die wordt verdacht van internationale drugssmokkel en witwassen. De man werd al lange tijd gezocht. De 43-jarige Amsterdammer wordt verdacht van de invoer van 545 kilo cocaïne uit Ecuador naar Nederland. Welke rol hij precies zou hebben gehad, is niet bekendgemaakt. De kustwacht onderschepte die partij drugs",
+     "titel": "Politie vindt kilo's zeer zwaar vuurwerk in woning in Almere, deel verstopt in bankstel",
+     "context": "De politie heeft vanochtend tijdens een huiszoeking in Almere tientallen kilo's zeer zwaar vuurwerk in beslag genomen. Een deel van de 75 kilo die de agenten aantroffen, was verstopt in een verborgen ruimte in een bankstel. De agenten die de woning doorzochten, troffen tientallen mortierbommen (shells) en enkele tientallen extra zware cobra's aan. De cobra's hadden per stuk zo'n 250 gram flitspoed",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2644906",
+     "link": "https://nos.nl/l/2644942",
      "bron": "NOS",
-     "tijd": "15:52",
-     "sorteer": "2026-12-21T15:52:39+01:00"
+     "tijd": "20:49",
+     "sorteer": "2026-12-21T20:49:18+01:00"
     },
     {
-     "titel": "Celstraffen tot 20 jaar voor mislukte moordaanslag op Iraanse activist in Haarlem",
-     "context": "De rechter in de extra beveiligde rechtbank op Schiphol heeft celstraffen tot twintig jaar opgelegd aan zes verdachten die betrokken waren bij de liquidatiepoging op de Iraanse activist en journalist Siamah Tahmasbi. De hoogste straf is opgelegd aan hoofdverantwoordelijke Sami B. De Spaans-Marokkaanse B. heeft de moordaanslag gecoördineerd. Hij is nog voortvluchtig, staat op de Nationale Opsporing",
+     "titel": "Teleurgestelde burgemeester: Ter Apel merkt nog niets van nieuwe asielmaatregelen",
+     "context": "De verwachting dat het migratiepact de problemen in het landelijke aanmeldcentrum voor asielzoekers in Ter Apel zou verlichten, is uitgelopen op een teleurstelling. Dat zegt Jaap Velema (D66), burgemeester van de gemeente Westerwolde, waar Ter Apel onder valt. Volgens de afspraken in het pact krijgen migranten een snellere asielprocedure, voornamelijk aan de buitengrenzen van de Europese Unie. Dat",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2644905",
+     "link": "https://nos.nl/l/2644937",
      "bron": "NOS",
-     "tijd": "15:32",
-     "sorteer": "2026-12-21T15:32:58+01:00"
-    },
-    {
-     "titel": "21/12 in Nieuwsuur: Rechtszaak ShinyHunters • In gesprek met burgemeester Westerwolde • Situatie Cuba",
-     "context": "Rechtszaak kopstuk ShinyHunters Vandaag is de rechtszaak tegen de 24-jarige Pepijn van der S. begonnen. Hij wordt verdacht van deelname aan het hackerscollectief ShinyHunters, onder meer bekend van de grootschalige aanval op Odido. Van der S. wordt ook verdacht van een poging tot het uitlokken van twee moorden in het buitenland. Hij werd eerder veroordeeld tot een gevangenisstraf van vier jaar voo",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2644904",
-     "bron": "NOS",
-     "tijd": "15:28",
-     "sorteer": "2026-12-21T15:28:14+01:00"
+     "tijd": "19:12",
+     "sorteer": "2026-12-21T19:12:59+01:00"
     },
     {
      "titel": "Oud-informateur Letschert had meer tijd willen hebben voor formatie kabinet-Jetten",
@@ -188,31 +176,31 @@
      "sorteer": "2026-12-21T08:54:42+01:00"
     },
     {
-     "titel": "OM: prominent Nederlands lid van hackersgroep ShinyHunters chatte over moord op Google-onderzoeker",
+     "titel": "Nederlandse medicijnfabriek van Israëlisch bedrijf gaat dicht: 250 banen verdwijnen",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/binnenland/om-prominent-nederlands-lid-van-hackersgroep-shinyhunters-chatte-over-moord-op-google-onderzoeker~ba96f9f0/",
+     "link": "https://www.volkskrant.nl/economie/nederlandse-medicijnfabriek-van-israelisch-bedrijf-gaat-dicht-250-banen-verdwijnen~be69f571/",
      "bron": "de Volkskrant",
-     "tijd": "17:45",
-     "sorteer": "2026-12-21T16:45:36+00:00"
+     "tijd": "23:25",
+     "sorteer": "2026-12-21T22:25:55+00:00"
     },
     {
-     "titel": "Nog eens 150.000 euro boete voor luxegym Saints & Stars, bestuurder Tom Moos krijgt taakstraf",
+     "titel": "27 meldingen van aanrandingen in Amsterdam-Oost: twee tieners aangehouden",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/binnenland/nog-eens-150-000-euro-boete-voor-luxegym-saints-stars-bestuurder-tom-moos-krijgt-taakstraf~beb045ac/",
+     "link": "https://www.volkskrant.nl/binnenland/27-meldingen-van-aanrandingen-in-amsterdam-oost-twee-tieners-aangehouden~b879dd77/",
      "bron": "de Volkskrant",
-     "tijd": "15:33",
-     "sorteer": "2026-12-21T14:33:00+00:00"
+     "tijd": "22:26",
+     "sorteer": "2026-12-21T21:26:16+00:00"
     },
     {
-     "titel": "Aruba ontdekt: er was wél slavernij",
+     "titel": "Patiënten maken zich zorgen om vergoeding ziekenhuiszorg",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.trouw.nl/binnenland/aruba-ontdekt-er-was-wel-slavernij~b8bf01f33/",
+     "link": "https://www.trouw.nl/binnenland/patienten-maken-zich-zorgen-om-vergoeding-ziekenhuiszorg~bb70d513/",
      "bron": "Trouw",
-     "tijd": "17:57",
-     "sorteer": "2026-12-21T16:57:14+00:00"
+     "tijd": "22:00",
+     "sorteer": "2026-12-21T21:00:15+00:00"
     }
    ]
   },
@@ -221,6 +209,24 @@
    "titel": "Zwolle en omgeving",
    "emoji": "📍",
    "items": [
+    {
+     "titel": "Deltion College krijgt Jan van Iersel als nieuwe voorzitter Raad van Toezicht",
+     "context": "Jan van Iersel wordt per 1 januari 2027 de nieuwe voorzitter van de Raad van Toezicht van het Deltion College in Zwolle. Hij volgt Roland Kip op, die op 1 november afscheid nam.",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/zwolle/deltion-college-krijgt-jan-van-iersel-als-nieuwe-voorzitter-raad-van-toezicht~a8accada/",
+     "bron": "de Stentor",
+     "tijd": "18:45",
+     "sorteer": "2026-12-21T17:45:00+00:00"
+    },
+    {
+     "titel": "Vrachtwagenchauffeur mist zijn bruiloft na stelen duizenden liters diesel in Zwolle",
+     "context": "Een afstandsbediening en een geheime code. Meer is er niet nodig om urenlang gratis diesel te tanken. Drie mannen hebben zo in één nacht bijna 17.000 liter diesel buitgemaakt bij een tankstation in Zwolle. Maar wisten zij allemaal dat niemand betaalde?",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/zwolle/vrachtwagenchauffeur-mist-zijn-bruiloft-na-stelen-duizenden-liters-diesel-in-zwolle~a86137de/",
+     "bron": "de Stentor",
+     "tijd": "18:11",
+     "sorteer": "2026-12-21T17:11:00+00:00"
+    },
     {
      "titel": "🎧 Terugblikken op Go Ahead Eagles en PEC Zwolle: ‘Dat vind ik een houding van drie keer niks’",
      "context": "PEC Zwolle trok zondag een muur op in Eindhoven en dat levert in de podcast Kantinepraat een discussie op. Waar de ene spreker de verdedigende invulling begreep, plaats de ander een kanttekening. „Ik had dit nooit zo gedaan.”",
@@ -249,22 +255,19 @@
      "sorteer": "2026-12-21T14:09:00+00:00"
     },
     {
-     "titel": "Man krijgt enorm bedrag op zijn rekening van Wehkamp, nu zit hij in de problemen",
-     "context": "Wat doe je als je plots 146.000 euro op je rekening krijgt, afkomstig van Wehkamp? Een 46-jarige man besloot een groot deel uit de geldautomaat te halen. Maar dat had hij beter niet kunnen doen...",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/zwolle/man-krijgt-enorm-bedrag-op-zijn-rekening-van-wehkamp-nu-zit-hij-in-de-problemen~a45a5a8f/",
-     "bron": "de Stentor",
-     "tijd": "15:00",
-     "sorteer": "2026-12-21T14:00:00+00:00"
-    },
-    {
-     "titel": "Minder armoede, vaker een (bij)baan: zo gaat het met de kinderen in Zwolle",
-     "context": "Misschien hangt er vanwege de kerstvakantie momenteel eentje rond in huis, maar hoe gáát het eigenlijk met de kinderen en pubers in Zwolle? Er leven er minder in armoede dan acht jaar geleden, en ze hebben vaker dan tien jaar geleden een (bij)baan naast school, blijkt uit cijfers van het Centraal Bureau voor de Statistiek.",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/zwolle/minder-armoede-vaker-een-bij-baan-zo-gaat-het-met-de-kinderen-in-zwolle~ad02129a/",
-     "bron": "de Stentor",
-     "tijd": "14:59",
-     "sorteer": "2026-12-21T13:59:48+00:00"
+     "titel": "Minder geboortes in Zwolle en Hattem, in Kampen en Zwartewaterland zat de ooievaar niet stil",
+     "context": "In Zwolle werden in de eerste 9 maanden dit jaar een stuk minder baby’s geboren. Dat is opvallend, want in geen enkele provincie nam het ... Lees meer",
+     "rubrieken": [
+      "Algemeen",
+      "Kampen",
+      "Nieuws",
+      "Zwartewaterland",
+      "Zwolle"
+     ],
+     "link": "https://1zwolle.nl/nieuws/221025/minder-geboortes-in-zwolle-en-hattem-in-kampen-en-zwartewaterland-zat-de-ooievaar-niet-stil.html",
+     "bron": "Weblog Zwolle",
+     "tijd": "18:06",
+     "sorteer": "2026-12-21T17:06:06+00:00"
     },
     {
      "titel": "Kerst in Oud Kampen voor het eerst met eigen schaatsbaan",
@@ -298,7 +301,7 @@
      "sorteer": "2026-12-21T13:52:02+00:00"
     },
     {
-     "titel": "Zwolle zonder Kerstfilter: Verplicht gezellig doen? Mediator geeft tips om familievrede te bewaren",
+     "titel": "Zwolle zonder Kerstfilter #1: Verplicht gezellig doen? Mediator geeft tips om familievrede te bewaren",
      "context": "Kerstmis. Sommigen kijken er al maanden naar uit. Maar samen zijn met familie en vrienden, is niet voor iedereen vanzelfsprekend of gezellig. 1Zwolle belicht in ... Lees meer",
      "rubrieken": [
       "Algemeen",
@@ -311,21 +314,6 @@
      "bron": "Weblog Zwolle",
      "tijd": "13:35",
      "sorteer": "2026-12-21T12:35:00+00:00"
-    },
-    {
-     "titel": "‘Zoals je het 150 jaar geleden zag’: Rob Bults brengt historisch circus tot leven in Zwolle",
-     "context": "Een waarzegger, een rariteitenkabinet en bijzondere figuren: tijdens Festival WinterWarmte krijgt Zwolle een vleugje circus uit vervlogen tijden. Rob Bults wil bezoekers laten ervaren hoe ... Lees meer",
-     "rubrieken": [
-      "Algemeen",
-      "Circus",
-      "ROb Bults",
-      "WinterWarmte",
-      "Zwolle"
-     ],
-     "link": "https://1zwolle.nl/nieuws/220965/zoals-je-het-150-jaar-geleden-zag-rob-bults-brengt-historisch-circus-tot-leven-in-zwolle.html",
-     "bron": "Weblog Zwolle",
-     "tijd": "12:29",
-     "sorteer": "2026-12-21T11:29:00+00:00"
     }
    ]
   },
@@ -341,7 +329,7 @@
    "emoji": "⚽",
    "items": [],
    "voetbal": {
-    "bijgewerkt": "18:00",
+    "bijgewerkt": "07:00",
     "uitslagen": [
      {
       "thuis": "NEC",
@@ -350,7 +338,7 @@
       "tijd": "12:15",
       "bezig": "",
       "pec": false,
-      "wanneer": "gisteren 12:15"
+      "wanneer": "zondag 12:15"
      },
      {
       "thuis": "Feyenoord",
@@ -359,7 +347,7 @@
       "tijd": "14:30",
       "bezig": "",
       "pec": false,
-      "wanneer": "gisteren 14:30"
+      "wanneer": "zondag 14:30"
      },
      {
       "thuis": "Cambuur",
@@ -368,7 +356,7 @@
       "tijd": "14:30",
       "bezig": "",
       "pec": false,
-      "wanneer": "gisteren 14:30"
+      "wanneer": "zondag 14:30"
      },
      {
       "thuis": "Go Ahead Eagles",
@@ -377,7 +365,7 @@
       "tijd": "16:45",
       "bezig": "",
       "pec": false,
-      "wanneer": "gisteren 16:45"
+      "wanneer": "zondag 16:45"
      },
      {
       "thuis": "PSV",
@@ -386,7 +374,7 @@
       "tijd": "20:00",
       "bezig": "",
       "pec": true,
-      "wanneer": "gisteren 20:00"
+      "wanneer": "zondag 20:00"
      },
      {
       "thuis": "Excelsior",
@@ -580,20 +568,12 @@
    "emoji": "🌿",
    "items": [
     {
-     "titel": "Natuurjournaal 21 december 2026",
-     "toelichting": "Wintervlinders gekortwiekt! En zwarte knoopzwammen groeien op vers geveld hout.",
+     "titel": "Natuurjournaal 22 december 2026",
+     "toelichting": "Spring is in the air met minuscule bodembewoners: springstaarten.",
      "bron": "Nature Today",
      "tijd": "06:45",
-     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36211",
-     "sorteer": "2026-12-21T05:45:00+00:00"
-    },
-    {
-     "titel": "Werkzaamheden geven hoop voor zeldzame vlinder",
-     "toelichting": "Het gentiaanblauwtje is voor de voortplanting afhankelijk van een plant, de klokjesgentiaan, maar ook van een bos- of moerassteekmier. Door stikstof en klimaatverandering gaat het op veel plekken niet goed met de vlinder",
-     "bron": "Nature Today",
-     "tijd": "07:00",
-     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36209",
-     "sorteer": "2026-12-21T06:00:00+00:00"
+     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36212",
+     "sorteer": "2026-12-22T05:45:00+00:00"
     },
     {
      "titel": "Niet elke sloot hoeft schoon: boeren geven natuur meer ruimte",
@@ -602,6 +582,14 @@
      "tijd": "12:00",
      "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36204",
      "sorteer": "2026-12-21T11:00:00+00:00"
+    },
+    {
+     "titel": "Effecten van opwarming in botanische tuin",
+     "toelichting": "De eerste prefect van de Hortus botanicus Leiden begon ruim vier eeuwen geleden met de aanleg van een plantencollectie die inmiddels meer dan 17.000 planten omvat. De nieuwste prefect onderzoekt samen met collega’s, stud",
+     "bron": "Nature Today",
+     "tijd": "15:00",
+     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36202",
+     "sorteer": "2026-12-21T14:00:00+00:00"
     },
     {
      "titel": "Bomen boven alles? Hoe onze liefde voor groen de natuur kan benadelen",
@@ -618,41 +606,41 @@
    "emoji": "🌤️",
    "items": [],
    "weer": {
-    "nu": 6.9,
-    "gevoel": 5.4,
-    "wind": "Z 2",
+    "nu": 5.9,
+    "gevoel": 4.6,
+    "wind": "ZO 2",
     "station": "Heino",
-    "bericht": "De dagen verlopen grijs, met soms wat motregen of lichte regen. De zon zien we nauwelijks. Verderop in de week neemt de wind toe en wordt het steeds zachter.",
-    "vandaag": "Vanavond is het bewolkt en in het noordoosten nog mistig. Vannacht gaat het op steeds meer plaatsen enige tijd regenen.",
-    "temperatuur": "Op eerste kerstdag kan het 13 graden worden.",
+    "bericht": "De aanloop naar kerst verloopt licht wisselvallig. Vanaf morgen wordt het steeds zachter. Op eerste kerstdag blijft het vrijwel overal droog en kan het lokaal maar liefst 13 graden worden.Vanochtend is het bewolkt en valt vooral in het zuidwesten af en toe regen of motregen.",
+    "vandaag": "Vanochtend is het bewolkt en valt vooral in het zuidwesten af en toe regen of motregen. Vanmiddag is het bewolkt en valt in het westen af en toe regen of motregen.",
+    "temperatuur": "De middagtemperatuur ligt tussen 7 en 9 graden.",
     "zwolle": {
-     "zin": "Voor Zwolle zelf: 2 tot 8 graden, 25% kans op neerslag, weinig zon, wind uit het zuiden, kracht 3.",
-     "max": 8,
-     "min": 2,
-     "regenkans": 25,
-     "omschrijving": "motregen"
+     "zin": "Voor Zwolle zelf: lichte motregen, 5 tot 7 graden, 44% kans op neerslag, wind uit het zuidoosten, kracht 3.",
+     "max": 7,
+     "min": 5,
+     "regenkans": 44,
+     "omschrijving": "lichte motregen"
     },
-    "vooruit": "Wisselvallig. Vrijdag waarschijnlijk droog. Vooral in de tweede helft van de week (zeer) zacht.",
-    "omslag": "Vanaf vrijdag droog: de regenkans zakt van 80% naar 20%.",
-    "min": "1",
-    "max": "8",
-    "regenkans": 60,
+    "vooruit": "Wisselvallig. Vrijdag waarschijnlijk droog, zaterdagmiddag regen. Daarna kleine kans op regen. Zacht.",
+    "omslag": "Vanaf vrijdag droog: de regenkans zakt van 80% naar 30%.",
+    "min": "6",
+    "max": "7",
+    "regenkans": 100,
     "zonkans": 0,
     "omschrijving": "Zwaar bewolkt en regen",
     "morgen": {
      "omschrijving": "Zwaar bewolkt en regen",
-     "min": "3",
-     "max": "6",
-     "regenkans": 100
+     "min": "6",
+     "max": "10",
+     "regenkans": 70
     }
    }
   }
  ],
  "status": {
-  "ronde": "Avondbriefing",
-  "opgehaald": "18:00",
-  "blokken": 8,
-  "berichten": 30,
+  "ronde": "Ochtendbriefing",
+  "opgehaald": "07:00",
+  "blokken": 7,
+  "berichten": 28,
   "problemen": []
  }
 }
