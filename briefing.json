@@ -1,6 +1,6 @@
 {
- "naam": "Avondbriefing",
- "datum": "2026-12-22",
+ "naam": "Ochtendbriefing",
+ "datum": "2026-12-23",
  "blokken": [
   {
    "id": "duiding",
@@ -9,45 +9,57 @@
    "items": [],
    "duiding": [
     {
-     "titel": "Aanvallen rond de Perzische Golf",
-     "tekst": "In het zuiden van Irak kwamen vier mensen om bij een droneaanval op een auto. Een Amerikaanse functionaris zegt tegen Axios dat de VS erachter zit. Iran raakte een luchtbasis in Koeweit. In de Straat van Hormuz vlogen twee schepen in brand na een aanval met een onbekend projectiel.",
+     "titel": "Drones en afgesloten havencamera's",
+     "tekst": "Westerse inlichtingenbronnen zeggen tegen de New York Times dat drones de explosies bij een Servische munitiefabriek veroorzaakten (4). In Nederland halen de Rotterdamse haven en Rijkswaterstaat camera's offline op advies van AIVD en MIVD (9). Zeeuwse havens krijgen een alarm voor drones zonder toestemming (11).",
      "verwijzingen": [
       {
-       "titel": "Vier doden bij droneaanval op auto in Irak, Iran raakt luchtbasis in Koeweit",
-       "link": "https://nos.nl/l/2644956",
+       "titel": "NYT: explosies munitiefabriek Servië vermoedelijk veroorzaakt door drones",
+       "link": "https://nos.nl/l/2645074",
        "bron": "NOS",
-       "tijd": "03:46"
+       "tijd": "01:07"
       },
       {
-       "titel": "Brand uitgebroken op twee schepen in Straat van Hormuz na aanval met onbekend projectiel",
-       "link": "https://www.trouw.nl/buitenland/live-oorlog-midden-oosten-iran-zegt-dat-het-militaire-basis-in-koeweit-heeft-aangevallen~b4cda6da/",
-       "bron": "Trouw",
-       "tijd": "02:56"
+       "titel": "Na Rijkswaterstaat stopt ook Rotterdamse haven met livestreams",
+       "link": "https://nos.nl/l/2645056",
+       "bron": "NOS",
+       "tijd": "20:54"
+      },
+      {
+       "titel": "Zeeuwse havens gebruiken nieuw systeem om ongewilde drones te detecteren",
+       "link": "https://nos.nl/l/2645034",
+       "bron": "NOS",
+       "tijd": "18:00"
       }
      ],
      "geschreven": "07:00"
     },
     {
-     "titel": "Kerst in en rond Zwolle",
-     "tekst": "De Stentor zet op een rij wat voor weer Zwolle met kerst krijgt. Kerst in Oud Kampen had bij de 26e keer voor het eerst een eigen schaatsbaan. 1Zwolle laat een bemiddelaar tips geven aan wie het samenzijn met familie niet vanzelf gezellig vindt.",
+     "titel": "Zwolle viert de feestdagen anders",
+     "tekst": "Zwolle krijgt op nieuwjaarsdag een openbare duik in de Agnietenplas, als alternatief voor vuurwerk (17). De Jonge Nacht is uitverkocht en het wintercircus voegt vijf voorstellingen toe (21, 22). Weblog Zwolle laat daarnaast zien dat de feestdagen niet voor iedereen vanzelfsprekend gezellig zijn (20).",
      "verwijzingen": [
       {
-       "titel": "Let it snow! Of toch niet? Dit wordt het weer tijdens kerst in Zwolle",
-       "link": "https://www.destentor.nl/zwolle/kerstweer-2026-witte-kerst-zwolle~a940e4a6/",
+       "titel": "Zwolle krijgt openbare nieuwjaarsduik als alternatief voor vuurwerk: ‘Ook zonder knallen het jaar goed beginnen’",
+       "link": "https://www.destentor.nl/zwolle/zwolle-krijgt-openbare-nieuwjaarsduik-als-alternatief-voor-vuurwerk-ook-zonder-knallen-het-jaar-goed-beginnen~aa256d30/",
        "bron": "de Stentor",
        "tijd": "16:00"
       },
       {
-       "titel": "Kerst in Oud Kampen voor het eerst met eigen schaatsbaan",
-       "link": "https://1zwolle.nl/nieuws/220976/kerst-in-oud-kampen-voor-het-eerst-met-eigen-schaatsbaan.html",
+       "titel": "Zwolle zonder Kerstfilter #2: Maja (74): ‘Ik ben er geweest toen ik nodig was’",
+       "link": "https://1zwolle.nl/nieuws/221172/zwolle-zonder-kerstfilter-2-maja-eshuis-mensink-ik-ben-er-geweest-toen-ik-nodig-was.html",
        "bron": "Weblog Zwolle",
-       "tijd": "15:03"
+       "tijd": "16:19"
       },
       {
-       "titel": "Zwolle zonder Kerstfilter #1: Verplicht gezellig doen? Mediator geeft tips om familievrede te bewaren",
-       "link": "https://1zwolle.nl/nieuws/220934/zwolle-zonder-kerstfilter-verplicht-gezellig-doen-mediator-geeft-tips-om-familievrede-te-bewaren.html",
+       "titel": "Derde editie De Jonge Nacht uitverkocht, ‘Hier is behoefte aan’",
+       "link": "https://1zwolle.nl/nieuws/221163/derde-editie-de-jonge-nacht-uitverkocht-hier-is-behoefte-aan.html",
        "bron": "Weblog Zwolle",
-       "tijd": "13:35"
+       "tijd": "14:03"
+      },
+      {
+       "titel": "Wintercircus CIRCOVATION krijgt vijf extra voorstellingen",
+       "link": "https://1zwolle.nl/nieuws/221096/wintercircus-circovation-krijgt-vijf-extra-voorstellingen.html",
+       "bron": "Weblog Zwolle",
+       "tijd": "13:03"
       }
      ],
      "geschreven": "07:00"
@@ -61,76 +73,67 @@
    "emoji": "🌍",
    "items": [
     {
-     "titel": "150 euro boete of 2 dagen cel voor Oostenrijker die vroege wekker te hard liet afgaan",
-     "context": "Een man in Oostenrijk moet 150 euro boete betalen of twee dagen de gevangenis in. Dat is de straf die het districtsbestuur hem oplegt wegens geluidsoverlast. Christoph Bacher (37) is bewoner van een appartementencomplex in Saalfelden, niet ver van Zell am See. Hij is bouwvakker en moet er daarom vroeg uit. In oktober liet hij zijn wekker dagenlang om 05.00 uur 's morgens afgaan, en wel zo hard dat",
+     "titel": "Acteur en regisseur Clint Eastwood (96) overleden",
+     "context": "De Amerikaanse acteur en regisseur Clint Eastwood is overleden, meldt een woordvoerder van de familie. Hij overleed thuis, op zijn ranch in Californië en werd 96 jaar oud. Eastwood drukte meer dan een halve eeuw zijn stempel op de filmwereld. Hij debuteerde in 1955 in de film Francis in the Navy , maar zijn eerste grote rol had hij als Rowdy Yates in de televisieserie Rawhide . Hij brak echt door ",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645027",
+     "link": "https://nos.nl/l/2645077",
      "bron": "NOS",
-     "tijd": "17:24",
-     "sorteer": "2026-12-22T17:24:10+01:00"
+     "tijd": "02:58",
+     "sorteer": "2026-12-23T02:58:46+01:00"
     },
     {
-     "titel": "Nederlander van 21 gepakt voor reeks plofkraken in Duitsland",
-     "context": "Een man van 21 uit Amsterdam is opgepakt voor een serie plofkraken in Duitsland. Die zou hij door het hele land hebben gepleegd tussen 2023 en 2025. De arrestatie was eind november en is nu bekendgemaakt door de recherche in München. Bij plofkraken worden geldautomaten opgeblazen met explosieven. Criminelen hopen dan bij het geld in de automaten te kunnen. De reeks plofkraken waarbij de Nederlande",
+     "titel": "Dode en gewonden bij Russische aanvallen op Kyiv",
+     "context": "Bij Russische aanvallen op de Oekraïense hoofdstad Kyiv is zeker een dode gevallen, veertien mensen raakten gewond. Dat meldt burgemeester Klitsjko van Kyiv. Bij de aanval zijn woningen beschadigd geraakt. Meerdere appartementencomplexen zijn in brand gevlogen. Delen van de stad zitten door de aanval zonder elektriciteit, verwarming en drinkwater. Volgens journalisten van de Oekraïense nieuwssite ",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645023",
+     "link": "https://nos.nl/l/2645076",
      "bron": "NOS",
-     "tijd": "17:08",
-     "sorteer": "2026-12-22T17:08:02+01:00"
+     "tijd": "02:46",
+     "sorteer": "2026-12-23T02:46:18+01:00"
     },
     {
-     "titel": "Nieuw Spaans parlement morgen van start, onderhandelingen over regering duren voort",
-     "context": "In Spanje zijn de voorbereidingen voor de machtsoverdracht in volle gang. De verkiezingen van eind november zijn gewonnen door de rechts-conservatieve Partido Popular (PP) van Alberto Núñez Feijóo. De partij heeft met 132 van de 350 zetels geen meerderheid in het parlement en onderhandelt met de radicaal-rechtse partij Vox over een coalitie. Vox was de grote winnaar van de verkiezingen; de partij ",
+     "titel": "Israëlische premier Eisenkot op bezoek bij Trump, 'de beste vriend van Israël'",
+     "context": "De nieuwe Israëlische premier Eisenkot heeft in Florida gesproken met de Amerikaanse president Trump. De twee ontmoetten elkaar op Trumps golfresort Mar-a-Lago. Eisenkot volgde op 10 december Netanyahu op als premier en wil de banden met de VS verbeteren. Na afloop van het ruim een uur durende gesprek zei Eisenkot dat het een \"eer\" was om Trump te spreken en noemde hem \"de beste vriend van Israël\"",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645016",
+     "link": "https://nos.nl/l/2645075",
      "bron": "NOS",
-     "tijd": "16:30",
-     "sorteer": "2026-12-22T16:30:47+01:00"
+     "tijd": "02:05",
+     "sorteer": "2026-12-23T02:05:07+01:00"
     },
     {
-     "titel": "Zelensky: 'Nieuwe Oekraïense gronddoelraket treft Russisch doelwit'",
-     "context": "President Zelensky zegt dat Oekraïne voor het eerst een Russisch militair doelwit heeft geraakt met een zelf ontwikkelde ballistische raket: de FP-7. Het bericht op X over de \"100 procent effectieve aanval\" gaat gepaard met een video waarop een inslag is te zien. Zelensky meldt niet wat het doelwit was. Militaire bloggers en The Kyiv Independent zeggen dat het om een vakantieoord in het door Rusla",
+     "titel": "NYT: explosies munitiefabriek Servië vermoedelijk veroorzaakt door drones",
+     "context": "De verwoestende explosies bij een Servische munitiefabriek op 12 december zijn vermoedelijk veroorzaakt door een aanval met drones. Dat melden bronnen bij Westerse inlichtingendiensten aan de New York Times . Eerder meldde de krant al dat volgens Amerikaanse inlichtingendiensten Rusland achter de ontploffing zit. Ook toen baseerde de krant zich op anonieme bronnen. De inlichtingendiensten gaan erv",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645001",
+     "link": "https://nos.nl/l/2645074",
      "bron": "NOS",
-     "tijd": "14:12",
-     "sorteer": "2026-12-22T14:12:44+01:00"
+     "tijd": "01:07",
+     "sorteer": "2026-12-23T01:07:31+01:00"
     },
     {
-     "titel": "Sarcofagen en amuletten van zoon Egyptische farao Ramses II opgegraven",
-     "context": "Archeologen hebben in Egypte een grafschacht en diverse kamers met spullen ontdekt die in verband worden gebracht met de zoon van farao Ramses II. De ontdekkingen werden al twee maanden geleden gedaan ten zuiden van Caïro, bij Sakkara, een grafveld bij de vroegere hoofdstad van Egypte, Memphis. Volgens de onderzoekers dateren ze van 3200 jaar geleden, ten tijde van de 19de Egyptische dynastie. Arc",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2644990",
-     "bron": "NOS",
-     "tijd": "12:16",
-     "sorteer": "2026-12-22T12:16:16+01:00"
-    },
-    {
-     "titel": "Bondskanselier Merz verwerpt onderzoek AfD-verbod uit vrees voor meer extremisme",
+     "titel": "Studentenbeweging draagt econoom voor als nieuwe premier van Servië",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/bondskanselier-merz-verwerpt-onderzoek-afd-verbod-uit-vrees-voor-meer-extremisme~b3ac5146/",
+     "link": "https://www.volkskrant.nl/buitenland/studentenbeweging-draagt-econoom-voor-als-nieuwe-premier-van-servie~b61e22c9/",
      "bron": "de Volkskrant",
-     "tijd": "16:59",
-     "sorteer": "2026-12-22T15:59:29+00:00"
+     "tijd": "06:50",
+     "sorteer": "2026-12-23T05:50:20+00:00"
     },
     {
-     "titel": "Racistische aanvallen tegen Arabieren in Israël nemen toe: ‘Nee, nee, ik ben Joods!’",
+     "titel": "Live: Trump weet nog niet of hij chipswet van Congres VS zal ondertekenen",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/racistische-aanvallen-tegen-arabieren-in-israel-nemen-toe-nee-nee-ik-ben-joods~b4f3c59d/",
+     "link": "https://www.volkskrant.nl/buitenland/liveblog-politiek-vs-trump-amerika~be80fb9e/",
      "bron": "de Volkskrant",
-     "tijd": "16:33",
-     "sorteer": "2026-12-22T15:33:00+00:00"
+     "tijd": "02:02",
+     "sorteer": "2026-12-23T01:02:00+00:00"
     },
     {
-     "titel": "VN bevinden zich op onbekend terrein met tijdelijke secretaris-generaal",
+     "titel": "Na het ‘staakt-het-vuren’ in Gaza nam het aantal medische evacuaties juist af",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.trouw.nl/buitenland/vn-bevinden-zich-op-onbekend-terrein-met-tijdelijke-secretaris-generaal~b058b43d/",
+     "link": "https://www.trouw.nl/buitenland/na-het-staakt-het-vuren-in-gaza-nam-het-aantal-medische-evacuaties-juist-af~be0fac7b/",
      "bron": "Trouw",
-     "tijd": "17:55",
-     "sorteer": "2026-12-22T16:55:59+00:00"
+     "tijd": "22:00",
+     "sorteer": "2026-12-22T21:00:10+00:00"
     }
    ]
   },
@@ -140,76 +143,67 @@
    "emoji": "🇳🇱",
    "items": [
     {
-     "titel": "Presentator Jeroen Pauw ernstig gewond bij ongeluk, voorlopig niet op tv",
-     "context": "Jeroen Pauw is ernstig gewond geraakt bij een fietsongeluk. De presentator is daarom voorlopig afwezig in het programma Pauw & De Wit . Pauw (66) is gewond geraakt aan zijn nek. \"Op dit moment is nog niet duidelijk wat de gevolgen van zijn verwondingen zullen zijn\", schrijft omroep BNNVARA in een verklaring. Pauw is een van de bekendste interviewers van Nederland. Hij presenteerde tal van praatpro",
+     "titel": "Bolle Jos ruilen voor deze influencer? 'Nederland zou dat nooit doen'",
+     "context": "Hij is de stem van het verzet in Sierra Leone: de politieke influencer Abdul Will Kamara. In zijn land beter bekend als Adebayor. Zijn invloed reikt zo ver dat de regering in Sierra Leone hem verantwoordelijk houdt voor gewelddadige demonstraties in het Afrikaanse land. Nederland geeft Adebayor, die nu in Eindhoven woont, daarom bescherming. Tot nu toe liet Kamara vooral via sociale media van zich",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645024",
+     "link": "https://nos.nl/l/2645078",
      "bron": "NOS",
-     "tijd": "17:10",
-     "sorteer": "2026-12-22T17:10:50+01:00"
+     "tijd": "06:00",
+     "sorteer": "2026-12-23T06:00:01+01:00"
     },
     {
-     "titel": "Minima en winkeliers balen van storing cadeaukaarten: 'Wacht met smart op oplossing'",
-     "context": "Al ruim drie weken kunnen consumenten cadeaukaarten van onder meer Bol, HEMA, Coolblue en VVV niet gebruiken. Ook veel stadspassen, waarmee inwoners van een gemeente korting kunnen krijgen, werken niet. Gebruikers en winkeliers balen dat de storing nog niet is opgelost. \"De omzet van cadeaukaarten is nu praktisch nul.\" De oorzaak is een hack bij het systeem Intersolve. Dit bedrijf regelt de techni",
+     "titel": "Na Rijkswaterstaat stopt ook Rotterdamse haven met livestreams",
+     "context": "De Rotterdamse haven stopt per 31 december met het uitzenden van livestreams vanuit de haven. Twee webcams waarmee 24/7 kan worden meegekeken met wat er in de haven gebeurt, gaan offline. Dit besluit volgt op een advies van inlichtingendiensten AIVD en MIVD om strategische informatie beter te beschermen. Eerder deze week kondigde Rijkswaterstaat al aan 26 verkeerscamera's offline te halen vanwege ",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645020",
+     "link": "https://nos.nl/l/2645056",
      "bron": "NOS",
-     "tijd": "17:00",
-     "sorteer": "2026-12-22T17:00:02+01:00"
+     "tijd": "20:54",
+     "sorteer": "2026-12-22T20:54:58+01:00"
     },
     {
-     "titel": "Kunstenaars bezochten begrafenis 'eenzame' Vincent van Gogh, blijkt uit foto",
-     "context": "In Bazel in Zwitserland is een groepsfoto gevonden van kunstenaars die in Auvers-sur-Oise waren op de dag dat Vincent van Gogh daar werd begraven. Zij zijn zeer waarschijnlijk op de begrafenis van de Nederlandse schilder geweest, blijkt uit onderzoek van Teio Meedendorp , onderzoeker bij het Van Gogh Museum. De foto laat zien dat Van Gogh minder geïsoleerd was dan wij denken, zegt Teio Meedendorp.",
+     "titel": "Twee militairen vervolgd voor verwoestende brand in kazerne Wezep",
+     "context": "Het Openbaar Ministerie vervolgt twee militairen die worden verdacht van betrokkenheid bij de grote brand die eind 2024 een loods in Wezep in de as legde. Het duo wordt verdacht van brand door schuld, laat een woordvoerder weten. In de nacht van 18 op 19 december brak brand uit in een loods van de Prinses Margrietkazerne. Dat gebeurde tijdens een kerstfeest. Uit onderzoek van kranten De Stentor en",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645018",
+     "link": "https://nos.nl/l/2645043",
      "bron": "NOS",
-     "tijd": "16:59",
-     "sorteer": "2026-12-22T16:59:13+01:00"
+     "tijd": "18:35",
+     "sorteer": "2026-12-22T18:35:36+01:00"
     },
     {
-     "titel": "16-jarige jongen verdacht van voorbereiden terroristische aanslag",
-     "context": "Een 16-jarige jongen uit Hoeksche Waard wordt verdacht van het voorbereiden van een terroristische aanslag, meldt het Openbaar Ministerie (OM). Ook wordt hij verdacht van deelname aan een terroristische organisatie. Hij is vorige week opgepakt. De aanhouding was afgelopen donderdag in de Zuid-Hollandse gemeente, nadat inlichtingendienst AIVD informatie had doorgegeven. Volgens het OM zocht de tien",
+     "titel": "Zeeuwse havens gebruiken nieuw systeem om ongewilde drones te detecteren",
+     "context": "De havens van Vlissingen, Terneuzen en Gent monitoren sinds kort al het droneverkeer boven het gebied. Door een nieuw beveiligingssysteem wordt de havenuitbater direct gewaarschuwd wanneer er een drone vliegt die daarvoor geen toestemming heeft. De havens mogen ongewilde drones niet aanvallen of overnemen. Recent zei de Groningse politiechef Sitalsing nog dat er wekelijks ongeautoriseerde drones v",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645014",
+     "link": "https://nos.nl/l/2645034",
      "bron": "NOS",
-     "tijd": "16:16",
-     "sorteer": "2026-12-22T16:16:52+01:00"
+     "tijd": "18:00",
+     "sorteer": "2026-12-22T18:00:02+01:00"
     },
     {
-     "titel": "22/12 in Nieuwsuur: Geen livestreams meer van snelwegen • Zorgen over veiligheid influencer Sierra Leone • Hongarije, 8 maanden later",
-     "context": "Na waarschuwing AIVD geen livestreams meer van snelwegen Rijkswaterstaat stopt met live camerabeelden van de snelwegen. Hierdoor zijn de beelden van 26 openbare verkeerscamera's vanaf de laatste dag van het jaar niet meer via internet te bekijken. Reden: cyberveiligheid. Rijkswaterstaat zegt dat de keuze aansluit bij het cyberadvies dat de Algemene Inlichtingen- en Veiligheidsdienst (AIVD) en de M",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2645008",
-     "bron": "NOS",
-     "tijd": "15:15",
-     "sorteer": "2026-12-22T15:15:22+01:00"
-    },
-    {
-     "titel": "Marcel de G. (42) wilde asielzoekers neersteken om zich te wreken op de moordenaar van Lisa",
+     "titel": "Bedrijventerreinen steeds vaker gebruikt voor woningen",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/binnenland/marcel-de-g-42-wilde-asielzoekers-neersteken-om-zich-te-wreken-op-de-moordenaar-van-lisa~b91b869b/",
+     "link": "https://www.volkskrant.nl/binnenland/bedrijventerreinen-steeds-vaker-gebruikt-voor-woningen~b44792ce/",
      "bron": "de Volkskrant",
-     "tijd": "16:35",
-     "sorteer": "2026-12-22T15:35:58+00:00"
+     "tijd": "05:00",
+     "sorteer": "2026-12-23T04:00:41+00:00"
     },
     {
-     "titel": "Nederlandse medicijnfabriek van Israëlisch bedrijf gaat dicht: 250 banen verdwijnen",
+     "titel": "Kan Extinction Rebellion afdwingen dat politieagenten identificatie op hun uniform moeten dragen?",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/economie/nederlandse-medicijnfabriek-van-israelisch-bedrijf-gaat-dicht-250-banen-verdwijnen~be69f571/",
+     "link": "https://www.volkskrant.nl/binnenland/kan-extinction-rebellion-afdwingen-dat-politieagenten-identificatie-op-hun-uniform-moeten-dragen~bad227e2/",
      "bron": "de Volkskrant",
-     "tijd": "23:25",
-     "sorteer": "2026-12-21T22:25:55+00:00"
+     "tijd": "05:00",
+     "sorteer": "2026-12-23T04:00:41+00:00"
     },
     {
-     "titel": "Politie speurt meer dan ooit naar illegaal vuurwerk, maar vindt mínder",
+     "titel": "Na het ‘staakt-het-vuren’ in Gaza nam het aantal medische evacuaties juist af",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.trouw.nl/binnenland/politie-speurt-meer-dan-ooit-naar-illegaal-vuurwerk-maar-vindt-minder~beb4d7d45/",
+     "link": "https://www.trouw.nl/buitenland/na-het-staakt-het-vuren-in-gaza-nam-het-aantal-medische-evacuaties-juist-af~be0fac7b/",
      "bron": "Trouw",
-     "tijd": "17:51",
-     "sorteer": "2026-12-22T16:51:43+00:00"
+     "tijd": "22:00",
+     "sorteer": "2026-12-22T21:00:10+00:00"
     }
    ]
   },
@@ -218,6 +212,15 @@
    "titel": "Zwolle en omgeving",
    "emoji": "📍",
    "items": [
+    {
+     "titel": "Thomas Buitink wilde na trainingen bij PEC Zwolle alleen maar in bed liggen, nu lacht het leven hem weer toe",
+     "context": "Voor Thomas Buitink (26) waren zijn laatste jaren als prof bij PEC Zwolle een hel. Op sommige dagen wilde hij alleen maar in bed liggen. Nu lacht het leven hem langzaam weer toe, mede dankzij zijn opvallende carrièreswitch.",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/pec-zwolle/thomas-buitink-wilde-na-trainingen-bij-pec-zwolle-alleen-maar-in-bed-liggen-nu-lacht-het-leven-hem-weer-toe~a629f537/",
+     "bron": "de Stentor",
+     "tijd": "19:00",
+     "sorteer": "2026-12-22T18:00:00+00:00"
+    },
     {
      "titel": "Als haar moeder overlijdt, zet Margje Fikse één liedje op: dat verandert alles",
      "context": "Als haar moeder overlijdt, zet Margje Fikse (51) een liedje van Daniël Lohues op. Hier kom ik weg , zingt hij over zijn geboortegrond. En ineens weet ze het: hier moet ze iets mee.",
@@ -253,15 +256,6 @@
      "bron": "de Stentor",
      "tijd": "12:39",
      "sorteer": "2026-12-22T11:39:00+00:00"
-    },
-    {
-     "titel": "Geen uitsupporters van PEC Zwolle bij komende IJsselderby in Deventer",
-     "context": "De komende editie van Go Ahead Eagles – PEC Zwolle wordt zonder uitsupporters gespeeld. Na overleg heeft PEC Zwolle besloten om bij de komende IJsselderby geen supporters mee te nemen.",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/ga-eagles/geen-uitsupporters-van-pec-zwolle-bij-komende-ijsselderby-in-deventer~a717edad/",
-     "bron": "de Stentor",
-     "tijd": "11:07",
-     "sorteer": "2026-12-22T10:07:00+00:00"
     },
     {
      "titel": "Zwolle zonder Kerstfilter #2: Maja (74): ‘Ik ben er geweest toen ik nodig was’",
@@ -330,6 +324,13 @@
    "emoji": "🏛️",
    "items": [
     {
+     "kop": "Reces",
+     "titel": "De Kamer vergadert niet — weer aan de slag op dinsdag 12 januari",
+     "bron": "geen stemmingen, debatten of verslagen tot die tijd",
+     "tijd": "",
+     "link": "https://www.tweedekamer.nl/debat_en_vergadering"
+    },
+    {
      "titel": "Motie van de leden Dassen en Ceder over de actuele veiligheids- en mensenrechtensituatie in Rwanda evalueren in het kader van de…",
      "bron": "motie verworpen",
      "kop": "Stemmingen",
@@ -344,7 +345,7 @@
    "emoji": "⚽",
    "items": [],
    "voetbal": {
-    "bijgewerkt": "18:00",
+    "bijgewerkt": "07:00",
     "uitslagen": [
      {
       "thuis": "NEC",
@@ -583,20 +584,12 @@
    "emoji": "🌿",
    "items": [
     {
-     "titel": "Natuurjournaal 22 december 2026",
-     "toelichting": "Spring is in the air met minuscule bodembewoners: springstaarten.",
+     "titel": "Natuurjournaal 23 december 2026",
+     "toelichting": "Dennenbomen met meer dan twee naalden: weymouthden en pekden.",
      "bron": "Nature Today",
      "tijd": "06:45",
-     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36212",
-     "sorteer": "2026-12-22T05:45:00+00:00"
-    },
-    {
-     "titel": "RLI zoekt verhalen van impassedoorbrekers over de waarde van natuur",
-     "toelichting": "In een recente verkenning wijst de Raad voor de Leefomgeving en Infrastructuur (RLI) op groeiende tegenstellingen in de samenleving rondom natuur. Dat hangt onder meer samen met het ontbreken van een goed verhaal over he",
-     "bron": "Nature Today",
-     "tijd": "07:00",
-     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36200",
-     "sorteer": "2026-12-22T06:00:00+00:00"
+     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36221",
+     "sorteer": "2026-12-23T05:45:00+00:00"
     },
     {
      "titel": "Een half uurtje vogels kijken: doe mee aan de Nationale Tuinvogeltelling",
@@ -605,6 +598,14 @@
      "tijd": "10:00",
      "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36216",
      "sorteer": "2026-12-22T09:00:00+00:00"
+    },
+    {
+     "titel": "Opnieuw 1 miljoen euro voor sterker bos op de Utrechtse Heuvelrug",
+     "toelichting": "Door lange periodes met droogte en teveel stikstof hebben onze bossen het zwaar. Planten en dieren verdwijnen. Vooral de bossen op de Utrechtse Heuvelrug hebben veel te verduren. De provincie Utrecht stelt daarom voor he",
+     "bron": "Nature Today",
+     "tijd": "12:00",
+     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36189",
+     "sorteer": "2026-12-22T11:00:00+00:00"
     }
    ]
   },
@@ -614,37 +615,41 @@
    "emoji": "🌤️",
    "items": [],
    "weer": {
-    "nu": 7.2,
-    "gevoel": 7.2,
-    "wind": "ZO 1",
+    "nu": 6.4,
+    "gevoel": 4.1,
+    "wind": "ZW 2",
     "station": "Heino",
-    "bericht": "De aanloop naar Kerstmis verloopt druilerig. Vanaf morgen wordt het steeds zachter. Op eerste kerstdag blijft het vrijwel overal droog en kan het lokaal maar liefst 14 graden worden.Vanmiddag is het bewolkt en valt in het westen af en toe regen of motregen.",
-    "vandaag": "Vanmiddag is het bewolkt en valt in het westen af en toe regen of motregen. Vanavond is het bewolkt en druilerig, met verspreid lichte regen of motregen.",
-    "temperatuur": "De middagtemperatuur ligt tussen 7 en 9 graden.",
-    "zwolle": null,
-    "vooruit": "Wisselvallig. Vrijdag waarschijnlijk droog, zaterdagmiddag regen. Daarna kleine kans op regen. Zacht.",
-    "omslag": "Vanaf vrijdag droog: de regenkans zakt van 90% naar 20%.",
+    "bericht": "Vandaag stroomt vanuit het westen zeer zachte lucht ons land binnen. Dat merken we eerst aan de lichte regen en motregen en later ook aan de temperatuur. Het is de opmaat naar uitzonderlijk zachte kerstdagen.Vanochtend is het bewolkt en gaat het in laat op de ochtend vanuit het westen af en toe licht regenen of motregenen.",
+    "vandaag": "Vandaag stroomt vanuit het westen zeer zachte lucht ons land binnen. Vanochtend is het bewolkt en gaat het in laat op de ochtend vanuit het westen af en toe licht regenen of motregenen.",
+    "temperatuur": "Tegen het eind van de ochtend is het 7 graden in het oosten en 9 graden in het westen.",
+    "zwolle": {
+     "zin": "Voor Zwolle zelf: lichte motregen, 4 tot 10 graden, 61% kans op neerslag, wind uit het zuidwesten, kracht 4.",
+     "max": 10,
+     "min": 4,
+     "regenkans": 61,
+     "omschrijving": "lichte motregen"
+    },
+    "vooruit": "Veel bewolking en (zeer) zacht. Vrijdag vrijwel overal droog, vooral zaterdag later op de dag regen. Vanaf zondag af en toe zon, maar soms ook regen of enkele buien.",
+    "omslag": "Vanaf vrijdag droog: de regenkans zakt van 100% naar 20%.",
     "min": "6",
-    "max": "7",
-    "regenkans": 100,
+    "max": "10",
+    "regenkans": 80,
     "zonkans": 0,
     "omschrijving": "Zwaar bewolkt en regen",
     "morgen": {
      "omschrijving": "Zwaar bewolkt en regen",
-     "min": "6",
-     "max": "10",
-     "regenkans": 70
+     "min": "10",
+     "max": "12",
+     "regenkans": 100
     }
    }
   }
  ],
  "status": {
-  "ronde": "Avondbriefing",
-  "opgehaald": "18:00",
-  "blokken": 8,
-  "berichten": 29,
-  "problemen": [
-   "weer Dalfsen: HTTP 503"
-  ]
+  "ronde": "Ochtendbriefing",
+  "opgehaald": "07:00",
+  "blokken": 7,
+  "berichten": 28,
+  "problemen": []
  }
 }
