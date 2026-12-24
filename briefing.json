@@ -1,6 +1,6 @@
 {
- "naam": "Avondbriefing",
- "datum": "2026-12-23",
+ "naam": "Ochtendbriefing",
+ "datum": "2026-12-24",
  "blokken": [
   {
    "id": "duiding",
@@ -9,57 +9,45 @@
    "items": [],
    "duiding": [
     {
-     "titel": "Drones en afgesloten havencamera's",
-     "tekst": "Westerse inlichtingenbronnen zeggen tegen de New York Times dat drones de explosies bij een Servische munitiefabriek veroorzaakten (4). In Nederland halen de Rotterdamse haven en Rijkswaterstaat camera's offline op advies van AIVD en MIVD (9). Zeeuwse havens krijgen een alarm voor drones zonder toestemming (11).",
+     "titel": "Kerstbestand tussen hoop en twijfel",
+     "tekst": "Trump zegt te verwachten dat Rusland en Oekraïne het kerstbestand volledig nakomen (6). De Volkskrant beschrijft vanuit de frontstad Kramatorsk juist lage verwachtingen, al putten inwoners hoop uit een kerstboompje (5). Nieuwsuur zendt met kerst niet uit, maar zet een video over het bestand online (10).",
      "verwijzingen": [
       {
-       "titel": "NYT: explosies munitiefabriek Servië vermoedelijk veroorzaakt door drones",
-       "link": "https://nos.nl/l/2645074",
-       "bron": "NOS",
-       "tijd": "01:07"
+       "titel": "Verwachtingen voor kerstbestand zijn laag, maar Oekraïners putten hoop uit kerstboompje in frontstad Kramatorsk",
+       "link": "https://www.volkskrant.nl/buitenland/verwachtingen-voor-kerstbestand-zijn-laag-maar-oekrainers-putten-hoop-uit-kerstboompje-in-frontstad-kramatorsk~b4d2c476/",
+       "bron": "de Volkskrant",
+       "tijd": "05:00"
       },
       {
-       "titel": "Na Rijkswaterstaat stopt ook Rotterdamse haven met livestreams",
-       "link": "https://nos.nl/l/2645056",
-       "bron": "NOS",
-       "tijd": "20:54"
+       "titel": "Trump verwacht dat Rusland en Oekraïne kerstbestand ‘volledig nakomen’",
+       "link": "https://www.volkskrant.nl/buitenland/trump-verwacht-dat-rusland-en-oekraine-kerstbestand-volledig-nakomen~bbecbf32/",
+       "bron": "de Volkskrant",
+       "tijd": "04:09"
       },
       {
-       "titel": "Zeeuwse havens gebruiken nieuw systeem om ongewilde drones te detecteren",
-       "link": "https://nos.nl/l/2645034",
+       "titel": "Geen Nieuwsuur tijdens de feestdagen",
+       "link": "https://nos.nl/l/2645182",
        "bron": "NOS",
-       "tijd": "18:00"
+       "tijd": "23:13"
       }
      ],
      "geschreven": "07:00"
     },
     {
-     "titel": "Zwolle viert de feestdagen anders",
-     "tekst": "Zwolle krijgt op nieuwjaarsdag een openbare duik in de Agnietenplas, als alternatief voor vuurwerk (17). De Jonge Nacht is uitverkocht en het wintercircus voegt vijf voorstellingen toe (21, 22). Weblog Zwolle laat daarnaast zien dat de feestdagen niet voor iedereen vanzelfsprekend gezellig zijn (20).",
+     "titel": "SpaceX beperkt Oekraïense drones",
+     "tekst": "SpaceX bevestigt dat het in oktober de snelheid van Starlink beperkte voor Oekraïense drones (4, 7). Volgens het bedrijf van Elon Musk mocht Oekraïne de dienst, ook de militaire variant, nooit voor drones gebruiken. Zo bepaalt een Amerikaans bedrijf mee wat een land in oorlog met zijn drones kan.",
      "verwijzingen": [
       {
-       "titel": "Zwolle krijgt openbare nieuwjaarsduik als alternatief voor vuurwerk: ‘Ook zonder knallen het jaar goed beginnen’",
-       "link": "https://www.destentor.nl/zwolle/zwolle-krijgt-openbare-nieuwjaarsduik-als-alternatief-voor-vuurwerk-ook-zonder-knallen-het-jaar-goed-beginnen~aa256d30/",
-       "bron": "de Stentor",
-       "tijd": "16:00"
+       "titel": "SpaceX erkent inperken satellietcommunicatie in Oekraïne vanwege inzet drones",
+       "link": "https://nos.nl/l/2645191",
+       "bron": "NOS",
+       "tijd": "03:41"
       },
       {
-       "titel": "Zwolle zonder Kerstfilter #2: Maja (74): ‘Ik ben er geweest toen ik nodig was’",
-       "link": "https://1zwolle.nl/nieuws/221172/zwolle-zonder-kerstfilter-2-maja-eshuis-mensink-ik-ben-er-geweest-toen-ik-nodig-was.html",
-       "bron": "Weblog Zwolle",
-       "tijd": "16:19"
-      },
-      {
-       "titel": "Derde editie De Jonge Nacht uitverkocht, ‘Hier is behoefte aan’",
-       "link": "https://1zwolle.nl/nieuws/221163/derde-editie-de-jonge-nacht-uitverkocht-hier-is-behoefte-aan.html",
-       "bron": "Weblog Zwolle",
-       "tijd": "14:03"
-      },
-      {
-       "titel": "Wintercircus CIRCOVATION krijgt vijf extra voorstellingen",
-       "link": "https://1zwolle.nl/nieuws/221096/wintercircus-circovation-krijgt-vijf-extra-voorstellingen.html",
-       "bron": "Weblog Zwolle",
-       "tijd": "13:03"
+       "titel": "SpaceX bevestigt beperkingen op gebruik van Starlink in Oekraïne",
+       "link": "https://www.trouw.nl/buitenland/live-oorlog-oekraine-spacex-bevestigt-beperkingen-op-gebruik-van-starlink-in-oekraine~ba2815bb/",
+       "bron": "Trouw",
+       "tijd": "06:08"
       }
      ],
      "geschreven": "07:00"
@@ -73,76 +61,67 @@
    "emoji": "🌍",
    "items": [
     {
-     "titel": "Finse straaljagers schieten voor het eerst vermoedelijke drone uit de lucht",
-     "context": "De Finse luchtmacht zegt een vermoedelijke drone uit de lucht te hebben geschoten. Finse straaljagers hebben het vliegende object een tijd gevolgd en vervolgens boven Centraal-Finland neergehaald. Het is nog onduidelijk van wie het object is en of er explosieven aan boord waren. Het is voor zover bekend de eerste keer sinds de Tweede Wereldoorlog dat Finland een object in zijn luchtruim heeft neer",
+     "titel": "Grootste supermaan sinds 2018, voor het eerst in 100 jaar met kerst",
+     "context": "Vannacht was de grootste volle maan te zien sinds 2018. Dat komt doordat de zogeheten supermaan dichter bij de aarde staat dan normaal. Het is meer dan een eeuw geleden dat de supermaan rond Kerstmis te zien is. Precies om 02.28 uur Nederlandse tijd was het volle maan. Door de bewolking was de supermaan in Nederland op de meeste plekken niet goed te zien. Een supermaan staat op zo'n 357.000 kilome",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645150",
+     "link": "https://nos.nl/l/2645194",
      "bron": "NOS",
-     "tijd": "17:31",
-     "sorteer": "2026-12-23T17:31:13+01:00"
+     "tijd": "05:35",
+     "sorteer": "2026-12-24T05:35:06+01:00"
     },
     {
-     "titel": "Prominente Hongkongse activist Jimmy Lai opgenomen in ziekenhuis",
-     "context": "Mediamagnaat en prodemocratisch activist Jimmy Lai is in Hongkong opgenomen in het ziekenhuis, melden verschillende media. De 79-jarige Lai wordt gezien als boegbeeld voor democratie en persvrijheid in Hongkong. Hij zit een gevangenisstraf van twintig jaar uit. Bij het ziekenhuis zijn meerdere politiebussen te zien. De autoriteiten bevestigen de ziekenhuisopname niet en zeggen dat ze geen uitsprak",
+     "titel": "Duitse tiener reist 150 kilometer aan buitenkant van hogesnelheidstrein",
+     "context": "Een Duitse tiener heeft een levensgevaarlijke reis gemaakt op de koppeling tussen twee rijtuigen van een hogesnelheidstrein. De trein reed van Hamburg naar Hannover, een reis van zo'n 150 kilometer, schrijven Duitse media. Spoorwegmedewerkers alarmeerden de politie toen ze zagen dat de jongen van de ICE-trein stapte op het centraal station van Hannover. De jongen sloeg op de vlucht maar werd korte",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645146",
+     "link": "https://nos.nl/l/2645193",
      "bron": "NOS",
-     "tijd": "16:59",
-     "sorteer": "2026-12-23T16:59:01+01:00"
+     "tijd": "05:17",
+     "sorteer": "2026-12-24T05:17:36+01:00"
     },
     {
-     "titel": "Rusland bestookt Oekraïne vlak voor kerstbestand, dodental opgelopen naar vijftien",
-     "context": "In Kyiv en andere Oekraïense steden is het dodental na Russische aanvallen opgelopen tot vijftien. Ook zijn er tientallen gewonden, schrijft The Kyiv Independent . De Russische aanvallen met ballistische raketten, kruisraketten en drones begonnen gisteravond en duurden tot vanmiddag. Volgens de Oekraïense president Zelensky waren er zes aanvalsgolven, op onder meer Kyiv, Zaporizja en Donetsk. Doel",
+     "titel": "Delen van de VS getroffen door noodweer vlak voor feestdagen",
+     "context": "Delen van de Verenigde Staten zijn vlak voor de feestdagen getroffen door noodweer. Door het extreme weer worden miljoenen Amerikanen geraakt, schrijven Amerikaanse media. In de staten Iowa en Minnesota in het noorden van de VS, kwamen automobilisten vast te zitten door de sneeuw. Ook vonden daar tientallen ongelukken op de weg plaats. Op sommige plekken in Iowa viel er volgens de weerautoriteiten",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645145",
+     "link": "https://nos.nl/l/2645192",
      "bron": "NOS",
-     "tijd": "16:37",
-     "sorteer": "2026-12-23T16:37:37+01:00"
+     "tijd": "04:45",
+     "sorteer": "2026-12-24T04:45:50+01:00"
     },
     {
-     "titel": "Eerst zien, dan geloven: in Kyiv overheerst wantrouwen rond kerstbestand",
-     "context": "Voor het eerst sinds de grootschalige Russische invasie van Oekraïne is er voor de feestdagen een wapenstilstand afgekondigd. In Kyiv, de Oekraïense hoofdstad die al maanden vrijwel dagelijks onder vuur ligt , wantrouwen inwoners de belofte van Rusland om zich aan de door de VS bemiddelde gevechtspauze te houden. \"Ik vertrouw Rusland voor geen meter\", zegt de 59-jarige Veronika Behoen tegen de NOS",
+     "titel": "SpaceX erkent inperken satellietcommunicatie in Oekraïne vanwege inzet drones",
+     "context": "Het Amerikaanse ruimtevaartbedrijf SpaceX heeft bevestigd dat het in oktober snelheidsbeperkingen heeft opgelegd aan Oekraïense drones vanwege schending van de voorwaarden van zijn satellietsysteem Starlink. Het bedrijf van Elon Musk zegt in een verklaring dat Oekraïne nooit toestemming heeft gekregen om de Starlink-diensten, inclusief de militaire variant Starshield, in te zetten in diens droneoo",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645135",
+     "link": "https://nos.nl/l/2645191",
      "bron": "NOS",
-     "tijd": "16:00",
-     "sorteer": "2026-12-23T16:00:02+01:00"
+     "tijd": "03:41",
+     "sorteer": "2026-12-24T03:41:47+01:00"
     },
     {
-     "titel": "Aardverschuiving in zuiden Peru, zeker 34 doden",
-     "context": "Bij een aardverschuiving op een doorgaande weg in Peru zijn zeker 34 mensen om het leven gekomen. De ramp vond plaats in het zuiden van het land bij de plaats San Gabán. De weg is een belangrijke verbindingsweg tussen Peru en Brazilië. De slachtoffers zaten in auto's en bussen die onder de aarde bedolven raakten. Zeker honderd mensen zijn met verwondingen naar het ziekenhuis gebracht. El Niño Peru",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2645129",
-     "bron": "NOS",
-     "tijd": "15:10",
-     "sorteer": "2026-12-23T15:10:43+01:00"
-    },
-    {
-     "titel": "Live: Israël doodt volgens ministerie vijf mensen bij aanvallen op Gazastrook",
+     "titel": "Verwachtingen voor kerstbestand zijn laag, maar Oekraïners putten hoop uit kerstboompje in frontstad Kramatorsk",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/live-israel-doodt-volgens-ministerie-vijf-mensen-bij-aanvallen-op-gazastrook~bef8db53/",
+     "link": "https://www.volkskrant.nl/buitenland/verwachtingen-voor-kerstbestand-zijn-laag-maar-oekrainers-putten-hoop-uit-kerstboompje-in-frontstad-kramatorsk~b4d2c476/",
      "bron": "de Volkskrant",
-     "tijd": "17:29",
-     "sorteer": "2026-12-23T16:29:00+00:00"
+     "tijd": "05:00",
+     "sorteer": "2026-12-24T04:00:33+00:00"
     },
     {
-     "titel": "Deze tweede kerstdag vinden weer de historisch beladen Belfast-derby’s plaats. Zijn die anno 2026 veilig te bezoeken?",
+     "titel": "Trump verwacht dat Rusland en Oekraïne kerstbestand ‘volledig nakomen’",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/sport/deze-tweede-kerstdag-vinden-weer-de-historisch-beladen-belfast-derby-s-plaats-zijn-die-anno-2026-veilig-te-bezoeken~b2493882/",
+     "link": "https://www.volkskrant.nl/buitenland/trump-verwacht-dat-rusland-en-oekraine-kerstbestand-volledig-nakomen~bbecbf32/",
      "bron": "de Volkskrant",
-     "tijd": "16:08",
-     "sorteer": "2026-12-23T15:08:51+00:00"
+     "tijd": "04:09",
+     "sorteer": "2026-12-24T03:09:00+00:00"
     },
     {
-     "titel": "Op de Deense social Theta mag het best een beetje saai zijn",
+     "titel": "SpaceX bevestigt beperkingen op gebruik van Starlink in Oekraïne",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.trouw.nl/buitenland/op-de-deense-social-theta-mag-het-best-een-beetje-saai-zijn~b02faef8/",
+     "link": "https://www.trouw.nl/buitenland/live-oorlog-oekraine-spacex-bevestigt-beperkingen-op-gebruik-van-starlink-in-oekraine~ba2815bb/",
      "bron": "Trouw",
-     "tijd": "15:36",
-     "sorteer": "2026-12-23T14:36:20+00:00"
+     "tijd": "06:08",
+     "sorteer": "2026-12-24T05:08:00+00:00"
     }
    ]
   },
@@ -152,76 +131,67 @@
    "emoji": "🇳🇱",
    "items": [
     {
-     "titel": "Podcast De Monarchie: achter de schermen bij de kersttoespraak",
-     "context": "Het is de persoonlijkste boodschap van de vorst in het jaar: de toespraak op Eerste Kerstdag. De kersttoespraak staat centraal in de nieuwe aflevering van de NOS-podcast De Monarchie . Want in de geschiedenis van de kerstboodschap is een hoop veranderd. De kerstboodschap wordt enkele dagen voor kerst opgenomen. Uitvoerend producent van de NOS Mike van Breemen is al 26 jaar betrokken bij de opnames",
+     "titel": "Grootste supermaan sinds 2018, voor het eerst in 100 jaar met kerst",
+     "context": "Vannacht was de grootste volle maan te zien sinds 2018. Dat komt doordat de zogeheten supermaan dichter bij de aarde staat dan normaal. Het is meer dan een eeuw geleden dat de supermaan rond Kerstmis te zien is. Precies om 02.28 uur Nederlandse tijd was het volle maan. Door de bewolking was de supermaan in Nederland op de meeste plekken niet goed te zien. Een supermaan staat op zo'n 357.000 kilome",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645142",
+     "link": "https://nos.nl/l/2645194",
      "bron": "NOS",
-     "tijd": "16:30",
-     "sorteer": "2026-12-23T16:30:42+01:00"
+     "tijd": "05:35",
+     "sorteer": "2026-12-24T05:35:06+01:00"
     },
     {
-     "titel": "Zes mannen, onder wie twee uit Sierra Leone, aangehouden om drugshandel",
-     "context": "De politie heeft gisteren zes mannen aangehouden voor hun rol bij de invoer van drugs. Ook zijn er doorzoekingen geweest op acht locaties. De politie kon de mannen opsporen na onderzoek naar een container in de haven van Antwerpen, waarin cocaïne was verstopt. De lading was bestemd voor een ontvanger in Nederland. Uit het onderzoek bleek dat de container was afgeleverd in Halsteren in Noord-Braban",
+     "titel": "Advocaten van oud-voetballer Quincy Promes gaan in cassatie na uitspraak hof",
+     "context": "De advocaten van oud-voetballer Quincy Promes gaan in cassatie bij de Hoge Raad tegen de uitspraak van het gerechtshof. Dat hebben de advocaten Geert-Jan en Carry Knoops bij het tv-programma Pauw & De Wit laten weten. Volgens de advocaten ging het hof \"op eigen gevoel af\" nadat de oud-voetballer verklaringen had afgelegd, zonder \"concreet bewijs\" te hebben. De Hoge Raad moet nu toetsen of het rech",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645127",
+     "link": "https://nos.nl/l/2645187",
      "bron": "NOS",
-     "tijd": "15:06",
-     "sorteer": "2026-12-23T15:06:34+01:00"
+     "tijd": "00:13",
+     "sorteer": "2026-12-24T00:13:40+01:00"
     },
     {
-     "titel": "23/12 in Nieuwsuur: Kerst in Oekraïne • Anton Corbijn: fotograaf én regisseur • Racistische aanvallen op Arabieren in Israël",
-     "context": "Kerst in Oekraïne Oekraïne gaat zijn vijfde kerstmis in sinds de Russische invasie in Oekraïne in 2022. Vanavond zou er een tijdelijk kerstbestand moeten ingaan, maar de wapens zijn nog niet neergelegd. Bij Russische aanvallen op Kyiv en andere Oekraïense steden zijn vannacht en vanochtend zeker tien mensen gedood en tientallen anderen zijn gewond geraakt. Hoe is het gemoed van de Oekraïners aan d",
+     "titel": "Geen Nieuwsuur tijdens de feestdagen",
+     "context": "De redactie van Nieuwsuur wenst iedereen fijne feestdagen. Tijdens de kerstdagen zijn er geen uitzendingen. Zondag 27 december zijn we er weer: 22.00 uur op NPO2. Bekijk ondertussen onze verhalen op YouTube , zoals de nieuwste video over het kerstbestand in tussen Rusland en Oekraïne:",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645124",
+     "link": "https://nos.nl/l/2645182",
      "bron": "NOS",
-     "tijd": "14:53",
-     "sorteer": "2026-12-23T14:53:51+01:00"
+     "tijd": "23:13",
+     "sorteer": "2026-12-23T23:13:00+01:00"
     },
     {
-     "titel": "Politie pakt mannen op na vondst van twee lichamen in Rotterdams huis",
-     "context": "De Rotterdamse politie heeft twee verdachten opgepakt die betrokken zouden zijn bij de gewelddadige dood van een man en een vrouw. De lichamen van de slachtoffers werden zondagavond laat gevonden op de vierde verdieping van een appartementencomplex in stadsdeel Delfshaven. Agenten hadden kort daarvoor een melding van onwelwording gekregen. In de straat waren schoten gehoord. Na forensisch onderzoe",
+     "titel": "Ziekenhuizen Amsterdam en Groningen sluiten alsnog akkoord met zorgverzekeraars",
+     "context": "Vlak voor kerst hebben twee grote ziekenhuizen toch een contract gesloten met zorgverzekeraars over de vergoeding voor medische behandelingen. Het UMC Groningen meldt een akkoord met verzekeraar Menzis en het Amsterdam UMC met Zilveren Kruis. De twee academische ziekenhuizen waarschuwden onlangs dat de onderhandelingen over de zorgtarieven waren vastgelopen. Het uitblijven van een akkoord leidde t",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645110",
+     "link": "https://nos.nl/l/2645179",
      "bron": "NOS",
-     "tijd": "11:59",
-     "sorteer": "2026-12-23T11:59:52+01:00"
+     "tijd": "22:29",
+     "sorteer": "2026-12-23T22:29:42+01:00"
     },
     {
-     "titel": "Oud-voetballer Quincy Promes in hoger beroep veroordeeld tot 8 jaar cel",
-     "context": "Oud-voetballer Quincy Promes is in hoger beroep veroordeeld tot 8 jaar cel voor zware mishandeling en zijn rol bij drugssmokkel. Dat oordeelt het hof in Amsterdam. De straf valt hoger uit dan de straf die de rechter in 2023 aan Promes oplegde. Toen werd hij veroordeeld tot 7,5 jaar cel. Het hof veroordeelt de 34-jarige Promes tot 1,5 jaar cel voor het steken van zijn achterneef op een familiefeest",
+     "titel": "Gerechtshof: Nederland moet Gazaanse Ghaith naar Nederland helpen komen",
+     "context": "Het gerechtshof in Den Haag verplicht de Nederlandse staat om het Gazaanse jongetje Ghaith te helpen om naar Nederland te komen voor een hartoperatie. Dat bepaalde het hof vandaag in een spoedzitting. Het ministerie van Buitenlandse Zaken laat weten dat de eerste stappen daarvoor inmiddels zijn gezet bij ambassades in de regio. Vorige week kreeg een voorstel om de 6-jarige jongen naar Nederland te",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645108",
-     "bron": "NOS",
-     "tijd": "11:33",
-     "sorteer": "2026-12-23T11:33:54+01:00"
+     "link": "https://nos.nl/l/2645154",
+     "bron": "NOS politiek",
+     "tijd": "18:11",
+     "sorteer": "2026-12-23T18:11:06+01:00"
     },
     {
-     "titel": "Nabrander voor Ongehoord Nederland: mediawaakhond legt boete van 140 duizend euro op vanwege Hitler-uitzending",
+     "titel": "Nederlandse gelovigen gaan weer iets vaker naar kerk, moskee of synagoge",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/cultuur-media/nabrander-voor-ongehoord-nederland-mediawaakhond-legt-boete-van-140-duizend-euro-op-vanwege-hitler-uitzending~b0219607/",
+     "link": "https://www.volkskrant.nl/binnenland/nederlandse-gelovigen-gaan-weer-iets-vaker-naar-kerk-moskee-of-synagoge~b6720d11/",
      "bron": "de Volkskrant",
-     "tijd": "17:05",
-     "sorteer": "2026-12-23T16:05:40+00:00"
+     "tijd": "05:00",
+     "sorteer": "2026-12-24T04:00:33+00:00"
     },
     {
-     "titel": "Dreigend faillissement zeehondenopvang WEC afgewend, deel schulden kwijtgescholden",
+     "titel": "Het is kerst, en dus gaat heel Nederland weer aan de stol: wat maakt deze lekkernij zo geliefd?",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/binnenland/dreigend-faillissement-zeehondenopvang-wec-afgewend-deel-schulden-kwijtgescholden~bed0ac6d/",
-     "bron": "de Volkskrant",
-     "tijd": "16:46",
-     "sorteer": "2026-12-23T15:46:59+00:00"
-    },
-    {
-     "titel": "Met hun woonark lagen bewoners maanden op het droge. ‘Het was een stuk extremer dan andere jaren’",
-     "context": "",
-     "rubrieken": [],
-     "link": "https://www.trouw.nl/binnenland/met-hun-woonark-lagen-bewoners-maanden-op-het-droge-het-was-een-stuk-extremer-dan-andere-jaren~b4eb9137/",
+     "link": "https://www.trouw.nl/binnenland/het-is-kerst-en-dus-gaat-heel-nederland-weer-aan-de-stol-wat-maakt-deze-lekkernij-zo-geliefd~b7f127c8/",
      "bron": "Trouw",
-     "tijd": "13:53",
-     "sorteer": "2026-12-23T12:53:20+00:00"
+     "tijd": "22:00",
+     "sorteer": "2026-12-23T21:00:32+00:00"
     }
    ]
   },
@@ -230,6 +200,24 @@
    "titel": "Zwolle en omgeving",
    "emoji": "📍",
    "items": [
+    {
+     "titel": "Weet jij het antwoord op deze 20 vragen? Maak kans op mooie prijzen met de Stentor Kerstquiz!",
+     "context": "Wat is nu kerst zonder een goede kerstpuzzel? Alleen of gezellig samen. En dan ook nog een leerzame, waarbij je mooie prijzen kunt winnen! Doe hieronder mee met de Stentor Kerstquiz 2026. Speciaal voor abonnees.",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/home/weet-jij-het-antwoord-op-deze-20-vragen-maak-kans-op-mooie-prijzen-met-de-stentor-kerstquiz~a5ce1192/",
+     "bron": "de Stentor",
+     "tijd": "06:00",
+     "sorteer": "2026-12-24T05:00:24+00:00"
+    },
+    {
+     "titel": "Najaarsinspectie van waterschap: dijken goed de winter in, wel veel muizen",
+     "context": "De dijken in het werkgebied van Waterschap Drents Overijsselse Delta verkeren in goede staat en zijn klaar voor de winter. Dat blijkt uit de jaarlijkse najaarsinspectie. Wel zijn er veel muizen.",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/zwolle/najaarsinspectie-van-waterschap-dijken-goed-de-winter-in-wel-veel-muizen~a6d3fed9/",
+     "bron": "de Stentor",
+     "tijd": "18:00",
+     "sorteer": "2026-12-23T17:00:00+00:00"
+    },
     {
      "titel": "Gemiddeld 227.000 euro overwaarde op een huis in Zwolle",
      "context": "Een koophuis in Zwolle was dit najaar gemiddeld 227.000 euro meer waard dan de eigenaar er bij aankoop voor betaalde. Die waardestijging kan een buffer vormen voor als de huizenprijzen dalen.",
@@ -258,22 +246,17 @@
      "sorteer": "2026-12-23T15:00:20+00:00"
     },
     {
-     "titel": "Dit bijzondere fenomeen zie je voor het eerst sinds 126 jaar op kerstavond boven Zwolle",
-     "context": "Het is geen kerstengel, kerstkrans of kerstbal die je op kerstavond kunt zien in de hemel boven Zwolle, maar een supermaan. Je denkt nu misschien: dat komt toch wel vaker voor?! Klopt, maar niet op kerstavond! Sterker nog, de laatste keer dat er een superkerstmaan te zien was, was in 1900.",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/zwolle/superkerstmaan-kerstavond-2026-zwolle~a8994002/",
-     "bron": "de Stentor",
-     "tijd": "16:00",
-     "sorteer": "2026-12-23T15:00:00+00:00"
-    },
-    {
-     "titel": "Gratis livemuziek op kerstavond in Zwolle: het programma van Kerstival 2026",
-     "context": "Al tientallen jaren kun je op kerstavond gratis genieten van livemuziek in verschillende Zwolse horecazaken. Benieuwd waar je kunt dansen? Het programma vind je in dit artikel.",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/zwolle/gratis-livemuziek-op-kerstavond-in-zwolle-het-programma-van-kerstival-2026~a20b94f7/",
-     "bron": "de Stentor",
-     "tijd": "12:00",
-     "sorteer": "2026-12-23T11:00:27+00:00"
+     "titel": "Zwolle zonder Kerstfilter #3: Kimberly (47) werd jarenlang misbruikt en mishandeld: ‘Wie gelooft nu een kind van zeven?’",
+     "context": "Kerstmis. Sommigen kijken er al maanden naar uit. Samen zijn met familie en vrienden, kerstborrels en etentjes. Maar dat is niet voor iedereen vanzelfsprekend of ... Lees meer",
+     "rubrieken": [
+      "Algemeen",
+      "Zwolle",
+      "Zwolle zonder Kerstfilter"
+     ],
+     "link": "https://1zwolle.nl/nieuws/221249/zwolle-zonder-kerstfilter-3-kimberly-47-werd-jarenlang-misbruikt-en-mishandeld-wie-gelooft-nu-een-kind-van-zeven.html",
+     "bron": "Weblog Zwolle",
+     "tijd": "20:29",
+     "sorteer": "2026-12-23T19:29:47+00:00"
     },
     {
      "titel": "Kans op woninginbraak tijdens feestdagen 23 procent groter in Overijssel",
@@ -313,21 +296,6 @@
      "bron": "Weblog Zwolle",
      "tijd": "14:22",
      "sorteer": "2026-12-23T13:22:33+00:00"
-    },
-    {
-     "titel": "Provincie Overijssel pakt zes verkeersknelpunten bij rijkswegen aan",
-     "context": "De aansluiting van de A28 bij De Lichtmis moet veiliger worden en zorgen voor een betere doorstroming van het verkeer. De provincie Overijssel wil samen ... Lees meer",
-     "rubrieken": [
-      "Algemeen",
-      "A28",
-      "N35",
-      "Rijkswegen",
-      "Zwolle"
-     ],
-     "link": "https://1zwolle.nl/nieuws/221220/provincie-overijssel-pakt-zes-verkeersknelpunten-bij-rijkswegen-aan.html",
-     "bron": "Weblog Zwolle",
-     "tijd": "12:35",
-     "sorteer": "2026-12-23T11:35:59+00:00"
     }
    ]
   },
@@ -351,7 +319,7 @@
    "emoji": "⚽",
    "items": [],
    "voetbal": {
-    "bijgewerkt": "18:00",
+    "bijgewerkt": "07:00",
     "uitslagen": [
      {
       "thuis": "NEC",
@@ -590,20 +558,12 @@
    "emoji": "🌿",
    "items": [
     {
-     "titel": "Natuurjournaal 23 december 2026",
-     "toelichting": "Dennenbomen met meer dan twee naalden: weymouthden en pekden.",
+     "titel": "Natuurjournaal 24 december 2026",
+     "toelichting": "Heb jij al planten gespot voor de kerst? Tip: Eindejaars Plantenjacht gaat morgen van start.",
      "bron": "Nature Today",
      "tijd": "06:45",
-     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36221",
-     "sorteer": "2026-12-23T05:45:00+00:00"
-    },
-    {
-     "titel": "Kunnen berk en linde onze bosbodems herstellen?",
-     "toelichting": "Bosbodems gaan in kwaliteit achteruit door vermesting en verzuring, onder andere veroorzaakt door stikstofdepositie. De mineralenhuishouding raakt verstoord en de diversiteit in ectomycorrhizaschimmels neemt af. Hoe kunn",
-     "bron": "Nature Today",
-     "tijd": "07:00",
-     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36210",
-     "sorteer": "2026-12-23T06:00:00+00:00"
+     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36213",
+     "sorteer": "2026-12-24T05:45:00+00:00"
     },
     {
      "titel": "In Groot Wilnis-Vinkeveen start grootschalig project tegen bodemdaling en CO2-uitstoot",
@@ -612,6 +572,21 @@
      "tijd": "12:30",
      "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36191",
      "sorteer": "2026-12-23T11:30:00+00:00"
+    },
+    {
+     "titel": "Meer dan 50.000 flextellingen voor vlinders en libellen dit jaar",
+     "toelichting": "In 2026 zijn 36.479 flextellingen uitgevoerd voor dagvlinders en 16.787 voor libellen. Dat is aanzienlijk meer dan de afgelopen jaren. Als Vlinderstichting timmeren we hard aan de weg om flextellen te promoten, want die ",
+     "bron": "Nature Today",
+     "tijd": "07:00",
+     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36223",
+     "sorteer": "2026-12-24T06:00:00+00:00"
+    },
+    {
+     "titel": "Evolutie kiest de weg van de minste weerstand: gist pakt het makkelijkste probleem eerst aan",
+     "toelichting": "Gist lost meestal eerst het probleem op dat genetisch het makkelijkst is. Dat hoeft niet het grootste te zijn. Schrijf je in voor de nieuwsbrief! Ook elke dag vers het laatste wetenschapsnieuws in je inbox? Of elke week?",
+     "bron": "Scientias",
+     "tijd": "19:00",
+     "link": "https://scientias.nl/evolutie-kiest-de-weg-van-de-minste-weerstand-gist-pakt-het-makkelijkste-probleem-eerst-aan/"
     },
     {
      "titel": "Deze vogels werden zo groot als een pauw en leefden tussen de dinosaurussen",
@@ -628,41 +603,41 @@
    "emoji": "🌤️",
    "items": [],
    "weer": {
-    "nu": 8.7,
-    "gevoel": 5.8,
-    "wind": "ZW 3",
+    "nu": 9.9,
+    "gevoel": 7.7,
+    "wind": "NW 3",
     "station": "Heino",
-    "bericht": "Het blijft voorlopig wisselvallig met van tijd tot tijd regen. Winterkou en sneeuw zijn voorlopig niet aan de orde, het worden juist uitzonderlijk zachte kerstdagen.Vanavond zijn er in het zuidwesten en westen wat opklaringen, elders overheerst de bewolking en vooral in het noorden en noordoosten valt regen of motregen. De zuidwesten wind trekt aan.",
-    "vandaag": "Vanavond zijn er in het zuidwesten en westen wat opklaringen, elders overheerst de bewolking en vooral in het noorden en noordoosten valt regen of motregen. Vannacht regent het vooral in het noorden en noordoosten.",
-    "temperatuur": "Het blijft opvallend zacht, met 9 graden in het oosten en noordoosten en 11 graden in Zeeland.",
+    "bericht": "Vooral eerst regent het van tijd tot tijd. Later wordt het vanuit het westen droog en komt in het zuidwesten de zon er mogelijk nog af en toe door. Vanavond opnieuw af en toe regen.",
+    "vandaag": "Vanavond opnieuw af en toe regen. Vanochtend is het bewolkt en valt af en toe regen, vooral in de noordelijke helft van het land.",
+    "temperatuur": "De temperaturen komen niet lager dan 9 en 11 graden uit, waarmee het een erg zachte nacht is.",
     "zwolle": {
-     "zin": "Voor Zwolle zelf: lichte motregen, 4 tot 10 graden, 86% kans op neerslag, wind uit het zuidwesten, kracht 5.",
-     "max": 10,
-     "min": 4,
-     "regenkans": 86,
-     "omschrijving": "lichte motregen"
+     "zin": "Voor Zwolle zelf: lichte regen, 9 tot 11 graden, 100% kans op neerslag, wind uit het westen, kracht 5.",
+     "max": 11,
+     "min": 9,
+     "regenkans": 100,
+     "omschrijving": "lichte regen"
     },
-    "vooruit": "Veel bewolking en (zeer) zacht. Vrijdag vrijwel overal droog, vooral zaterdag later op de dag regen. Vanaf zondag af en toe zon, maar soms ook regen of enkele buien.",
-    "omslag": "Vanaf vrijdag droog: de regenkans zakt van 100% naar 10%.",
-    "min": "6",
-    "max": "10",
-    "regenkans": 80,
+    "vooruit": "Tijdens de kerstdagen bewolkt, zacht en overdag overwegend droog. Vanaf zondag af en toe zon, maar soms ook regen of enkele buien. Woensdag overgang naar minder zacht weer.",
+    "omslag": "Vanaf morgen droog: de regenkans zakt van 100% naar 30%.",
+    "min": "10",
+    "max": "12",
+    "regenkans": 100,
     "zonkans": 0,
     "omschrijving": "Zwaar bewolkt en regen",
     "morgen": {
-     "omschrijving": "Zwaar bewolkt en regen",
-     "min": "10",
-     "max": "12",
-     "regenkans": 100
+     "omschrijving": "Zwaar bewolkt",
+     "min": "11",
+     "max": "13",
+     "regenkans": 30
     }
    }
   }
  ],
  "status": {
-  "ronde": "Avondbriefing",
-  "opgehaald": "18:00",
-  "blokken": 8,
-  "berichten": 30,
+  "ronde": "Ochtendbriefing",
+  "opgehaald": "07:00",
+  "blokken": 7,
+  "berichten": 29,
   "problemen": []
  }
 }
