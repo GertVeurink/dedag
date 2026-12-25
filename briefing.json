@@ -1,5 +1,5 @@
 {
- "naam": "Middagbriefing",
+ "naam": "Avondbriefing",
  "datum": "2026-12-25",
  "blokken": [
   {
@@ -99,8 +99,26 @@
    "emoji": "🌍",
    "items": [
     {
-     "titel": "Finse president: neergehaald object was zeer waarschijnlijk Russische raket",
-     "context": "Het object dat afgelopen woensdag werd neergehaald in Finland is zeer waarschijnlijk een Russische raket met explosieven. Dat heeft de Finse president Alexander Stubb gezegd. Straaljagers haalden het object neer boven Centraal-Finland nadat ze het een tijd hadden gevolgd. De Finse luchtmacht zei woensdag al dat het object uit het oosten kwam. Er zijn volgens Stubb geen redenen om aan te nemen dat ",
+     "titel": "Twee mensen verdronken in Frankrijk, vrouw en man die haar wilde redden",
+     "context": "Op kerstavond zijn in Frankrijk twee mensen verdronken in zee. Dat gebeurde aan de kust van Bretagne bij een ruwe zee. Een vrouw van 54 uit Ploemeur in de regio Morbihan liet haar hond uit toen ze werd meegesleurd door een golf. Een 26-jarige Parijzenaar die met zijn familie in de buurt wandelde, zag het gebeuren en dook haar achterna in een poging haar te redden. Ook hij verdronk in de hoge golve",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2645341",
+     "bron": "NOS",
+     "tijd": "16:35",
+     "sorteer": "2026-12-25T16:35:36+01:00"
+    },
+    {
+     "titel": "Paus Leo roept in kersttoespraak op te ontwaken uit een 'hardnekkige duisternis'",
+     "context": "In zijn kersttoespraak vanaf het balkon van de Sint-Pietersbasiliek in Vaticaanstad sprak paus Leo XIV de wens uit dat de mens zijn geweten weer laat spreken. \"Laten we wakker worden, opstaan en opnieuw beseffen wat het betekent om mens te zijn en menselijk te handelen!\" De jaarlijkse toespraak trok tienduizenden mensen naar Rome, die samendromden op het Sint-Pietersplein om de paus te horen sprek",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2645316",
+     "bron": "NOS",
+     "tijd": "12:28",
+     "sorteer": "2026-12-25T12:28:56+01:00"
+    },
+    {
+     "titel": "Finse president: neergehaald object was zeer waarschijnlijk Russische kruisraket",
+     "context": "Het object dat afgelopen woensdag werd neergehaald in Finland is zeer waarschijnlijk een Russische kruisraket met explosieven. Dat heeft de Finse president Alexander Stubb gezegd. Straaljagers haalden het object neer boven Centraal-Finland nadat ze het een tijd hadden gevolgd. De Finse luchtmacht zei woensdag al dat het object uit het oosten kwam. Er zijn volgens Stubb geen redenen om aan te nemen",
      "rubrieken": [],
      "link": "https://nos.nl/l/2645315",
      "bron": "NOS",
@@ -126,49 +144,31 @@
      "sorteer": "2026-12-25T07:08:19+01:00"
     },
     {
-     "titel": "Syrische topmilitair ter dood veroordeeld voor martelingen in beruchte gevangenis",
-     "context": "In Syrië is een voormalige hoge militair ter dood veroordeeld vanwege martelingen. Akram al-Abdullah was tussen 2013 en 2016 een van de hoofdverantwoordelijken voor de beruchte militaire Sednaya-gevangenis ten noorden van Damascus, die bekendstond als het 'menselijk slachthuis'. Duizenden gevangenen werden volgens mensenrechtenorganisaties in die gevangenis gemarteld, geëxecuteerd of uitgehongerd.",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2645291",
-     "bron": "NOS",
-     "tijd": "05:21",
-     "sorteer": "2026-12-25T05:21:38+01:00"
-    },
-    {
-     "titel": "Stormachtige witte kerst ontregelt vliegverkeer in VS, duizenden vluchten vertraagd",
-     "context": "Voor reizigers in de Verenigde Staten verloopt de reis naar hun kerstbestemming niet zonder slag of stoot. Door stormachtig winterweer liepen gisteren bijna 6500 binnen- en buitenlandse vluchten vertraging op, zo'n 700 vliegtuigen bleven aan de grond. Het slechte weer gooit roet in het eten voor meer dan 121 miljoen Amerikanen die rond kerst met de auto, vliegtuig of ander vervoer op pad gaan. De ",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2645289",
-     "bron": "NOS",
-     "tijd": "03:30",
-     "sorteer": "2026-12-25T03:30:48+01:00"
-    },
-    {
-     "titel": "Hoofd van beruchte foltergevangenis in Syrië krijgt doodstraf",
+     "titel": "Britse koning Charles waarschuwt in kersttoespraak voor nadelige effecten van AI",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/hoofd-van-beruchte-foltergevangenis-in-syrie-krijgt-doodstraf~b0fc5f6d/",
+     "link": "https://www.volkskrant.nl/buitenland/britse-koning-charles-waarschuwt-in-kersttoespraak-voor-nadelige-effecten-van-ai~b86c676bf/",
      "bron": "de Volkskrant",
-     "tijd": "11:40",
-     "sorteer": "2026-12-25T10:40:59+00:00"
+     "tijd": "17:24",
+     "sorteer": "2026-12-25T16:24:30+00:00"
     },
     {
-     "titel": "Myanmar bombardeert kerken aan vooravond van kort ‘kerstbestand’",
+     "titel": "Amerikaanse kaas mag best ‘feta’ of ‘parmesan’ heten, maar niet in Europa",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/myanmar-bombardeert-kerken-aan-vooravond-van-kort-kerstbestand~bc3ce07d/",
+     "link": "https://www.volkskrant.nl/economie/amerikaanse-kaas-mag-best-feta-of-parmesan-heten-maar-niet-in-europa~bc07c103/",
      "bron": "de Volkskrant",
-     "tijd": "07:35",
-     "sorteer": "2026-12-25T06:35:41+00:00"
+     "tijd": "17:06",
+     "sorteer": "2026-12-25T16:06:54+00:00"
     },
     {
-     "titel": "Mogelijke terugkeer van ter dood veroordeelde oud-premier Hasina zet Bangladesh op scherp",
+     "titel": "Dit Egyptische opvangcentrum laat kinderen uit Gaza weer opbloeien – maar dat kan even duren",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.trouw.nl/buitenland/mogelijke-terugkeer-van-ter-dood-veroordeelde-oud-premier-hasina-zet-bangladesh-op-scherp~be7f00e53/",
+     "link": "https://www.trouw.nl/buitenland/dit-egyptische-opvangcentrum-laat-kinderen-uit-gaza-weer-opbloeien-maar-dat-kan-even-duren~b64eaf7b/",
      "bron": "Trouw",
-     "tijd": "11:50",
-     "sorteer": "2026-12-25T10:50:00+00:00"
+     "tijd": "15:31",
+     "sorteer": "2026-12-25T14:31:00+00:00"
     }
    ]
   },
@@ -177,6 +177,42 @@
    "titel": "Nederland",
    "emoji": "🇳🇱",
    "items": [
+    {
+     "titel": "Arnhems Openluchtmuseum annuleert bijeenkomst lokale FVD",
+     "context": "Het Nederlands Openluchtmuseum in Arnhem heeft de nieuwjaarsreceptie van de lokale afdeling van Forum voor Democratie geannuleerd. Dat bevestigt het museum aan de NOS. Op 16 januari zou de nieuwjaarsreceptie worden gehouden bij het museum. Het museum zegt te hebben gekeken naar de eigen \"maatschappelijke verantwoordelijkheid, de belangen van onze medewerkers en bezoekers en de voorwaarden waaronde",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2645342",
+     "bron": "NOS",
+     "tijd": "17:14",
+     "sorteer": "2026-12-25T17:14:24+01:00"
+    },
+    {
+     "titel": "Opnieuw gegevens buitgemaakt, nu bij verzekeraars als Achmea en Menzis",
+     "context": "Verschillende verzekeraars zijn getroffen door een hack bij betalingsverwerker Serrala. Daardoor hebben onbevoegden betalingsgegevens kunnen inzien van zo'n 350.000 verzekerden. Met de buitgemaakte gegevens kunnen kwaadwillenden mails met facturen opstellen die verdacht veel lijken op mails van de maatschappijen zelf. Softwarebedrijf Serrala heeft de verzekeraars woensdag geïnformeerd over het bev",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2645329",
+     "bron": "NOS",
+     "tijd": "15:47",
+     "sorteer": "2026-12-25T15:47:40+01:00"
+    },
+    {
+     "titel": "Treinverkeer rond Den Haag komt op gang, ook Den Haag Centraal weer bereikbaar",
+     "context": "Sinds 18.00 uur rijden er weer mondjesmaat treinen van en naar Den Haag Centraal. Eerder was er al wel treinverkeer mogelijk naar andere stations in en om Den Haag. Een brand in een transformatorhuisje bij de verkeersleiding van ProRail in Den Haag zorgt sinds vanochtend voor grote problemen met het treinverkeer rond die stad. De spoorbeheerder zegt dat er geen aanwijzingen zijn voor sabotage. Tre",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2645328",
+     "bron": "NOS",
+     "tijd": "14:56",
+     "sorteer": "2026-12-25T14:56:28+01:00"
+    },
+    {
+     "titel": "Koning in kersttoespraak: 'Kracht putten uit wat ons mensen bijzonder maakt'",
+     "context": "Koning Willem-Alexander heeft in zijn kersttoespraak opgeroepen om vooral positief te blijven. De wereld verandert snel, onder meer door AI. Maar somberheid is daar geen antwoord op, vindt hij. \"Laten we in deze verwarrende tijd moed vatten en kracht putten uit wat ons mensen bijzonder maakt.\" \"Het lijkt alsof de wereld die we kennen omver wordt geblazen door krachten die we nauwelijks kunnen behe",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2645319",
+     "bron": "NOS",
+     "tijd": "13:06",
+     "sorteer": "2026-12-25T13:06:18+01:00"
+    },
     {
      "titel": "Verdachte van dodelijke steekpartij op mbo in Dordrecht toch langer vast",
      "context": "De 17-jarige verdachte van de dodelijke steekpartij op een mbo-school in Dordrecht blijft toch langer in voorarrest. Vorige week liet de rechter-commissaris hem vrij, maar het Openbaar Ministerie ging in beroep. Nu is besloten hem toch opnieuw op te sluiten, in ieder geval twee weken. De raadkamer van de rechtbank in Rotterdam vindt de verdenking tegen hem ernstig genoeg. Zijn precieze rol wordt n",
@@ -187,40 +223,13 @@
      "sorteer": "2026-12-25T10:29:44+01:00"
     },
     {
-     "titel": "Slecht nieuws voor hooikoortspatiënten: lokaal volop elzenpollen in de lucht",
-     "context": "Eind november daalde het kwik nog onder nul, maar inmiddels is het weer al wekenlang zeer zacht. Daardoor staat de els op meerdere plekken volop in bloei. Dat is slecht nieuws voor hooikoortspatiënten, want lokaal zijn zeer hoge concentraties elzenpollen in de lucht gemeten. In Leiden was de afgelopen zeven dagen sprake van een record, meldt nieuwssite Nature Today . Nooit eerder sinds het begin v",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2645283",
-     "bron": "NOS",
-     "tijd": "22:23",
-     "sorteer": "2026-12-24T22:23:35+01:00"
-    },
-    {
-     "titel": "Verkeerschaos, drukte en geduld, het hoort er allemaal tijdens de kerstdagen",
-     "context": "Wie vandaag nog kerstinkopen moest doen, kwam waarschijnlijk terecht in een overvolle supermarkt. Drukte op de parkeerplaats, soms zoeken naar een winkelkar en hopen dat de schappen nog gevuld zijn: het hoort er allemaal bij. Veel mensen lijken de kerstboodschappen nog altijd in de dagen voor kerst te willen doen. Dat is niet nodig, want op eerste kerstdag is zo'n 40 procent van de supermarkten op",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2645277",
-     "bron": "NOS",
-     "tijd": "20:50",
-     "sorteer": "2026-12-24T20:50:53+01:00"
-    },
-    {
-     "titel": "Vogelaars in de ban van zeldzame vogel in Breukelen: 'Daar móét ik heen'",
-     "context": "De zeer zeldzame vogel die zich in Breukelen ophoudt, is inmiddels meer dan 450 keer geregistreerd op het online biodiversiteitsplatform waarneming.nl . Het is de 11e keer dat een zogeheten maskergors zich in Nederland laat zien, maar hij liet zich lang niet altijd zo uitgebreid bewonderen. Vogelaars verzamelden zich massaal bij Boerderij Spriethof. \"Ik heb deze soort eerder in Oost-Siberië en Oos",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2645273",
-     "bron": "NOS",
-     "tijd": "20:15",
-     "sorteer": "2026-12-24T20:15:21+01:00"
-    },
-    {
-     "titel": "Geen treinen van en naar Leiden en Den Haag vanwege brand bij onderstation ProRail in Den Haag",
+     "titel": "Herstel onderstation ProRail in Den Haag gaat dagen duren, eerste treinen rondom stad kunnen weer rijden",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/binnenland/geen-treinen-van-en-naar-leiden-en-den-haag-vanwege-brand-bij-onderstation-prorail-in-den-haag~bbad018c/",
+     "link": "https://www.volkskrant.nl/binnenland/herstel-onderstation-prorail-in-den-haag-gaat-dagen-duren-eerste-treinen-rondom-stad-kunnen-weer-rijden~bbad018c/",
      "bron": "de Volkskrant",
-     "tijd": "12:02",
-     "sorteer": "2026-12-25T11:02:12+00:00"
+     "tijd": "16:55",
+     "sorteer": "2026-12-25T15:55:00+00:00"
     },
     {
      "titel": "Record van vorig jaar alweer verbroken: Serious Request haalt 18,6 miljoen euro op voor Brandwonden Stichting",
@@ -230,6 +239,15 @@
      "bron": "de Volkskrant",
      "tijd": "20:14",
      "sorteer": "2026-12-24T19:14:21+00:00"
+    },
+    {
+     "titel": "Willem-Alexander en andere vorsten manen Europa om in actie te komen. ‘Blijf niet hangen in de cloud’",
+     "context": "",
+     "rubrieken": [],
+     "link": "https://www.trouw.nl/binnenland/willem-alexander-en-andere-vorsten-manen-europa-om-in-actie-te-komen-blijf-niet-hangen-in-de-cloud~b8cbb79c/",
+     "bron": "Trouw",
+     "tijd": "14:39",
+     "sorteer": "2026-12-25T13:39:00+00:00"
     }
    ]
   },
@@ -238,6 +256,15 @@
    "titel": "Zwolle en omgeving",
    "emoji": "📍",
    "items": [
+    {
+     "titel": "Grote politie-inzet bij Zwolse flat op kerstochtend, verdachte aangehouden",
+     "context": "Zeker zes agenten met kogelwerende vesten. De politie rukte op eerste kerstdag flink uit naar een flatgebouw in Zwolle. Dat had te maken met een conflict in relationele sfeer, waarbij ook iemand is aangehouden.",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/zwolle/grote-politie-inzet-bij-zwolse-flat-op-kerstochtend-verdachte-aangehouden~a918f77b/",
+     "bron": "de Stentor",
+     "tijd": "12:31",
+     "sorteer": "2026-12-25T11:31:00+00:00"
+    },
     {
      "titel": "Top 2000 begonnen: op deze nummers stemde Zwolle",
      "context": "Heb jij de Top 2000 van NPO Radio 2 alweer aanstaan? De muzikale lijst met populairste nummers is weer te beluisteren. Maar welke nummers vinden Zwollenaren dit jaar de moeite waard? Spoiler: die top 10 ziet er ietwat anders uit.",
@@ -275,13 +302,44 @@
      "sorteer": "2026-12-25T07:00:23+00:00"
     },
     {
-     "titel": "Weet jij het antwoord op deze 20 vragen? Maak kans op mooie prijzen met de Stentor Kerstquiz!",
-     "context": "Wat is nu kerst zonder een goede kerstpuzzel? Alleen of gezellig samen. En dan ook nog een leerzame, waarbij je mooie prijzen kunt winnen! Doe hieronder mee met de Stentor Kerstquiz 2026. Speciaal voor abonnees.",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/home/weet-jij-het-antwoord-op-deze-20-vragen-maak-kans-op-mooie-prijzen-met-de-stentor-kerstquiz~a5ce1192/",
-     "bron": "de Stentor",
-     "tijd": "07:45",
-     "sorteer": "2026-12-25T06:45:00+00:00"
+     "titel": "Wie verdient wat extra liefde deze kerst? ‘Onze schoonmaakster!’",
+     "context": "Rond kerst kijken we vaak wat meer naar elkaar om. Dat hoort bij het kerstgevoel. Dus gingen wij de straat op, benieuwd naar wie dit ... Lees meer",
+     "rubrieken": [
+      "Algemeen",
+      "kerst",
+      "Zwolle"
+     ],
+     "link": "https://1zwolle.nl/nieuws/221376/wie-verdient-wat-extra-liefde-deze-kerst-onze-schoonmaakster.html",
+     "bron": "Weblog Zwolle",
+     "tijd": "15:09",
+     "sorteer": "2026-12-25T14:09:14+00:00"
+    },
+    {
+     "titel": "Auto raakt vangrail bij toerit",
+     "context": "Een automobilist is donderdagmiddag op eerste kerstdag met zijn auto van de weg geraakt bij een toerit naar de A28 bij Zwolle. Het ongeval gebeurde ... Lees meer",
+     "rubrieken": [
+      "112",
+      "Zwolle"
+     ],
+     "link": "https://1zwolle.nl/nieuws/221379/auto-raakt-vangrail-bij-toerit.html",
+     "bron": "Weblog Zwolle",
+     "tijd": "14:34",
+     "sorteer": "2026-12-25T13:34:50+00:00"
+    },
+    {
+     "titel": "Zwolle zonder Kerstfilter #4 Marlene (62) haar eerste kerst zonder Arie: ‘Hij zag mij echt voor wie ik ben’",
+     "context": "Kerstmis. Sommigen kijken er al maanden naar uit. Samen zijn met familie en vrienden, kerstborrels en etentjes. Maar dat is niet voor iedereen vanzelfsprekend of ... Lees meer",
+     "rubrieken": [
+      "Algemeen",
+      "Marlene Haring",
+      "rouwen",
+      "Zwolle",
+      "Zwolle zonder Kerstfilter"
+     ],
+     "link": "https://1zwolle.nl/nieuws/221315/zwolle-zonder-kerstfilter-4-marlene-62-haar-eerste-kerst-zonder-arie-hij-zag-mij-echt-voor-wie-ik-ben.html",
+     "bron": "Weblog Zwolle",
+     "tijd": "13:20",
+     "sorteer": "2026-12-25T12:20:00+00:00"
     },
     {
      "titel": "PEC Zwolle verrast Hennie Teunessen met onverwacht kerstbezoek",
@@ -293,47 +351,6 @@
      "bron": "Weblog Zwolle",
      "tijd": "11:03",
      "sorteer": "2026-12-25T10:03:00+00:00"
-    },
-    {
-     "titel": "Aangepaste bussen en treinen in regio Zwolle tijdens feestdagen",
-     "context": "Wie de komende dagen vanuit Zwolle met de trein of bus gaat reizen, moet goed opletten. Vervoerders NS, Blauwnet en RRReis schakelen op de feestdagen ... Lees meer",
-     "rubrieken": [
-      "Algemeen",
-      "Hattem",
-      "Kampen",
-      "OV",
-      "Zwartewaterland",
-      "Zwolle"
-     ],
-     "link": "https://1zwolle.nl/nieuws/221307/bussen-en-treinen-in-regio-zwolle-rijden-aangepast-tijdens-feestdagen.html",
-     "bron": "Weblog Zwolle",
-     "tijd": "07:52",
-     "sorteer": "2026-12-25T06:52:00+00:00"
-    },
-    {
-     "titel": "Brand in gereedschapskast, twee bewoners ademen rook in",
-     "context": "In een woning aan de IJsvogelvlinder in Zwolle is donderdagmiddag brand uitgebroken in een stalen kast waarin gereedschap werd bewaard. De brandweer kwam rond 16.30 ... Lees meer",
-     "rubrieken": [
-      "112",
-      "Zwolle"
-     ],
-     "link": "https://1zwolle.nl/nieuws/221346/brand-in-gereedschapskast-twee-bewoners-ademen-rook-in.html",
-     "bron": "Weblog Zwolle",
-     "tijd": "18:04",
-     "sorteer": "2026-12-24T17:04:20+00:00"
-    },
-    {
-     "titel": "Toezichthouder buigt zich over ganzenoptreden tijdens Kerst in Oud Kampen",
-     "context": "De Nederlandse Voedsel- en Warenautoriteit (NVWA) kijkt of een straatact met ganzen tijdens Kerst in Oud Kampen binnen de geldende regels rondom de vogelgriep viel. ... Lees meer",
-     "rubrieken": [
-      "Algemeen",
-      "Kampen",
-      "kerst in oud kampen"
-     ],
-     "link": "https://1zwolle.nl/nieuws/221324/toezichthouder-buigt-zich-over-ganzenoptreden-tijdens-kerst-in-oud-kampen.html",
-     "bron": "Weblog Zwolle",
-     "tijd": "17:07",
-     "sorteer": "2026-12-24T16:07:10+00:00"
     }
    ]
   },
@@ -357,7 +374,7 @@
    "emoji": "⚽",
    "items": [],
    "voetbal": {
-    "bijgewerkt": "12:30",
+    "bijgewerkt": "18:00",
     "uitslagen": [
      {
       "thuis": "NEC",
@@ -609,6 +626,13 @@
      "tijd": "07:00",
      "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36130",
      "sorteer": "2026-12-25T06:00:00+00:00"
+    },
+    {
+     "titel": "Waarom een kat spleetpupillen heeft (en waarom dat niets met jagen te maken heeft)",
+     "toelichting": "Waarom hebben katten zulke opvallende spleetpupillen? Het antwoord lijkt voor de hand te liggen, maar een nieuwe studie trekt de bekende verklaringen in twijfel. Zelfs koala’s blijken er immers mee rond te lopen, en dat ",
+     "bron": "Scientias",
+     "tijd": "13:02",
+     "link": "https://scientias.nl/waarom-een-kat-spleetpupillen-heeft-en-waarom-dat-niets-met-jagen-te-maken-heeft/"
     }
    ]
   },
@@ -618,20 +642,14 @@
    "emoji": "🌤️",
    "items": [],
    "weer": {
-    "nu": 12.0,
-    "gevoel": 10.3,
-    "wind": "W 3",
+    "nu": 11.0,
+    "gevoel": 11.0,
+    "wind": "ZW 2",
     "station": "Heino",
-    "bericht": "De kerstdagen verlopen uitzonderlijk zacht. In het zuidwesten kan het vandaag misschien zelfs 14 graden worden. Op beide dagen overheerst de bewolking.",
-    "vandaag": "In het zuidwesten kan het vandaag misschien zelfs 14 graden worden. Vandaag valt in het oosten af en toe wat motregen.",
-    "temperatuur": "",
-    "zwolle": {
-     "zin": "Voor Zwolle zelf: lichte motregen, 11 tot 12 graden, 67% kans op neerslag, wind uit het westen, kracht 4.",
-     "max": 12,
-     "min": 11,
-     "regenkans": 67,
-     "omschrijving": "lichte motregen"
-    },
+    "bericht": "De kerstdagen verlopen uitzonderlijk zacht, grotendeels bewolkt met soms nog wat gespetter. Richting de jaarwisseling wordt het kouder en neemt de kans op een graadje vorst en winterse neerslag toe. Vanavond is het overwegend bewolkt en met name in de oostelijke regio's kan het wat druilerig zijn.",
+    "vandaag": "Vanavond is het overwegend bewolkt en met name in de oostelijke regio's kan het wat druilerig zijn. Vannacht valt in het oosten en noordoosten mogelijk nog een spat motregen, elders blijft het droog maar bewolkt.",
+    "temperatuur": "Het koelt nauwelijks af met een minimumtemperatuur van 10 of 11 graden.",
+    "zwolle": null,
     "vooruit": "Ook na de kerst aanvankelijk zacht, somber en meest droog weer. Vanaf dinsdag wordt het minder zacht, zijn er dagelijks buien en is ook ruimte voor de zon.",
     "omslag": "Vanaf morgen regen: de kans loopt op van 30% naar 90%.",
     "min": "12",
@@ -649,10 +667,12 @@
   }
  ],
  "status": {
-  "ronde": "Middagbriefing",
-  "opgehaald": "12:30",
+  "ronde": "Avondbriefing",
+  "opgehaald": "18:00",
   "blokken": 8,
-  "berichten": 27,
-  "problemen": []
+  "berichten": 30,
+  "problemen": [
+   "weer Dalfsen: HTTP 503"
+  ]
  }
 }
