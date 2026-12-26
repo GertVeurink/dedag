@@ -1,6 +1,6 @@
 {
- "naam": "Avondbriefing",
- "datum": "2026-12-25",
+ "naam": "Ochtendbriefing",
+ "datum": "2026-12-26",
  "blokken": [
   {
    "id": "duiding",
@@ -9,89 +9,82 @@
    "items": [],
    "duiding": [
     {
-     "titel": "Winterstorm ontregelt Amerikaanse kerstreizen",
-     "tekst": "In het noordoosten van de VS zorgt een winterstorm voor problemen rond kerst. De NOS meldt gisteren bijna 6500 vertraagde vluchten en zo'n 700 toestellen aan de grond. De Volkskrant spreekt van bijna 700 geschrapte vluchten op kerstavond. Meer dan 121 miljoen Amerikanen gaan deze dagen op reis.",
+     "titel": "Kerstbestand voorbij, raketten op Kyiv",
+     "tekst": "Het eerste kerstbestand sinds de Russische invasie liep gisteravond om 22.01 uur af. Ook tijdens het bestand vielen aan beide kanten doden en gewonden. Kort na afloop werd Kyiv weer met raketten aangevallen. Woensdag schoten Finse straaljagers een Russische kruisraket neer; experts sluiten opzet niet uit.",
      "verwijzingen": [
       {
-       "titel": "Stormachtige witte kerst ontregelt vliegverkeer in VS, duizenden vluchten vertraagd",
-       "link": "https://nos.nl/l/2645289",
+       "titel": "Rusland valt Kyiv aan met raketten kort na aflopen kerstbestand",
+       "link": "https://nos.nl/l/2645367",
        "bron": "NOS",
-       "tijd": "03:30"
+       "tijd": "04:37"
       },
       {
-       "titel": "Winterstorm raast over noordoosten VS: bijna 700 vluchten geschrapt op kerstavond",
-       "link": "https://www.volkskrant.nl/buitenland/winterstorm-raast-over-noordoosten-vs-bijna-700-vluchten-geschrapt-op-kerstavond~bd031c59/",
-       "bron": "de Volkskrant",
-       "tijd": "03:25"
+       "titel": "Te vroeg voor conclusies over Russische raket in Fins luchtruim, 'opzet niet uitsluiten'",
+       "link": "https://nos.nl/l/2645363",
+       "bron": "NOS",
+       "tijd": "22:57"
+      },
+      {
+       "titel": "Fragiel kerstbestand Oekraïne loopt af, doden en gewonden aan beide kanten",
+       "link": "https://nos.nl/l/2645362",
+       "bron": "NOS",
+       "tijd": "21:38"
       }
      ],
      "geschreven": "07:00"
     },
     {
-     "titel": "Overheden waarschuwen voor mogelijke verstoring",
-     "tekst": "Twee landen bereiden burgers en bedrijven voor op verstoring. Canada raadde aan voor minstens 72 uur contant geld in huis te hebben, voor als online betalen uitvalt; nu raken geldautomaten leeg. In België waarschuwde de militaire inlichtingendienst defensiebedrijven voor sabotage op kerstavond.",
+     "titel": "Geweld achter de voordeur met kerst",
+     "tekst": "Op eerste kerstdag ging de politie met zeker zes agenten in kogelwerende vesten naar een Zwolse flat, voor een conflict in relationele sfeer. In Den Haag raakten vier mensen gewond bij een steekpartij in een woning. In Lelystad overleed een man van 40 na een steekincident op straat; een man van 30 is opgepakt.",
      "verwijzingen": [
       {
-       "titel": "Canadese geldautomaten raken leeg na oproep om contant geld in huis te halen",
-       "link": "https://nos.nl/l/2645286",
+       "titel": "Vier gewonden bij steekpartij in Den Haag, één verdachte opgepakt",
+       "link": "https://nos.nl/l/2645366",
        "bron": "NOS",
-       "tijd": "23:15"
+       "tijd": "03:33"
       },
       {
-       "titel": "Belgische inlichtingendiensten waarschuwen voor mogelijke sabotage bij defensiebedrijven",
-       "link": "https://nos.nl/l/2645285",
+       "titel": "Man (40) overleden na steekincident Lelystad",
+       "link": "https://nos.nl/l/2645359",
        "bron": "NOS",
-       "tijd": "22:54"
+       "tijd": "20:47"
+      },
+      {
+       "titel": "Grote politie-inzet bij Zwolse flat op kerstochtend, verdachte aangehouden",
+       "link": "https://www.destentor.nl/zwolle/grote-politie-inzet-bij-zwolse-flat-op-kerstochtend-verdachte-aangehouden~a918f77b/",
+       "bron": "de Stentor",
+       "tijd": "12:31"
       }
      ],
      "geschreven": "07:00"
     },
     {
-     "titel": "Amerikaanse maatregelen raken Europa",
-     "tekst": "Twee Amerikaanse maatregelen raken Europa. Een nieuwe landbouwwet maakt het voor Amerikaanse boeren makkelijker om in het buitenland kaas te verkopen onder namen als feta en gorgonzola, tot woede van Europese kaasmakers. Het Internationaal Strafhof in Den Haag zoekt intussen een nieuwe bank na Amerikaanse sancties.",
+     "titel": "Kerst langs de A28",
+     "tekst": "Op een parkeerplaats langs de A28 bij Zwolle viert vrachtwagenchauffeur Avtar Singh kerst, 6000 kilometer van huis, tot iemand hem kerstpakketjes brengt. Bij de McDonald's aan dezelfde weg zitten mensen die elk een eigen kerstverhaal hebben. En in Zwolle viert Marlene (62) haar eerste kerst zonder Arie.",
      "verwijzingen": [
       {
-       "titel": "Europese kaasmakers woest over 'Amerikaanse feta en gorgonzola'",
-       "link": "https://nos.nl/l/2645288",
-       "bron": "NOS",
-       "tijd": "01:39"
+       "titel": "Avtar zit met kerst 6000 kilometer van huis in zijn cabine, dan tikt José op zijn raam",
+       "link": "https://www.destentor.nl/steenwijkerland/avtar-zit-met-kerst-6000-kilometer-van-huis-in-zijn-cabine-dan-tikt-jose-op-zijn-raam~a37706ac/",
+       "bron": "de Stentor",
+       "tijd": "21:01"
       },
       {
-       "titel": "Internationaal Strafhof zoekt nieuwe bank na Amerikaanse sancties: wat zijn de opties?",
-       "link": "https://www.trouw.nl/binnenland/internationaal-strafhof-zoekt-nieuwe-bank-na-amerikaanse-sancties-wat-zijn-de-opties~b7007e58/",
-       "bron": "Trouw",
-       "tijd": "19:45"
-      }
-     ],
-     "geschreven": "07:00"
-    },
-    {
-     "titel": "Woningbranden in Zwolle en Assen",
-     "tekst": "Donderdag waren er in Zwolle twee woningbranden. Bij een brand in een bovenwoning in de binnenstad kwam een kat om. Aan de IJsvogelvlinder ademden twee bewoners rook in na brand in een gereedschapskast. Vannacht was er in Assen een grote brand in een bovenwoning; vier woningen zijn voorlopig onbewoonbaar.",
-     "verwijzingen": [
-      {
-       "titel": "Vier woningen voorlopig onbewoonbaar na grote brand in Assen",
-       "link": "https://nos.nl/l/2645290",
-       "bron": "NOS",
-       "tijd": "04:07"
+       "titel": "Harm en Ramona eten met kerst bij de McDonald’s, waar achter elk tafeltje een ander verhaal schuilt",
+       "link": "https://www.destentor.nl/zwolle/harm-en-ramona-eten-met-kerst-bij-de-mcdonalds-waar-achter-elk-tafeltje-een-ander-verhaal-schuilt~a1be11cef/",
+       "bron": "de Stentor",
+       "tijd": "19:00"
       },
       {
-       "titel": "Brand in gereedschapskast, twee bewoners ademen rook in",
-       "link": "https://1zwolle.nl/nieuws/221346/brand-in-gereedschapskast-twee-bewoners-ademen-rook-in.html",
+       "titel": "Zwolle zonder Kerstfilter #4 Marlene (62) haar eerste kerst zonder Arie: ‘Hij zag mij echt voor wie ik ben’",
+       "link": "https://1zwolle.nl/nieuws/221315/zwolle-zonder-kerstfilter-4-marlene-62-haar-eerste-kerst-zonder-arie-hij-zag-mij-echt-voor-wie-ik-ben.html",
        "bron": "Weblog Zwolle",
-       "tijd": "18:04"
-      },
-      {
-       "titel": "Kat overleden na woningbrand boven winkel in binnenstad",
-       "link": "https://1zwolle.nl/nieuws/221283/kat-overleden-na-woningbrand-boven-winkel-in-binnenstad.html",
-       "bron": "Weblog Zwolle",
-       "tijd": "11:13"
+       "tijd": "13:20"
       }
      ],
      "geschreven": "07:00"
     }
    ],
-   "aantal": 4
+   "aantal": 3
   },
   {
    "id": "internationaal",
@@ -99,76 +92,67 @@
    "emoji": "🌍",
    "items": [
     {
-     "titel": "Twee mensen verdronken in Frankrijk, vrouw en man die haar wilde redden",
-     "context": "Op kerstavond zijn in Frankrijk twee mensen verdronken in zee. Dat gebeurde aan de kust van Bretagne bij een ruwe zee. Een vrouw van 54 uit Ploemeur in de regio Morbihan liet haar hond uit toen ze werd meegesleurd door een golf. Een 26-jarige Parijzenaar die met zijn familie in de buurt wandelde, zag het gebeuren en dook haar achterna in een poging haar te redden. Ook hij verdronk in de hoge golve",
+     "titel": "Passagiers Nederlands cruisechip spotten Amerikaans oorlogsschip voor kust Cuba",
+     "context": "Opvarenden van een Nederlands cruiseschip hebben een Amerikaans marineschip gezien voor de kust van Cuba. Het gaat om de Volendam, een cruiseschip van de Holland-America Line. Op beelden die door persbureau Reuters zijn geverifieerd, is te zien dat het oorlogsschip op de dag voor kerst zo'n twaalf kilometer voor de kust van Playa Covarrubias in het oosten van Cuba lag. Volgens Reuters voer het Ame",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645341",
+     "link": "https://nos.nl/l/2645368",
      "bron": "NOS",
-     "tijd": "16:35",
-     "sorteer": "2026-12-25T16:35:36+01:00"
+     "tijd": "05:14",
+     "sorteer": "2026-12-26T05:14:51+01:00"
     },
     {
-     "titel": "Paus Leo roept in kersttoespraak op te ontwaken uit een 'hardnekkige duisternis'",
-     "context": "In zijn kersttoespraak vanaf het balkon van de Sint-Pietersbasiliek in Vaticaanstad sprak paus Leo XIV de wens uit dat de mens zijn geweten weer laat spreken. \"Laten we wakker worden, opstaan en opnieuw beseffen wat het betekent om mens te zijn en menselijk te handelen!\" De jaarlijkse toespraak trok tienduizenden mensen naar Rome, die samendromden op het Sint-Pietersplein om de paus te horen sprek",
+     "titel": "Rusland valt Kyiv aan met raketten kort na aflopen kerstbestand",
+     "context": "Enkele ogenblikken na het aflopen van het kerstbestand tussen Rusland en Oekraïne, is de Oekraïense hoofdstad Kyiv weer aangevallen met raketten. Dat meldt de burgemeester van de Oekraïense hoofdstad. Vitali Klitsjko adviseerde de inwoners om voorlopig in de schuilkelders te blijven. Of er bij de aanvallen slachtoffers zijn gevallen, is niet bekend. De wapenstilstand tussen beide landen liep giste",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645316",
+     "link": "https://nos.nl/l/2645367",
      "bron": "NOS",
-     "tijd": "12:28",
-     "sorteer": "2026-12-25T12:28:56+01:00"
+     "tijd": "04:37",
+     "sorteer": "2026-12-26T04:37:27+01:00"
     },
     {
-     "titel": "Finse president: neergehaald object was zeer waarschijnlijk Russische kruisraket",
-     "context": "Het object dat afgelopen woensdag werd neergehaald in Finland is zeer waarschijnlijk een Russische kruisraket met explosieven. Dat heeft de Finse president Alexander Stubb gezegd. Straaljagers haalden het object neer boven Centraal-Finland nadat ze het een tijd hadden gevolgd. De Finse luchtmacht zei woensdag al dat het object uit het oosten kwam. Er zijn volgens Stubb geen redenen om aan te nemen",
+     "titel": "Te vroeg voor conclusies over Russische raket in Fins luchtruim, 'opzet niet uitsluiten'",
+     "context": "Het is volgens experts te vroeg om conclusies te trekken over de aanwezigheid van een Russische kruisraket boven Centraal-Finland. De raket werd daar woensdag door straaljagers uit de lucht geschoten. Het zou kunnen dat de raket onbedoeld van koers is afgeweken, zeggen zij, maar het kan niet worden uitgesloten dat het een doelbewuste actie van Rusland was. Gewaarschuwd De Finse grenswacht ziet gee",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645315",
+     "link": "https://nos.nl/l/2645363",
      "bron": "NOS",
-     "tijd": "12:10",
-     "sorteer": "2026-12-25T12:10:25+01:00"
+     "tijd": "22:57",
+     "sorteer": "2026-12-25T22:57:25+01:00"
     },
     {
-     "titel": "Trump blijft vaag over aanval op Cuba: 'Gaan we de komende tijd bekijken'",
-     "context": "De Amerikaanse president Trump heeft gezegd dat zijn regering de komende weken de noodzaak van een militaire actie op Cuba onderzoekt. \"We weten het niet, maar de komende weken zullen we het uitzoeken\", zei Trump tegen NBC News. \"We weten niet of ze wapens maken of zoiets, maar we zullen het bekijken.\" De VS wil meer invloed krijgen in Cuba, dat niet ver van de kust van Florida ligt. De regering-T",
+     "titel": "Fragiel kerstbestand Oekraïne loopt af, doden en gewonden aan beide kanten",
+     "context": "Het eerste kerstbestand tussen Rusland en Oekraïne sinds het begin van de Russische invasie loopt vanavond om 22.01 uur af. Sinds woensdagavond geldt er een staakt-het-vuren. Grote aanvallen bleven uit. Toch werden er de afgelopen dagen ook schendingen van het bestand gemeld, waarbij aan beide kanten doden en gewonden vielen. Zo kwamen in de Oost-Oekraïense regio Donetsk op kerstavond twee mensen ",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645313",
+     "link": "https://nos.nl/l/2645362",
      "bron": "NOS",
-     "tijd": "11:48",
-     "sorteer": "2026-12-25T11:48:51+01:00"
+     "tijd": "21:38",
+     "sorteer": "2026-12-25T21:38:19+01:00"
     },
     {
-     "titel": "Op de bezette Westoever vieren Palestijnen kerst, ondanks geweld kolonisten",
-     "context": "Net als andere jaren vieren Palestijnen in het christelijke dorp Taybeh op de Westelijke Jordaanoever het kerstfeest met muziek, lichtjes en een mis. Maar dit keer moet de viering plaatsvinden in een zwaar beschadigde en zwartgeblakerde kerk, omdat kolonisten begin deze maand twee kerken en een klooster in brand staken . De Grieks-Katholieke Sint-Joriskerk in Taybeh was een van de doelwitten en is",
+     "titel": "Bericht over gratis zakken rijst leidt tot fatale verdrukking in Nigeria, 19 doden",
+     "context": "In Nigeria zijn zeker negentien mensen om het leven gekomen en twaalf anderen gewond geraakt door verdrukking. Op beelden is te zien hoe een grote menigte zich had verzameld langs een drukke weg in Calabar, een stad in het zuiden van Nigeria. Er was een bericht verspreid dat op die plek vandaag op eerste kerstdag gratis zakken rijst zouden worden uitgedeeld. Onder de doden zijn vijftien vrouwen, d",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645297",
+     "link": "https://nos.nl/l/2645356",
      "bron": "NOS",
-     "tijd": "07:08",
-     "sorteer": "2026-12-25T07:08:19+01:00"
+     "tijd": "20:15",
+     "sorteer": "2026-12-25T20:15:44+01:00"
     },
     {
-     "titel": "Britse koning Charles waarschuwt in kersttoespraak voor nadelige effecten van AI",
+     "titel": "Live: Opvarenden Nederlands cruiseschip zien Amerikaans marineschip bij Cuba",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/britse-koning-charles-waarschuwt-in-kersttoespraak-voor-nadelige-effecten-van-ai~b86c676bf/",
+     "link": "https://www.volkskrant.nl/buitenland/liveblog-politiek-vs-trump-amerika~be80fb9e/",
      "bron": "de Volkskrant",
-     "tijd": "17:24",
-     "sorteer": "2026-12-25T16:24:30+00:00"
+     "tijd": "05:25",
+     "sorteer": "2026-12-26T04:25:00+00:00"
     },
     {
-     "titel": "Amerikaanse kaas mag best ‘feta’ of ‘parmesan’ heten, maar niet in Europa",
+     "titel": "Tienduizenden Amerikanen zonder stroom na zware storm, nog meer slecht weer op komst",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/economie/amerikaanse-kaas-mag-best-feta-of-parmesan-heten-maar-niet-in-europa~bc07c103/",
+     "link": "https://www.volkskrant.nl/buitenland/tienduizenden-amerikanen-zonder-stroom-na-zware-storm-nog-meer-slecht-weer-op-komst~b5b61bb71/",
      "bron": "de Volkskrant",
-     "tijd": "17:06",
-     "sorteer": "2026-12-25T16:06:54+00:00"
-    },
-    {
-     "titel": "Dit Egyptische opvangcentrum laat kinderen uit Gaza weer opbloeien – maar dat kan even duren",
-     "context": "",
-     "rubrieken": [],
-     "link": "https://www.trouw.nl/buitenland/dit-egyptische-opvangcentrum-laat-kinderen-uit-gaza-weer-opbloeien-maar-dat-kan-even-duren~b64eaf7b/",
-     "bron": "Trouw",
-     "tijd": "15:31",
-     "sorteer": "2026-12-25T14:31:00+00:00"
+     "tijd": "04:53",
+     "sorteer": "2026-12-26T03:53:00+00:00"
     }
    ]
   },
@@ -177,6 +161,42 @@
    "titel": "Nederland",
    "emoji": "🇳🇱",
    "items": [
+    {
+     "titel": "Vier gewonden bij steekpartij in Den Haag, één verdachte opgepakt",
+     "context": "Bij een steekpartij in Den Haag zijn vier mensen gewond geraakt. Eén persoon is aangehouden. De politie zegt dat de verdachte een van de gewonden is. Het incident gebeurde gisteravond rond 20.00 uur aan de Dautzenbergstraat. Volgens Omroep West was de steekpartij in een woning. Wat eraan vooraf is gegaan, is onbekend. De regionale omroep meldt dat de man bloed had op zijn gezicht.",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2645366",
+     "bron": "NOS",
+     "tijd": "03:33",
+     "sorteer": "2026-12-26T03:33:38+01:00"
+    },
+    {
+     "titel": "Gijzeling in tbs-kliniek Nijmegen, twee arrestaties",
+     "context": "In de Nijmeegse tbs-instelling Pompekliniek zijn gisteren aan het einde van de avond vier medewerkers gegijzeld. Twee mensen zijn aangehouden, bevestigt de politie. De vier mensen die werden gegijzeld zijn in veiligheid gebracht. Er zijn geen gewonden. Rond 02.00 uur was de gijzeling in de tbs-instelling voorbij. Iets voor 23.00 uur gisteravond werden veel zwaarbewapende agenten naar de tbs-klinie",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2645364",
+     "bron": "NOS",
+     "tijd": "23:29",
+     "sorteer": "2026-12-25T23:29:45+01:00"
+    },
+    {
+     "titel": "40 jaar Wereldkerstcircus in Carré: 'Kinderen van toen komen nu met hun eigen kinderen'",
+     "context": "Het is voor sommige families al jarenlang traditie tijdens de kerstdagen: een bezoek aan het Wereldkerstcircus in Koninklijk Theater Carré in Amsterdam. Dit jaar vindt de veertigste editie plaats. Hiermee is het evenement het langstlopende kerstcircus van Nederland en de productie die het langst in het theater te zien is. Dat het circus nog springlevend is, bewijzen de bezoekersaantallen wel. In d",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2645360",
+     "bron": "NOS",
+     "tijd": "21:06",
+     "sorteer": "2026-12-25T21:06:11+01:00"
+    },
+    {
+     "titel": "Man (40) overleden na steekincident Lelystad",
+     "context": "In Lelystad is een man van 40 overleden na een steekincident. De man werd afgelopen nacht zwaargewond op straat aangetroffen. Hulpdiensten kwamen ter plaatse, maar konden niet voorkomen dat de man aan zijn verwondingen overleed. Een man van 30 is vandaag opgepakt vanwege mogelijke betrokkenheid bij de dood van het slachtoffer. De politie vraagt omwonenden om informatie uit bijvoorbeeld camerabeeld",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2645359",
+     "bron": "NOS",
+     "tijd": "20:47",
+     "sorteer": "2026-12-25T20:47:48+01:00"
+    },
     {
      "titel": "Arnhems Openluchtmuseum annuleert bijeenkomst lokale FVD",
      "context": "Het Nederlands Openluchtmuseum in Arnhem heeft de nieuwjaarsreceptie van de lokale afdeling van Forum voor Democratie geannuleerd. Dat bevestigt het museum aan de NOS. Op 16 januari zou de nieuwjaarsreceptie worden gehouden bij het museum. Het museum zegt te hebben gekeken naar de eigen \"maatschappelijke verantwoordelijkheid, de belangen van onze medewerkers en bezoekers en de voorwaarden waaronde",
@@ -187,58 +207,13 @@
      "sorteer": "2026-12-25T17:14:24+01:00"
     },
     {
-     "titel": "Opnieuw gegevens buitgemaakt, nu bij verzekeraars als Achmea en Menzis",
-     "context": "Verschillende verzekeraars zijn getroffen door een hack bij betalingsverwerker Serrala. Daardoor hebben onbevoegden betalingsgegevens kunnen inzien van zo'n 350.000 verzekerden. Met de buitgemaakte gegevens kunnen kwaadwillenden mails met facturen opstellen die verdacht veel lijken op mails van de maatschappijen zelf. Softwarebedrijf Serrala heeft de verzekeraars woensdag geïnformeerd over het bev",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2645329",
-     "bron": "NOS",
-     "tijd": "15:47",
-     "sorteer": "2026-12-25T15:47:40+01:00"
-    },
-    {
-     "titel": "Treinverkeer rond Den Haag komt op gang, ook Den Haag Centraal weer bereikbaar",
-     "context": "Sinds 18.00 uur rijden er weer mondjesmaat treinen van en naar Den Haag Centraal. Eerder was er al wel treinverkeer mogelijk naar andere stations in en om Den Haag. Een brand in een transformatorhuisje bij de verkeersleiding van ProRail in Den Haag zorgt sinds vanochtend voor grote problemen met het treinverkeer rond die stad. De spoorbeheerder zegt dat er geen aanwijzingen zijn voor sabotage. Tre",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2645328",
-     "bron": "NOS",
-     "tijd": "14:56",
-     "sorteer": "2026-12-25T14:56:28+01:00"
-    },
-    {
-     "titel": "Koning in kersttoespraak: 'Kracht putten uit wat ons mensen bijzonder maakt'",
-     "context": "Koning Willem-Alexander heeft in zijn kersttoespraak opgeroepen om vooral positief te blijven. De wereld verandert snel, onder meer door AI. Maar somberheid is daar geen antwoord op, vindt hij. \"Laten we in deze verwarrende tijd moed vatten en kracht putten uit wat ons mensen bijzonder maakt.\" \"Het lijkt alsof de wereld die we kennen omver wordt geblazen door krachten die we nauwelijks kunnen behe",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2645319",
-     "bron": "NOS",
-     "tijd": "13:06",
-     "sorteer": "2026-12-25T13:06:18+01:00"
-    },
-    {
-     "titel": "Verdachte van dodelijke steekpartij op mbo in Dordrecht toch langer vast",
-     "context": "De 17-jarige verdachte van de dodelijke steekpartij op een mbo-school in Dordrecht blijft toch langer in voorarrest. Vorige week liet de rechter-commissaris hem vrij, maar het Openbaar Ministerie ging in beroep. Nu is besloten hem toch opnieuw op te sluiten, in ieder geval twee weken. De raadkamer van de rechtbank in Rotterdam vindt de verdenking tegen hem ernstig genoeg. Zijn precieze rol wordt n",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2645306",
-     "bron": "NOS",
-     "tijd": "10:29",
-     "sorteer": "2026-12-25T10:29:44+01:00"
-    },
-    {
-     "titel": "Herstel onderstation ProRail in Den Haag gaat dagen duren, eerste treinen rondom stad kunnen weer rijden",
+     "titel": "Videogame Museum gaat verhuizen en professionaliseren: ‘Games zijn niet meer weg te denken uit de samenleving’",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/binnenland/herstel-onderstation-prorail-in-den-haag-gaat-dagen-duren-eerste-treinen-rondom-stad-kunnen-weer-rijden~bbad018c/",
+     "link": "https://www.volkskrant.nl/binnenland/videogame-museum-gaat-verhuizen-en-professionaliseren-games-zijn-niet-meer-weg-te-denken-uit-de-samenleving~bb33754b/",
      "bron": "de Volkskrant",
-     "tijd": "16:55",
-     "sorteer": "2026-12-25T15:55:00+00:00"
-    },
-    {
-     "titel": "Record van vorig jaar alweer verbroken: Serious Request haalt 18,6 miljoen euro op voor Brandwonden Stichting",
-     "context": "",
-     "rubrieken": [],
-     "link": "https://www.volkskrant.nl/binnenland/record-van-vorig-jaar-alweer-verbroken-serious-request-haalt-18-6-miljoen-euro-op-voor-brandwonden-stichting~bfa8cc1a/",
-     "bron": "de Volkskrant",
-     "tijd": "20:14",
-     "sorteer": "2026-12-24T19:14:21+00:00"
+     "tijd": "05:00",
+     "sorteer": "2026-12-26T04:00:32+00:00"
     },
     {
      "titel": "Willem-Alexander en andere vorsten manen Europa om in actie te komen. ‘Blijf niet hangen in de cloud’",
@@ -256,6 +231,24 @@
    "titel": "Zwolle en omgeving",
    "emoji": "📍",
    "items": [
+    {
+     "titel": "Avtar zit met kerst 6000 kilometer van huis in zijn cabine, dan tikt José op zijn raam",
+     "context": "Kerst, 6000 kilometer van huis, in een krappe cabine op een troosteloze parkeerplaats langs de A28 bij Zwolle. Voor vrachtwagenchauffeur Avtar Singh is dat de werkelijkheid. Tot er een witte Volvo komt aanrijden, met kerstpakketjes.",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/steenwijkerland/avtar-zit-met-kerst-6000-kilometer-van-huis-in-zijn-cabine-dan-tikt-jose-op-zijn-raam~a37706ac/",
+     "bron": "de Stentor",
+     "tijd": "21:01",
+     "sorteer": "2026-12-25T20:01:00+00:00"
+    },
+    {
+     "titel": "Harm en Ramona eten met kerst bij de McDonald’s, waar achter elk tafeltje een ander verhaal schuilt",
+     "context": "Op eerste kerstdag rijden duizenden mensen over snelweg A28 richting familie, vrienden of een feestelijk diner. Sommigen nemen onderweg een afslag die je misschien niet meteen verwacht: de McDonald’s. Daar blijken achter burgers en bekers koffie heel verschillende kerstverhalen te zitten.",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/zwolle/harm-en-ramona-eten-met-kerst-bij-de-mcdonalds-waar-achter-elk-tafeltje-een-ander-verhaal-schuilt~a1be11cef/",
+     "bron": "de Stentor",
+     "tijd": "19:00",
+     "sorteer": "2026-12-25T18:00:00+00:00"
+    },
     {
      "titel": "Grote politie-inzet bij Zwolse flat op kerstochtend, verdachte aangehouden",
      "context": "Zeker zes agenten met kogelwerende vesten. De politie rukte op eerste kerstdag flink uit naar een flatgebouw in Zwolle. Dat had te maken met een conflict in relationele sfeer, waarbij ook iemand is aangehouden.",
@@ -284,22 +277,18 @@
      "sorteer": "2026-12-25T09:00:09+00:00"
     },
     {
-     "titel": "Zwolle heeft gestemd voor de Top 2000: Fleetwood Mac voor het eerst in de top tien",
-     "context": "Een nieuw gezicht tussen de favoriete liedjes van Top 2000-stemmers in Zwolle: The Chain komt voor het eerst sinds zeker 2018 de lokale top tien binnen. Het nummer van Fleetwood Mac eindigt op plek 9. Bohemian Rhapsody blijft koploper.",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/zwolle/zwolle-heeft-gestemd-voor-de-top-2000-fleetwood-mac-voor-het-eerst-in-de-top-tien~a458f46b/",
-     "bron": "de Stentor",
-     "tijd": "09:00",
-     "sorteer": "2026-12-25T08:00:00+00:00"
-    },
-    {
-     "titel": "Wat deze lantaarnpaal in Zwolle gemeen heeft met een brug in het Vondelpark",
-     "context": "Wist je dat Zwolle ooit een lingeriefabriek had? En dat er op het parkeerterrein van ziekenhuis Isala een lantaarnpaal met een bijzonder verhaal staat? Het zijn plekken waar je zomaar aan voorbij kan lopen, maar dat is niet de enige overeenkomst.",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/zwolle/wat-deze-lantaarnpaal-in-zwolle-gemeen-heeft-met-een-brug-in-het-vondelpark~adf6e159/",
-     "bron": "de Stentor",
-     "tijd": "08:00",
-     "sorteer": "2026-12-25T07:00:23+00:00"
+     "titel": "Zestien vrouwen ronden kappersworkshop af op opvanglocatie in Zwolle",
+     "context": "Zestien vrouwelijke bewoners van de regionale opvanglocatie aan de Meeuwenlaan in Zwolle hebben een kappersworkshop afgerond. Gedurende drie maanden leerden zij onder meer haren knippen ... Lees meer",
+     "rubrieken": [
+      "Algemeen",
+      "Kappersworkshop",
+      "Meeuwenlaan",
+      "Zwolle"
+     ],
+     "link": "https://1zwolle.nl/nieuws/221357/zestien-vrouwen-ronden-kappersworkshop-af-op-opvanglocatie-in-zwolle.html",
+     "bron": "Weblog Zwolle",
+     "tijd": "18:29",
+     "sorteer": "2026-12-25T17:29:00+00:00"
     },
     {
      "titel": "Wie verdient wat extra liefde deze kerst? ‘Onze schoonmaakster!’",
@@ -340,17 +329,6 @@
      "bron": "Weblog Zwolle",
      "tijd": "13:20",
      "sorteer": "2026-12-25T12:20:00+00:00"
-    },
-    {
-     "titel": "PEC Zwolle verrast Hennie Teunessen met onverwacht kerstbezoek",
-     "context": "Ze had het totaal niet verwacht en was de actie eigenlijk alweer bijna vergeten. Juist daarom was de verrassing extra groot toen het team van ... Lees meer",
-     "rubrieken": [
-      "Algemeen"
-     ],
-     "link": "https://1zwolle.nl/nieuws/221342/pec-zwolle-verrast-hennie-teunessen-met-onverwacht-kerstbezoek.html",
-     "bron": "Weblog Zwolle",
-     "tijd": "11:03",
-     "sorteer": "2026-12-25T10:03:00+00:00"
     }
    ]
   },
@@ -374,7 +352,7 @@
    "emoji": "⚽",
    "items": [],
    "voetbal": {
-    "bijgewerkt": "18:00",
+    "bijgewerkt": "07:00",
     "uitslagen": [
      {
       "thuis": "NEC",
@@ -420,33 +398,6 @@
       "bezig": "",
       "pec": true,
       "wanneer": "zondag 20:00"
-     },
-     {
-      "thuis": "Excelsior",
-      "uit": "AZ Alkmaar",
-      "score": "1 - 3",
-      "tijd": "16:30",
-      "bezig": "",
-      "pec": false,
-      "wanneer": "zaterdag 16:30"
-     },
-     {
-      "thuis": "Fortuna",
-      "uit": "Sparta",
-      "score": "1 - 2",
-      "tijd": "18:45",
-      "bezig": "",
-      "pec": false,
-      "wanneer": "zaterdag 18:45"
-     },
-     {
-      "thuis": "FC Utrecht",
-      "uit": "Heerenveen",
-      "score": "0 - 0",
-      "tijd": "21:00",
-      "bezig": "",
-      "pec": false,
-      "wanneer": "zaterdag 21:00"
      }
     ],
     "stand": [
@@ -596,7 +547,7 @@
      }
     ]
    },
-   "aantal": 8
+   "aantal": 5
   },
   {
    "id": "natuur",
@@ -604,28 +555,28 @@
    "emoji": "🌿",
    "items": [
     {
-     "titel": "Natuurjournaal 25 december 2026",
-     "toelichting": "Gekraagde aardster lanceert sporen en heb jij de kerstboomtakluis in je kerstboom?",
+     "titel": "Natuurjournaal 26 december 2026",
+     "toelichting": "Luxe tafelen met okerkleurige vezeltruffel en eigeel groeit op boomstammen.",
      "bron": "Nature Today",
      "tijd": "06:45",
-     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36214",
-     "sorteer": "2026-12-25T05:45:00+00:00"
+     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36217",
+     "sorteer": "2026-12-26T05:45:00+00:00"
     },
     {
-     "titel": "Niet eerder zoveel elzenpollen in de week voor Kerst",
-     "toelichting": "In de afgelopen 7 dagen registreerde het LUMC een recordaantal elzenpollen. Op twee dagen kwam de elzenpollenconcentratie ruim boven de 300 pollen per kubieke meter lucht uit. Dat zijn concentraties die normaal niet zo v",
+     "titel": "Kleine rietganzen kiezen voor Denemarken",
+     "toelichting": "Nog niet zo heel lang geleden waren concentraties kleine rietganzen in Zuidwest-Friesland aanleiding voor menig vogelaar of vogelwerkgroep om in oktober of november een kijkje te nemen. Extra bijzonder was dat je er een ",
      "bron": "Nature Today",
-     "tijd": "18:45",
-     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36229",
-     "sorteer": "2026-12-24T17:45:00+00:00"
+     "tijd": "12:00",
+     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36199",
+     "sorteer": "2026-12-25T11:00:00+00:00"
     },
     {
-     "titel": "Zoek mee naar bloeiende planten tijdens de Eindejaars Plantenjacht",
-     "toelichting": "Help mee met onderzoek naar bloeiende planten in de winter en klimaatverandering. Speur tussen Eerste Kerstdag en zondag 3 januari naar winterbloeiers en geef jouw waarnemingen door aan FLORON. Je kunt er een uitje van m",
+     "titel": "De beste natuurvragen van 2026",
+     "toelichting": "“Beste mensen van Naturalis, weten jullie wat dit is?” Naturalis ontvangt van jong tot oud de meest uiteenlopende determinatievragen, zowel per e-mail als op het maandelijkse Natuur op Spreekuur. Wat waren de verrassends",
      "bron": "Nature Today",
      "tijd": "07:00",
-     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36130",
-     "sorteer": "2026-12-25T06:00:00+00:00"
+     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36219",
+     "sorteer": "2026-12-26T06:00:00+00:00"
     },
     {
      "titel": "Waarom een kat spleetpupillen heeft (en waarom dat niets met jagen te maken heeft)",
@@ -642,37 +593,41 @@
    "emoji": "🌤️",
    "items": [],
    "weer": {
-    "nu": 11.0,
-    "gevoel": 11.0,
-    "wind": "ZW 2",
+    "nu": 10.2,
+    "gevoel": 8.2,
+    "wind": "ZZW 3",
     "station": "Heino",
-    "bericht": "De kerstdagen verlopen uitzonderlijk zacht, grotendeels bewolkt met soms nog wat gespetter. Richting de jaarwisseling wordt het kouder en neemt de kans op een graadje vorst en winterse neerslag toe. Vanavond is het overwegend bewolkt en met name in de oostelijke regio's kan het wat druilerig zijn.",
-    "vandaag": "Vanavond is het overwegend bewolkt en met name in de oostelijke regio's kan het wat druilerig zijn. Vannacht valt in het oosten en noordoosten mogelijk nog een spat motregen, elders blijft het droog maar bewolkt.",
-    "temperatuur": "Het koelt nauwelijks af met een minimumtemperatuur van 10 of 11 graden.",
-    "zwolle": null,
-    "vooruit": "Ook na de kerst aanvankelijk zacht, somber en meest droog weer. Vanaf dinsdag wordt het minder zacht, zijn er dagelijks buien en is ook ruimte voor de zon.",
-    "omslag": "Vanaf morgen regen: de kans loopt op van 30% naar 90%.",
-    "min": "12",
-    "max": "13",
-    "regenkans": 30,
+    "bericht": "Ook op tweede kerstdag blijft de temperatuur in de dubbele cijfers. Later vanavond en vannacht trekt een koufront met regen en wind over het land. Morgen zien we de zon weer geregeld.",
+    "vandaag": "Later vanavond en vannacht trekt een koufront met regen en wind over het land. Vanochtend is het bewolkt en valt plaatselijk wat motregen.",
+    "temperatuur": "Tegen het eind van de ochtend is het 11 à 12 graden.",
+    "zwolle": {
+     "zin": "Voor Zwolle zelf: motregen, 7 tot 12 graden, 54% kans op neerslag, wind uit het zuidwesten, kracht 4.",
+     "max": 12,
+     "min": 7,
+     "regenkans": 54,
+     "omschrijving": "motregen"
+    },
+    "vooruit": "Ook na de kerst aanvankelijk zacht, somber en meest droog weer. Vanaf woensdag wordt het minder zacht, zijn er dagelijks (winterse) buien en is ook ruimte voor de zon. In de nacht is er kans op lichte vorst.",
+    "omslag": null,
+    "min": "7",
+    "max": "11",
+    "regenkans": 100,
     "zonkans": 0,
-    "omschrijving": "Zwaar bewolkt",
+    "omschrijving": "Zwaar bewolkt en regen",
     "morgen": {
-     "omschrijving": "Zwaar bewolkt en regen",
-     "min": "7",
-     "max": "12",
-     "regenkans": 90
+     "omschrijving": "Afwisselend bewolkt met (mogelijk) wat lichte regen",
+     "min": "4",
+     "max": "11",
+     "regenkans": 100
     }
    }
   }
  ],
  "status": {
-  "ronde": "Avondbriefing",
-  "opgehaald": "18:00",
-  "blokken": 8,
-  "berichten": 30,
-  "problemen": [
-   "weer Dalfsen: HTTP 503"
-  ]
+  "ronde": "Ochtendbriefing",
+  "opgehaald": "07:00",
+  "blokken": 7,
+  "berichten": 28,
+  "problemen": []
  }
 }
