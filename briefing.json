@@ -1,6 +1,6 @@
 {
- "naam": "Avondbriefing",
- "datum": "2026-12-26",
+ "naam": "Ochtendbriefing",
+ "datum": "2026-12-27",
  "blokken": [
   {
    "id": "duiding",
@@ -9,76 +9,76 @@
    "items": [],
    "duiding": [
     {
-     "titel": "Kerstbestand voorbij, raketten op Kyiv",
-     "tekst": "Het eerste kerstbestand sinds de Russische invasie liep gisteravond om 22.01 uur af. Ook tijdens het bestand vielen aan beide kanten doden en gewonden. Kort na afloop werd Kyiv weer met raketten aangevallen. Woensdag schoten Finse straaljagers een Russische kruisraket neer; experts sluiten opzet niet uit.",
+     "titel": "Gijzeling in Nijmeegse tbs-kliniek",
+     "tekst": "In de Pompekliniek in Nijmegen hebben twee tbs'ers een gijzeling gepleegd, meldt de Volkskrant: ze waren zelf patiënt van de kliniek. De Gelderlander citeert uit een interne mail van de directie dat ze nepwapens gebruikten. De twee stuurden zelf een video van de gijzeling naar RTL Nieuws en De Telegraaf.",
      "verwijzingen": [
       {
-       "titel": "Rusland valt Kyiv aan met raketten kort na aflopen kerstbestand",
-       "link": "https://nos.nl/l/2645367",
+       "titel": "Krant citeert uit interne mail tbs-kliniek: gijzelnemers gebruikten nepwapens",
+       "link": "https://nos.nl/l/2645438",
        "bron": "NOS",
-       "tijd": "04:37"
+       "tijd": "19:56"
       },
       {
-       "titel": "Te vroeg voor conclusies over Russische raket in Fins luchtruim, 'opzet niet uitsluiten'",
-       "link": "https://nos.nl/l/2645363",
-       "bron": "NOS",
-       "tijd": "22:57"
+       "titel": "Verdachten gijzeling in tbs-kliniek in Nijmegen waren zelf patiënt",
+       "link": "https://www.volkskrant.nl/binnenland/verdachten-gijzeling-in-tbs-kliniek-in-nijmegen-waren-zelf-patient~b55edd03/",
+       "bron": "de Volkskrant",
+       "tijd": "16:35"
       },
       {
-       "titel": "Fragiel kerstbestand Oekraïne loopt af, doden en gewonden aan beide kanten",
-       "link": "https://nos.nl/l/2645362",
-       "bron": "NOS",
-       "tijd": "21:38"
+       "titel": "Gijzeling in Pompekliniek: wat gebeurde er afgelopen nacht",
+       "link": "https://www.trouw.nl/binnenland/gijzeling-in-pompekliniek-wat-gebeurde-er-afgelopen-nacht~be1538bd/",
+       "bron": "Trouw",
+       "tijd": "16:08"
       }
      ],
      "geschreven": "07:00"
     },
     {
-     "titel": "Geweld achter de voordeur met kerst",
-     "tekst": "Op eerste kerstdag ging de politie met zeker zes agenten in kogelwerende vesten naar een Zwolse flat, voor een conflict in relationele sfeer. In Den Haag raakten vier mensen gewond bij een steekpartij in een woning. In Lelystad overleed een man van 40 na een steekincident op straat; een man van 30 is opgepakt.",
+     "titel": "Israël vecht aan twee fronten",
+     "tekst": "Israël heeft aanvallen uitgevoerd op Gaza, waar tien doden zijn gemeld, en ten zuiden van Beiroet. Hezbollah bevestigt dat daarbij zijn stafchef is gedood. Het Israëlische leger zegt ook een commandant van Hamas te hebben gedood. In Tel Aviv kwam het tegelijk opnieuw tot geweld, bij een betoging van aanhangers van Netanyahu tegen Eisenkot.",
      "verwijzingen": [
       {
-       "titel": "Vier gewonden bij steekpartij in Den Haag, één verdachte opgepakt",
-       "link": "https://nos.nl/l/2645366",
+       "titel": "Weer geweld bij anti-Eisenkot-betoging in Tel Aviv, tientallen gewonden",
+       "link": "https://nos.nl/l/2645448",
        "bron": "NOS",
-       "tijd": "03:33"
+       "tijd": "01:48"
       },
       {
-       "titel": "Man (40) overleden na steekincident Lelystad",
-       "link": "https://nos.nl/l/2645359",
+       "titel": "Israël bombardeert Gaza en Libanon, Hezbollah-kopstuk gedood",
+       "link": "https://nos.nl/l/2645444",
        "bron": "NOS",
-       "tijd": "20:47"
+       "tijd": "21:43"
       },
       {
-       "titel": "Grote politie-inzet bij Zwolse flat op kerstochtend, verdachte aangehouden",
-       "link": "https://www.destentor.nl/zwolle/grote-politie-inzet-bij-zwolse-flat-op-kerstochtend-verdachte-aangehouden~a918f77b/",
-       "bron": "de Stentor",
-       "tijd": "12:31"
+       "titel": "Live: Hezbollah bevestigt dood stafchef na Israëlische aanval, leger Israël meldt ook Hamas-commandant te hebben gedood",
+       "link": "https://www.volkskrant.nl/buitenland/live-hezbollah-bevestigt-dood-stafchef-na-israelische-aanval-leger-israel-meldt-ook-hamas-commandant-te-hebben-gedood~bef8db53/",
+       "bron": "de Volkskrant",
+       "tijd": "05:29"
       }
      ],
      "geschreven": "07:00"
     },
     {
-     "titel": "Kerst langs de A28",
-     "tekst": "Op een parkeerplaats langs de A28 bij Zwolle viert vrachtwagenchauffeur Avtar Singh kerst, 6000 kilometer van huis, tot iemand hem kerstpakketjes brengt. Bij de McDonald's aan dezelfde weg zitten mensen die elk een eigen kerstverhaal hebben. En in Zwolle viert Marlene (62) haar eerste kerst zonder Arie.",
+     "titel": "Zachte kerst en duurder reizen",
+     "tekst": "Kerst was met gemiddeld 11,9 graad de op een na warmste sinds de metingen begonnen. Alleen 2015 was zachter. Voor Zwolle verandert er volgend jaar ook iets in de portemonnee: de regionale bus en trein in Overijssel, Gelderland en Flevoland worden duurder, en de leeftijdskorting voor 65-plussers verdwijnt.",
      "verwijzingen": [
       {
-       "titel": "Avtar zit met kerst 6000 kilometer van huis in zijn cabine, dan tikt José op zijn raam",
-       "link": "https://www.destentor.nl/steenwijkerland/avtar-zit-met-kerst-6000-kilometer-van-huis-in-zijn-cabine-dan-tikt-jose-op-zijn-raam~a37706ac/",
-       "bron": "de Stentor",
-       "tijd": "21:01"
+       "titel": "Uitzonderlijk warme kerst, alleen 2015 was nog zachter",
+       "link": "https://nos.nl/l/2645447",
+       "bron": "NOS",
+       "tijd": "23:39"
       },
       {
-       "titel": "Harm en Ramona eten met kerst bij de McDonald’s, waar achter elk tafeltje een ander verhaal schuilt",
-       "link": "https://www.destentor.nl/zwolle/harm-en-ramona-eten-met-kerst-bij-de-mcdonalds-waar-achter-elk-tafeltje-een-ander-verhaal-schuilt~a1be11cef/",
-       "bron": "de Stentor",
-       "tijd": "19:00"
+       "titel": "Kerst 2026 op een na warmste kerst ooit gemeten",
+       "link": "https://www.volkskrant.nl/binnenland/kerst-2026-op-een-na-warmste-kerst-ooit-gemeten~b34e3d1b/",
+       "bron": "de Volkskrant",
+       "tijd": "19:01"
       },
       {
-       "titel": "Zwolle zonder Kerstfilter #4 Marlene (62) haar eerste kerst zonder Arie: ‘Hij zag mij echt voor wie ik ben’",
-       "link": "https://1zwolle.nl/nieuws/221315/zwolle-zonder-kerstfilter-4-marlene-62-haar-eerste-kerst-zonder-arie-hij-zag-mij-echt-voor-wie-ik-ben.html",
+       "titel": "Regionaal openbaar vervoer wordt duurder, leeftijdskorting voor 65-plussers verdwijnt",
+       "link": "https://1zwolle.nl/nieuws/221423/regionaal-openbaar-vervoer-wordt-duurder-leeftijdskorting-voor-65-plussers-verdwijnt.html",
        "bron": "Weblog Zwolle",
-       "tijd": "13:20"
+       "tijd": "15:46"
       }
      ],
      "geschreven": "07:00"
@@ -92,76 +92,67 @@
    "emoji": "🌍",
    "items": [
     {
-     "titel": "Pakistan sluit kantoor Al Jazeera om berichtgeving over aanval op goudmijn",
-     "context": "Pakistan heeft het kantoor van nieuwszender Al Jazeera in de hoofdstad Islamabad gesloten. Volgens het land heeft de Qatarese zender zich bij de berichtgeving over een aanval op een goudmijn niet aan de wettelijke voorschriften gehouden. Al Jazeera had de daders terroristen moeten noemen, stelt de Pakistaanse regering. De regering zegt het verwerpelijk en onacceptabel te vinden dat ze door de zend",
+     "titel": "Malediven noemt aankondiging kerstverbod een foutje",
+     "context": "Een verbod op uitingen van Kerstmis dat Malediven had afgekondigd was per abuis uitgevaardigd, laat de toeristische eilandnatie weten. Op eerste kerstdag meldde het ministerie van Islamitische Zaken dat er wordt gekeken wat er is misgegaan. In aanloop naar kerst had het ministerie nog benadrukt dat islam de staatsgodsdienst is in het land, en \"uitingen verbonden aan andere religies\" daarom verbode",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645432",
+     "link": "https://nos.nl/l/2645450",
      "bron": "NOS",
-     "tijd": "17:57",
-     "sorteer": "2026-12-26T17:57:48+01:00"
+     "tijd": "04:06",
+     "sorteer": "2026-12-27T04:06:53+01:00"
     },
     {
-     "titel": "Opnieuw mensen verdrukt in Nigeria, slachtoffers wilden gratis eten ophalen",
-     "context": "In Centraal-Nigeria zijn vandaag minstens twintig doden gevallen door drukte bij een voedseldistributiepunt. Vanwege kerst werd er gratis eten uitgedeeld. Zeker twintig vrouwen zijn in de chaos verdrukt, melden de lokale autoriteiten. Gisteren, op eerste kerstdag, gebeurde iets vergelijkbaars in het zuiden van het land. In de stad Calabar kwamen zeker negentien mensen om het leven vanwege een geru",
+     "titel": "VS verplaatst militaire tankvliegtuigen naar Florida, dichter bij Cuba",
+     "context": "Het Amerikaanse leger heeft meerdere tankvliegtuigen vanuit het hele land overgevlogen naar de staat Florida. Er wordt in Amerikaanse media openlijk gespeculeerd of de troepenverplaatsing iets te maken heeft met Trumps wapengekletter rond Cuba. Het Franse persbureau AFP kwam via openbaar beschikbare vluchtgegevens achter de verplaatsing van zeker 22 tankvliegtuigen. Die kunnen gebruikt worden om a",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645429",
+     "link": "https://nos.nl/l/2645449",
      "bron": "NOS",
-     "tijd": "17:16",
-     "sorteer": "2026-12-26T17:16:15+01:00"
+     "tijd": "03:34",
+     "sorteer": "2026-12-27T03:34:17+01:00"
     },
     {
-     "titel": "Hevige sneeuwval Oostenrijk leidt tot verhoogd lawinegevaar en afgesloten wegen",
-     "context": "Vanwege zware sneeuwval in Oostenrijk geldt op meerdere plekken een hoog lawinegevaar. Sommige wegen zijn afgesloten en het dorp Prägraten am Grossvenediger is zelfs sinds gisteravond onbereikbaar. Meer dan 1100 inwoners en toeristen zitten daardoor vast. Naar verwachting is het dorp in de loop van de avond weer bereikbaar. Volgens nieuwssite Salzburg24 zijn hulpdiensten bezig met het weghalen van",
+     "titel": "Weer geweld bij anti-Eisenkot-betoging in Tel Aviv, tientallen gewonden",
+     "context": "Aanhangers van de weggestemde Israëlische premier Netanyahu zijn bij een betoging in Tel Aviv opnieuw in botsing gekomen met de politie. Tientallen mensen raakten gewond, onder wie meerdere politiemensen. Er zijn tientallen betogers opgepakt. Al sinds Gadi Eisenkot voldoende steun kreeg in het parlement om een minderheidsregering te vormen, roept Netanyahu zijn achterban op om te protesteren tegen",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645424",
+     "link": "https://nos.nl/l/2645448",
      "bron": "NOS",
-     "tijd": "16:58",
-     "sorteer": "2026-12-26T16:58:32+01:00"
+     "tijd": "01:48",
+     "sorteer": "2026-12-27T01:48:41+01:00"
     },
     {
-     "titel": "Advocaat: moeder en dochter door Duitsland teruggestuurd naar Syrië",
-     "context": "De Syrische vrouw en haar dochtertje van 4 die wekenlang vastzaten in een opvangcentrum op de luchthaven van München, zijn het land uitgezet. Dat meldt de regionale omroep BR24 . Volgens hun advocaat zijn de twee vanochtend per vliegtuig teruggebracht naar de Syrische hoofdstad Damascus. Betrokken autoriteiten in Duitsland hebben niet bevestigd dat de deportatie heeft plaatsgevonden. Een eerdere p",
+     "titel": "Franse judobroers verrichten heldendaad door skiër uit lawine te redden",
+     "context": "Twee jonge Franse judoka's hebben op kerstavond een heldendaad verricht. Dayyan en Shain Boulemtafes redden een skiër die door een lawine bedolven werd. Dayyan Boulemtafes (21) veroverde dit jaar brons op de EK en WK judo, maar werd met kerst pas echt beroemd in Frankrijk. Samen met zijn 17-jarige broer (ook een talentvol judoka) kreeg hij de complimenten van de Franse reddingsdienst vanwege hun r",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645416",
+     "link": "https://nos.nl/l/2645446",
      "bron": "NOS",
-     "tijd": "16:21",
-     "sorteer": "2026-12-26T16:21:51+01:00"
+     "tijd": "23:12",
+     "sorteer": "2026-12-26T23:12:05+01:00"
     },
     {
-     "titel": "Hongarije ontworstelt zich aan Orbán, hoelang blijft hij zelf nog buiten schot?",
-     "context": "Voor Hongarije breekt een spannend jaar aan. De nieuwe regering moet de grote verwachtingen over het post-Orbántijdperk waarmaken. Na zestien jaar werd in april dit jaar de autoritaire leider Viktor Orbán weggestemd. Een juichende menigte ging de straat op. De overweldigende verkiezingszege van Péter Magyar en zijn Tisza-partij maakte de weg vrij voor democratische hervormingen. \"De steen op mijn ",
+     "titel": "Israël bombardeert Gaza en Libanon, Hezbollah-kopstuk gedood",
+     "context": "Het Israëlische leger heeft vandaag zowel aanvallen op de Gazastrook uitgevoerd als iets ten zuiden van de Libanese hoofdstad Beiroet. In Gaza werden tien doden gemeld en in Libanon zou een kopstuk van de militaire tak van Hezbollah zijn geraakt. Er is echter nog veel onduidelijk over het bombardement in Libanon en hoeveel slachtoffers er zijn gevallen. Het leger van Israël stelde meteen dat stafc",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645413",
+     "link": "https://nos.nl/l/2645444",
      "bron": "NOS",
-     "tijd": "16:00",
-     "sorteer": "2026-12-26T16:00:01+01:00"
+     "tijd": "21:43",
+     "sorteer": "2026-12-26T21:43:12+01:00"
     },
     {
-     "titel": "Pakistan sluit kantoor Al Jazeera, verwijt ‘het Arabische CNN’ sympathie voor terroristen na aanslag",
+     "titel": "Live: Hezbollah bevestigt dood stafchef na Israëlische aanval, leger Israël meldt ook Hamas-commandant te hebben gedood",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/pakistan-sluit-kantoor-al-jazeera-verwijt-het-arabische-cnn-sympathie-voor-terroristen-na-aanslag~b2de1cee/",
+     "link": "https://www.volkskrant.nl/buitenland/live-hezbollah-bevestigt-dood-stafchef-na-israelische-aanval-leger-israel-meldt-ook-hamas-commandant-te-hebben-gedood~bef8db53/",
      "bron": "de Volkskrant",
-     "tijd": "15:55",
-     "sorteer": "2026-12-26T14:55:55+00:00"
+     "tijd": "05:29",
+     "sorteer": "2026-12-27T04:29:00+00:00"
     },
     {
-     "titel": "RSF lanceert aanvallen op Soedanese regeringsleger vanuit Ethiopië, Soedan spreekt van ‘oorlogsverklaring’",
+     "titel": "Oude F-16’s blijken onverwacht effectief boven Oekraïne, maar er zullen er meer moeten komen",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/rsf-lanceert-aanvallen-op-soedanese-regeringsleger-vanuit-ethiopie-soedan-spreekt-van-oorlogsverklaring~b931cfce/",
+     "link": "https://www.volkskrant.nl/buitenland/oude-f-16-s-blijken-onverwacht-effectief-boven-oekraine-maar-er-zullen-er-meer-moeten-komen~bc3c5b3e/",
      "bron": "de Volkskrant",
-     "tijd": "15:28",
-     "sorteer": "2026-12-26T14:28:00+00:00"
-    },
-    {
-     "titel": "Zelensky vreest nieuw massaal Russisch offensief",
-     "context": "",
-     "rubrieken": [],
-     "link": "https://www.trouw.nl/buitenland/live-oorlog-oekraine-zelensky-vreest-nieuw-massaal-russisch-offensief~ba2815bb/",
-     "bron": "Trouw",
-     "tijd": "16:41",
-     "sorteer": "2026-12-26T15:41:00+00:00"
+     "tijd": "05:00",
+     "sorteer": "2026-12-27T04:00:05+00:00"
     }
    ]
   },
@@ -170,6 +161,42 @@
    "titel": "Nederland",
    "emoji": "🇳🇱",
    "items": [
+    {
+     "titel": "Grote brand in botenloods Fries jachtbedrijf",
+     "context": "In de Friese plaats Irnsum woedt een grote brand bij een jachtbedrijf. Metershoge vlammen slaan uit een werkloods bij de jachthaven waar een stuk of zeven boten waren gestald. Dat gebouw en de vaartuigen worden als verloren beschouwd. De brandweer zet volgens een woordvoerder vooral in op het voorkomen dat de brand overslaat. In een loods die pal naast het brandende gebouw staat zijn zo'n negentig",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2645451",
+     "bron": "NOS",
+     "tijd": "04:32",
+     "sorteer": "2026-12-27T04:32:53+01:00"
+    },
+    {
+     "titel": "Uitzonderlijk warme kerst, alleen 2015 was nog zachter",
+     "context": "Kerst was dit jaar uitzonderlijk warm, gemiddeld zo'n 11,9 graad gemeten over beide kerstdagen. Alleen in 2015 was de kerst met 14,2 graad nog zachter dan dit jaar. Bij het hoofdmeetstation van het KNMI in De Bilt werd op vrijdag, eerste kerstdag, 12,5 graad als maximumtemperatuur geregistreerd. Een dag later op zaterdag was dat 11,2. Daarmee is dit jaar net zo warm als 2023. Sinds het begin van d",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2645447",
+     "bron": "NOS",
+     "tijd": "23:39",
+     "sorteer": "2026-12-26T23:39:25+01:00"
+    },
+    {
+     "titel": "Bijzonder jaar voor Groninger Kerken na overname zes monumenten",
+     "context": "Maar liefst zes eeuwenoude kerken in Groningen kwamen dit jaar in andere handen. De rijksmonumenten zijn aan de zorg toevertrouwd van de stichting Groninger Kerken, die er jaarlijks gemiddeld twee overneemt. Daarmee zijn nu 109 kerken in Groningen bewaard voor toekomstige generaties. Dat is bijna de helft van dit cultureel-religieus erfgoed in de provincie. De overnames zijn een uitkomst, niet all",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2645439",
+     "bron": "NOS",
+     "tijd": "20:00",
+     "sorteer": "2026-12-26T20:00:50+01:00"
+    },
+    {
+     "titel": "Krant citeert uit interne mail tbs-kliniek: gijzelnemers gebruikten nepwapens",
+     "context": "De gijzeling gisteravond in een tbs-instelling in Nijmegen is uitgevoerd met nepwapens, meldt de Gelderlander . De krant baseert zich op een interne e-mail van de directie van de Pompekliniek. Volgens het artikel zijn Dimitrie van IJ. en Manuel R. de twee tbs'ers die de gijzeling hadden uitgevoerd. De gijzelnemers hadden RTL Nieuws en De Telegraaf een video van de gijzeling gestuurd. \"We zijn gewa",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2645438",
+     "bron": "NOS",
+     "tijd": "19:56",
+     "sorteer": "2026-12-26T19:56:01+01:00"
+    },
     {
      "titel": "Twee verdachten van dodelijk geweld in Rotterdamse woning op vrije voeten",
      "context": "Twee verdachten die betrokken zouden zijn geweest bij de gewelddadige dood van een man en een vrouw in een Rotterdams huis, zijn weer vrij. De mannen worden nog wel gezien als verdachten in de zaak, schrijft de politie. Zondagavond laat werden de lichamen van de 29-jarige man en de 28-jarige vrouw aangetroffen in een appartementencomplex in het stadsdeel Delfshaven. Volgens buurtbewoners ging het ",
@@ -180,40 +207,13 @@
      "sorteer": "2026-12-26T17:59:31+01:00"
     },
     {
-     "titel": "Meer Nederlanders worden buddy van vluchtelingen, 'integratie begint bij contact'",
-     "context": "Steeds meer Nederlanders geven zich op om gekoppeld te worden aan vluchtelingen. In twee jaar tijd is het aantal aanmeldingen gestegen van 12.500 naar 20.000. Dat meldt Buddy to Buddy, de organisatie die Nederlanders en nieuwkomers met elkaar in contact brengt. Het idee is dat vluchtelingen, door ze aan mensen te koppelen die in dezelfde gemeente wonen, de Nederlandse cultuur beter leren kennen en",
+     "titel": "Kerst 2026 op een na warmste kerst ooit gemeten",
+     "context": "",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645433",
-     "bron": "NOS",
-     "tijd": "17:58",
-     "sorteer": "2026-12-26T17:58:01+01:00"
-    },
-    {
-     "titel": "Weer enkele intercity's tussen Den Haag en Leiden na brand in stroomstation",
-     "context": "Op het traject tussen Den Haag Centraal en Leiden Centraal rijden weer enkele intercity's. Eerder was de verwachting dat er vandaag nog geen intercity's zouden rijden rondom Den Haag. Nadat gisterochtend brand was uitgebroken in een transformatorhuisje bij de verkeersleiding van ProRail kwam het spoorverkeer van, naar en via Den Haag en Leiden stil te liggen. Omdat er gebruik wordt gemaakt van noo",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2645406",
-     "bron": "NOS",
-     "tijd": "14:38",
-     "sorteer": "2026-12-26T14:38:17+01:00"
-    },
-    {
-     "titel": "Gijzelnemers Pompekliniek zijn tbs'ers van 52 en 38 jaar, raakten allebei gewond",
-     "context": "De gijzeling in de Nijmeegse tbs-instelling de Pompekliniek gisteravond werd uitgevoerd door mannen die daar worden behandeld. Het gaat om twee mannen van 52 en 38 jaar oud. Ze raakten allebei gewond. Hoe ze gewond raakten, is niet duidelijk. De politie zegt dat het niet door politieoptreden is gebeurd. De gijzelnemers zijn na behandeling in het ziekenhuis overgebracht naar het politiebureau. Bij ",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2645400",
-     "bron": "NOS",
-     "tijd": "13:36",
-     "sorteer": "2026-12-26T13:36:28+01:00"
-    },
-    {
-     "titel": "Kerstgroet verpleegkundigen uit Emmen is met miljoenen views hit op social media",
-     "context": "Een kerstboodschap van verpleegkundigen van zorginstelling Treant in Emmen is een grote hit op sociale media. Een filmpje waarin vijf medewerkers van de afdeling Eerste Harthulp en Hartbewaking te zien zijn, is in een paar dagen op Instagram al 6,1 miljoen keer bekeken op Instagram . Op TikTok staat de teller op 1,4 miljoen views. Vier medewerkers met een rendiergewei trekken een man met een kerst",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2645395",
-     "bron": "NOS",
-     "tijd": "11:49",
-     "sorteer": "2026-12-26T11:49:19+01:00"
+     "link": "https://www.volkskrant.nl/binnenland/kerst-2026-op-een-na-warmste-kerst-ooit-gemeten~b34e3d1b/",
+     "bron": "de Volkskrant",
+     "tijd": "19:01",
+     "sorteer": "2026-12-26T18:01:30+00:00"
     },
     {
      "titel": "Verdachten gijzeling in tbs-kliniek in Nijmegen waren zelf patiënt",
@@ -223,15 +223,6 @@
      "bron": "de Volkskrant",
      "tijd": "16:35",
      "sorteer": "2026-12-26T15:35:00+00:00"
-    },
-    {
-     "titel": "‘Steeds meer jongeren zoeken professionele hulp om te stoppen met vapen’",
-     "context": "",
-     "rubrieken": [],
-     "link": "https://www.volkskrant.nl/binnenland/steeds-meer-jongeren-zoeken-professionele-hulp-om-te-stoppen-met-vapen~b40ec5f4/",
-     "bron": "de Volkskrant",
-     "tijd": "13:54",
-     "sorteer": "2026-12-26T12:54:27+00:00"
     },
     {
      "titel": "Gijzeling in Pompekliniek: wat gebeurde er afgelopen nacht",
@@ -249,6 +240,15 @@
    "titel": "Zwolle en omgeving",
    "emoji": "📍",
    "items": [
+    {
+     "titel": "Afval tijdens de feestdagen? Maak deze veelgemaakte fouten niet!",
+     "context": "Tijdens de feestdagen produceren we een enorme berg aan afval. Van cadeaupapier tot oliebollenvet en etensresten. Jaar na jaar blijkt dat we de restanten niet allemaal in de juiste container gooien. Zo hoort het wél.",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/home/afval-tijdens-de-feestdagen-maak-deze-veelgemaakte-fouten-niet~aa7864e7/",
+     "bron": "de Stentor",
+     "tijd": "21:39",
+     "sorteer": "2026-12-26T20:39:06+00:00"
+    },
     {
      "titel": "Lekker bezig! Deze horecazaken in Zwolle vielen in 2026 in de prijzen",
      "context": "Veel Zwolse horecazaken zijn in 2026 in het zonnetje gezet. Van Michelinsterren tot een vermelding in de Lekker500 en van een Bib Gourmand tot een beoordeling van Gault&Millau: we zetten alle culinaire prijzen op een rij.",
@@ -277,22 +277,16 @@
      "sorteer": "2026-12-26T07:30:00+00:00"
     },
     {
-     "titel": "Parkeerplaats verdwijnt op 1 januari, onzekerheid over hoe bewoners met boodschappen thuis moeten komen",
-     "context": "Op 1 januari verdwijnt de parkeerplaats bij hun appartementencomplex. Ze moeten dan ‘tijdelijk’ parkeren op 400 meter van hun huis. Die tijdelijkheid duurt drie jaar. En een tussenoplossing, voor bijvoorbeeld de boodschappen, is niet op tijd klaar.",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/zwolle/parkeerplaats-verdwijnt-op-1-januari-onzekerheid-over-hoe-bewoners-met-boodschappen-thuis-moeten-komen~a4618ba66/",
-     "bron": "de Stentor",
-     "tijd": "07:00",
-     "sorteer": "2026-12-26T06:00:00+00:00"
-    },
-    {
-     "titel": "Avtar zit met kerst 6000 kilometer van huis in zijn cabine, dan tikt José op zijn raam",
-     "context": "Kerst, 6000 kilometer van huis, in een krappe cabine op een troosteloze parkeerplaats langs de A28 bij Zwolle. Voor vrachtwagenchauffeur Avtar Singh is dat de werkelijkheid. Tot er een witte Volvo komt aanrijden, met kerstpakketjes.",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/steenwijkerland/avtar-zit-met-kerst-6000-kilometer-van-huis-in-zijn-cabine-dan-tikt-jose-op-zijn-raam~a37706ac/",
-     "bron": "de Stentor",
-     "tijd": "21:01",
-     "sorteer": "2026-12-25T20:01:00+00:00"
+     "titel": "Twee fietsers frontaal op elkaar gebotst",
+     "context": "De hulpdiensten kregen zaterdagavond rond 23.15 uur een melding van een ongeval tussen twee fietsers op de Burgemeester Roelenweg in Zwolle. Op het fietspad naast ... Lees meer",
+     "rubrieken": [
+      "112",
+      "Zwolle"
+     ],
+     "link": "https://1zwolle.nl/nieuws/221445/twee-fietsers-frontaal-op-elkaar-gebotst.html",
+     "bron": "Weblog Zwolle",
+     "tijd": "00:38",
+     "sorteer": "2026-12-26T23:38:14+00:00"
     },
     {
      "titel": "Regionaal openbaar vervoer wordt duurder, leeftijdskorting voor 65-plussers verdwijnt",
@@ -346,16 +340,13 @@
      "sorteer": "2026-12-26T10:31:11+00:00"
     },
     {
-     "titel": "Brandweer onderzoekt rookmelding",
-     "context": "De brandweer is in de nacht van vrijdag op zaterdag rond 02.30 uur uitgerukt voor een melding van rook in een gebouw aan de Veemarkt. ... Lees meer",
-     "rubrieken": [
-      "112",
-      "Zwolle"
-     ],
-     "link": "https://1zwolle.nl/nieuws/221418/brandweer-onderzoekt-rookmelding.html",
-     "bron": "Weblog Zwolle",
-     "tijd": "09:12",
-     "sorteer": "2026-12-26T08:12:00+00:00"
+     "titel": "Dennie Christian werd niet gedraaid op radio: 'Mocht niet zingen over vriendschap'",
+     "context": "Hoewel Dennie Christian van oorsprong toch echt Duits is, heeft hij al ruim 50 jaar een zeer warme band met het oosten van Nederland. Als het aan hem had gelegen zou hij hier ook al jaren wonen, maar zijn vrouw Roswitha vond het belangrijker dat de kinderen dichtbij hun vriendjes in de buurt bleven.",
+     "rubrieken": [],
+     "link": "https://www.oost.nl/cultuur/3731983/dennie-christian-werd-niet-gedraaid-op-radio-mocht-niet-zingen-over-vriendschap",
+     "bron": "RTV Oost",
+     "tijd": "20:02",
+     "sorteer": "2026-12-26T19:02:12+00:00"
     }
    ]
   },
@@ -379,54 +370,8 @@
    "emoji": "⚽",
    "items": [],
    "voetbal": {
-    "bijgewerkt": "18:00",
-    "uitslagen": [
-     {
-      "thuis": "NEC",
-      "uit": "ADO Den Haag",
-      "score": "3 - 0",
-      "tijd": "12:15",
-      "bezig": "",
-      "pec": false,
-      "wanneer": "zondag 12:15"
-     },
-     {
-      "thuis": "Feyenoord",
-      "uit": "FC Twente",
-      "score": "1 - 4",
-      "tijd": "14:30",
-      "bezig": "",
-      "pec": false,
-      "wanneer": "zondag 14:30"
-     },
-     {
-      "thuis": "Cambuur",
-      "uit": "FC Groningen",
-      "score": "1 - 2",
-      "tijd": "14:30",
-      "bezig": "",
-      "pec": false,
-      "wanneer": "zondag 14:30"
-     },
-     {
-      "thuis": "Go Ahead Eagles",
-      "uit": "Ajax",
-      "score": "0 - 0",
-      "tijd": "16:45",
-      "bezig": "",
-      "pec": false,
-      "wanneer": "zondag 16:45"
-     },
-     {
-      "thuis": "PSV",
-      "uit": "PEC Zwolle",
-      "score": "1 - 0",
-      "tijd": "20:00",
-      "bezig": "",
-      "pec": true,
-      "wanneer": "zondag 20:00"
-     }
-    ],
+    "bijgewerkt": "07:00",
+    "uitslagen": [],
     "stand": [
      {
       "plek": "1",
@@ -574,7 +519,7 @@
      }
     ]
    },
-   "aantal": 5
+   "aantal": 0
   },
   {
    "id": "natuur",
@@ -582,20 +527,12 @@
    "emoji": "🌿",
    "items": [
     {
-     "titel": "Natuurjournaal 26 december 2026",
-     "toelichting": "Luxe tafelen met okerkleurige vezeltruffel en eigeel groeit op boomstammen.",
+     "titel": "Natuurjournaal 27 december 2026",
+     "toelichting": "Nog meer zespoters in je kerstboom en heksen hangen hun bezems aan de wilgen.",
      "bron": "Nature Today",
      "tijd": "06:45",
-     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36217",
-     "sorteer": "2026-12-26T05:45:00+00:00"
-    },
-    {
-     "titel": "De beste natuurvragen van 2026",
-     "toelichting": "“Beste mensen van Naturalis, weten jullie wat dit is?” Naturalis ontvangt van jong tot oud de meest uiteenlopende determinatievragen, zowel per e-mail als op het maandelijkse Natuur op Spreekuur. Wat waren de verrassends",
-     "bron": "Nature Today",
-     "tijd": "07:00",
-     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36219",
-     "sorteer": "2026-12-26T06:00:00+00:00"
+     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36231",
+     "sorteer": "2026-12-27T05:45:00+00:00"
     },
     {
      "titel": "Zeehondenonderzoek: van wadlopen in de mist tot wegen vanuit de lucht",
@@ -604,6 +541,14 @@
      "tijd": "12:00",
      "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36181",
      "sorteer": "2026-12-26T11:00:00+00:00"
+    },
+    {
+     "titel": "65 jaar Domies Toen in Pieterburen",
+     "toelichting": "In 2027 is botanische tuin Domies Toen 65 jaar jong. Vooral in het voorjaar, als de stinzenplanten bloeien, is het een heerlijke tuin om te bezoeken.",
+     "bron": "Nature Today",
+     "tijd": "07:00",
+     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36203",
+     "sorteer": "2026-12-27T06:00:00+00:00"
     },
     {
      "titel": "Wat een honingbij ons kan leren over een keeluitstrijkje",
@@ -627,41 +572,41 @@
    "emoji": "🌤️",
    "items": [],
    "weer": {
-    "nu": 9.5,
-    "gevoel": 6.4,
-    "wind": "ZZW 4",
+    "nu": 5.2,
+    "gevoel": 2.2,
+    "wind": "ZW 3",
     "station": "Heino",
-    "bericht": "Vanavond en vannacht trekt een koufront met regen en wind over het land. Zondag zien we de zon geregeld met aanvankelijk langs de oostgrens nog kans op een bui. Het is even minder zacht, maar na het weekend komen we opnieuw in warme oceaanlucht terecht en stijgt de temperatuur weer tot in de dubbele cijfers.",
-    "vandaag": "Vanavond en vannacht trekt een koufront met regen en wind over het land. Vanavond is het bewolkt en begint het halverwege de avond als eerste in het westen te regenen.",
-    "temperatuur": "Het wordt minder zacht, al is 9 graden nog altijd zacht voor de tijd v",
+    "bericht": "Vandaag eindelijk weer wat licht in de duisternis. De zon laat zich geregeld zien en het blijft op de meeste plaatsen droog. In het noorden valt vanochtend plaatselijk een bui.",
+    "vandaag": "Vandaag eindelijk weer wat licht in de duisternis. In het noorden valt vanochtend plaatselijk een bui.",
+    "temperatuur": "Vroeg vanochtend was het 5 tot 8 graden, minder zacht dan we de laatste tijd gewend waren.",
     "zwolle": {
-     "zin": "Voor Zwolle zelf: dichte motregen, 8 tot 12 graden, 47% kans op neerslag, wind uit het zuidwesten, kracht 5.",
-     "max": 12,
-     "min": 8,
-     "regenkans": 47,
+     "zin": "Voor Zwolle zelf: dichte motregen, 6 tot 8 graden, 100% kans op neerslag, weinig zon, wind uit het zuidwesten, kracht 5.",
+     "max": 8,
+     "min": 6,
+     "regenkans": 100,
      "omschrijving": "dichte motregen"
     },
-    "vooruit": "Ook na de kerst aanvankelijk zacht, somber en meest droog weer. Vanaf woensdag wordt het minder zacht, zijn er dagelijks (winterse) buien en is ook ruimte voor de zon. In de nacht is er kans op lichte vorst.",
+    "vooruit": "Ook na de kerst aanvankelijk zacht, somber en meest droog weer. Woensdag wordt een regenachtige dag. Vanaf donderdag wordt het minder zacht, zijn er dagelijks (winterse) buien en is ook ruimte voor de zon. In de nacht is er kans op lichte vorst.",
     "omslag": null,
-    "min": "7",
-    "max": "11",
+    "min": "5",
+    "max": "9",
     "regenkans": 100,
-    "zonkans": 0,
-    "omschrijving": "Zwaar bewolkt en regen",
+    "zonkans": 40,
+    "omschrijving": "Afwisselend bewolkt met (mogelijk) wat lichte regen",
     "morgen": {
-     "omschrijving": "Afwisselend bewolkt met (mogelijk) wat lichte regen",
-     "min": "4",
-     "max": "10",
-     "regenkans": 100
+     "omschrijving": "Zwaar bewolkt en regen",
+     "min": "5",
+     "max": "11",
+     "regenkans": 40
     }
    }
   }
  ],
  "status": {
-  "ronde": "Avondbriefing",
-  "opgehaald": "18:00",
-  "blokken": 8,
-  "berichten": 31,
+  "ronde": "Ochtendbriefing",
+  "opgehaald": "07:00",
+  "blokken": 7,
+  "berichten": 30,
   "problemen": []
  }
 }
