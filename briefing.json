@@ -1,6 +1,6 @@
 {
- "naam": "Avondbriefing",
- "datum": "2026-12-29",
+ "naam": "Ochtendbriefing",
+ "datum": "2026-12-30",
  "blokken": [
   {
    "id": "duiding",
@@ -9,70 +9,57 @@
    "items": [],
    "duiding": [
     {
-     "titel": "Cuba, drones en zorg in Zwolle",
-     "tekst": "Na de Amerikaanse aanval op militaire doelen in Cuba noemt Trump Cubaanse drones een directe dreiging. Volgens een wapenkenner die de NOS sprak, is een van de modellen op de gedeelde foto's online te koop voor minder dan 190 euro. Rubio is gevraagd in de Senaat te getuigen. In Zwolle maakt een hulpstichting zich zorgen.",
+     "titel": "Eerste jaarwisseling zonder vrij vuurwerk",
+     "tekst": "Dit is de eerste jaarwisseling met een vuurwerkverbod (11). Sommige gemeenten krijgen minder meldingen van overlast, andere juist meer, en er zijn zo'n zeventig ontheffingen (12). In Kampen wordt tot en met vanavond met carbid geschoten (21). Bij de Duitse grens crashte een Nederlander die de politie ontvluchtte, met vuurwerk in de auto (10).",
      "verwijzingen": [
       {
-       "titel": "Trump spreekt van 'directe dreiging', maar Cubaanse drones zijn voor 190 euro te koop",
-       "link": "https://nos.nl/l/2645672",
+       "titel": "Nederlandse automobilist crasht bij achtervolging, vuurwerk in auto gevonden",
+       "link": "https://nos.nl/l/2645811",
        "bron": "NOS",
-       "tijd": "18:37"
+       "tijd": "00:23"
       },
       {
-       "titel": "Live: Rubio gevraagd in Senaat te getuigen over aanval op Cuba",
-       "link": "https://www.volkskrant.nl/buitenland/cuba-trump-amerika-castro~b34ee7cf/",
+       "titel": "Aanloop naar eerste oud en nieuw met vuurwerkverbod: minder overlast, maar niet overal",
+       "link": "https://nos.nl/l/2645801",
+       "bron": "NOS",
+       "tijd": "22:22"
+      },
+      {
+       "titel": "Aantal ontheffingen voor vuurwerk opgelopen tot zo’n zeventig",
+       "link": "https://www.volkskrant.nl/binnenland/aantal-ontheffingen-voor-vuurwerk-opgelopen-tot-zo-n-zeventig~b3e53590/",
        "bron": "de Volkskrant",
-       "tijd": "05:53"
+       "tijd": "05:41"
       },
       {
-       "titel": "Amerikaanse aanval op militaire doelen in Cuba baart Zwolse hulpstichting zorgen",
-       "link": "https://1zwolle.nl/nieuws/221506/amerikaanse-aanval-op-militaire-doelen-in-cuba-baart-zwolse-hulpstichting-zorgen.html",
+       "titel": "Diehard carbidschieters knallen bij de Noordweg",
+       "link": "https://1zwolle.nl/nieuws/221558/diehard-carbidschieters-knallen-bij-de-noordweg.html",
        "bron": "Weblog Zwolle",
-       "tijd": "15:57"
+       "tijd": "14:00"
       }
      ],
      "geschreven": "07:00"
     },
     {
-     "titel": "Vuurwerk kopen bijna verleden tijd",
-     "tekst": "Het Verbond van Verzekeraars waarschuwt dat wie toch vuurwerk afsteekt een groot financieel risico neemt. In de Stentor zie je dat terug bij de winkels: een deel verkoopt alleen nog het lichtste vuurwerk en hoopt op een tiende van de oude omzet. Silvian (19) gaf vorig jaar duizend euro uit, nu koopt hij alleen fonteintjes.",
+     "titel": "Digitale inbraken, ook in Zwolle",
+     "tekst": "Zwolle en zes andere Overijsselse gemeenten kunnen voorlopig geen uitkeringen uitbetalen door een beveiligingsincident bij de BNG (22). Bij Google heeft een hacker rond kerst de code van twee AI-modellen gestolen uit een testomgeving (3).",
      "verwijzingen": [
       {
-       "titel": "Verbond van Verzekeraars: ‘Je neemt een groot financieel risico als je toch vuurwerk afsteekt’",
-       "link": "https://www.volkskrant.nl/binnenland/verbond-van-verzekeraars-je-neemt-een-groot-financieel-risico-als-je-toch-vuurwerk-afsteekt~b958a264b/",
-       "bron": "de Volkskrant",
-       "tijd": "18:46"
+       "titel": "Hacker breekt in bij Google en steelt softwarecode van twee AI-modellen",
+       "link": "https://nos.nl/l/2645805",
+       "bron": "NOS",
+       "tijd": "22:40"
       },
       {
-       "titel": "Silvian (19) kocht vorig jaar voor duizend euro vuurwerk, dit jaar alleen fonteintjes voor zijn zusje",
-       "link": "https://www.destentor.nl/zwolle/silvian-19-kocht-vorig-jaar-voor-duizend-euro-vuurwerk-dit-jaar-alleen-fonteintjes-voor-zijn-zusje~a7882219/",
-       "bron": "de Stentor",
-       "tijd": "06:30"
-      }
-     ],
-     "geschreven": "07:00"
-    },
-    {
-     "titel": "Minder vermisten, niet meer geredden",
-     "tekst": "In Leverkusen daalde het aantal vermisten na de instorting van tien naar zes. Dat komt niet door reddingen. Volgens de brandweer stonden sommigen nog ingeschreven maar woonden ze er niet meer, of waren ze er niet toen het gebouw instortte. De zoektocht onder het puin gaat door.",
-     "verwijzingen": [
-      {
-       "titel": "Zoektocht naar vermisten na instorten woningcomplex Leverkusen gaat door",
-       "link": "https://nos.nl/l/2645695",
-       "bron": "NOS",
-       "tijd": "05:39"
-      },
-      {
-       "titel": "Nog 10 mensen vermist na instorten woongebouw Leverkusen: 'Race tegen de klok'",
-       "link": "https://nos.nl/l/2645677",
-       "bron": "NOS",
-       "tijd": "19:50"
+       "titel": "Overijsselse gemeenten kunnen geen uitkeringen betalen na ‘beveiligingsincident’",
+       "link": "https://1zwolle.nl/nieuws/221572/overijsselse-gemeenten-kunnen-geen-uitkeringen-betalen-na-beveiligingsincident.html",
+       "bron": "Weblog Zwolle",
+       "tijd": "11:53"
       }
      ],
      "geschreven": "07:00"
     }
    ],
-   "aantal": 3
+   "aantal": 2
   },
   {
    "id": "internationaal",
@@ -80,76 +67,67 @@
    "emoji": "🌍",
    "items": [
     {
-     "titel": "Politie vermoedt opzet bij dodelijke explosie Leverkusen, man (56) verdacht",
-     "context": "De Duitse politie en het Openbaar Ministerie onderzoeken of er sprake was van opzet bij de dodelijke explosie gisteren in Leverkusen. Een 56-jarige bewoner wordt verdacht van het veroorzaken van de ontploffing. Daarbij kwamen twee bewoners om het leven. Volgens de regionale omroep WDR houden de autoriteiten rekening met brandstichting. Een getuige zou kort voor de explosie brand hebben gezien op d",
+     "titel": "Dodental van instorting wooncomplex in Leverkusen loopt op tot 7",
+     "context": "In het puin van het ingestorte wooncomplex in de Duitse stad Leverkusen zijn de afgelopen uren nog drie lichamen gevonden. Dat betekent dat het totale aantal doden is opgelopen naar zeven. De hele nacht is gezocht naar overlevenden, één persoon wordt nog vermist. Speurhonden, drones, microfoons en speciale inspectiecamera's zijn ingezet bij de zoekactie. Het complex stortte maandagochtend in. Diez",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645766",
+     "link": "https://nos.nl/l/2645814",
      "bron": "NOS",
-     "tijd": "16:42",
-     "sorteer": "2026-12-29T16:42:31+01:00"
+     "tijd": "01:43",
+     "sorteer": "2026-12-30T01:43:12+01:00"
     },
     {
-     "titel": "Deze Duitse burgemeester werkt samen met AfD én links, dit is zijn recept",
-     "context": "2026 was het jaar waarin Duitsland niet meer om de AfD heen kon. De partij, die door de veiligheidsdienst als deels extreemrechts is bestempeld, won verkiezing na verkiezing . In de Oost-Duitse deelstaat Saksen-Anhalt regeert de partij inmiddels, iets wat lang voor ondenkbaar werd gehouden. De andere partijen worstelen met de omgang met de partij. De strategie van de Brandmauer , het uitsluiten en",
+     "titel": "Na drie ruimtewandelingen is koeling ruimtestation ISS hersteld",
+     "context": "Met een ruimtewandeling van ruim zes uur hebben twee astronauten van het internationale ruimtestation ISS een belangrijk koelsysteem gerepareerd. Dat ging een week geleden kapot. Het ruimtestation heeft twee afzonderlijke externe systemen om oververhitting te voorkomen. Die zijn beide nodig om het station volledig te kunnen gebruiken. Daarom werd vorige week meteen \"niet-essentiële apparatuur\" uit",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645761",
+     "link": "https://nos.nl/l/2645807",
      "bron": "NOS",
-     "tijd": "16:03",
-     "sorteer": "2026-12-29T16:03:34+01:00"
+     "tijd": "22:54",
+     "sorteer": "2026-12-29T22:54:21+01:00"
     },
     {
-     "titel": "Artsen zonder Grenzen sluit tijdelijk twee klinieken in Zuid-Sudan na geweld",
-     "context": "Hulporganisatie Artsen zonder Grenzen (AzG) sluit opnieuw tijdelijk twee klinieken in Zuid-Sudan na geweldsincidenten tegen hulpverleners. De Boma- en de Maruwakliniek werden overvallen door een groep gewapende mannen. Vorige maand werd al een kliniek gesloten nadat twee hulpverleners waren ontvoerd. Artsen zonder Grenzen veroordeelt de aanvallen. \"AzG is niet in staat om haar werkzaamheden voort ",
+     "titel": "Hacker breekt in bij Google en steelt softwarecode van twee AI-modellen",
+     "context": "De softwarecode van twee onlangs door Google uitgebrachte AI-modellen is door een hacker gestolen. Dat maakt het Amerikaanse techbedrijf bekend . De hack vond op 24 en 25 december plaats in een zogenoemde afzonderlijke testomgeving. De inbreker verschafte zich toegang tot servers die worden gebruikt om de AI-modellen te testen. Daar werd de softwarecode van de twee modellen gekopieerd. De hacker z",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645751",
+     "link": "https://nos.nl/l/2645805",
      "bron": "NOS",
-     "tijd": "14:51",
-     "sorteer": "2026-12-29T14:51:32+01:00"
+     "tijd": "22:40",
+     "sorteer": "2026-12-29T22:40:10+01:00"
     },
     {
-     "titel": "29/12 in Nieuwsuur: Ambassadeur Cuba reageert • Welke oudjaarstradities blijven wel overeind?",
-     "context": "Ambassadeur Cuba reageert De Cubaanse ambassadeur in Nederland, Eva Yelina Silva Walker, reageert op de situatie in haar thuisland na de Amerikaanse aanval op de haven van Havana. Wat betekent de aanval voor Cuba en hoe kijkt de Cubaanse regering naar de oplopende spanningen met de Verenigde Staten? Welke oudjaarstradities blijven wel overeind? Nu het afsteken van vuurwerk aan banden wordt gelegd,",
+     "titel": "Beiroet probeert feestdagen te redden terwijl dagelijks leven door blokkades is platgelegd",
+     "context": "Terwijl de kerstlichtjes volop branden en de feesten doorgaan, wordt het dagelijks leven in Libanon platgelegd. Wegen zijn geblokkeerd, autobanden in brand gestoken en de verstikkende rook trekt tot in de ziekenhuiskamers van de hoofdstad. Hezbollah-aanhangers voeren de druk op met hun dagelijkse protesten , terwijl het leger machteloos lijkt en veel Libanezen zich afvragen hoelang dit nog goed ka",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645730",
+     "link": "https://nos.nl/l/2645799",
      "bron": "NOS",
-     "tijd": "12:06",
-     "sorteer": "2026-12-29T12:06:02+01:00"
+     "tijd": "21:39",
+     "sorteer": "2026-12-29T21:39:19+01:00"
     },
     {
-     "titel": "Voor het eerst geen adopties vanuit Zuid-Korea na decennialange misstanden",
-     "context": "Voor het eerst in ruim 70 jaar zijn er vanuit Zuid-Korea geen kinderen voor adoptie naar het buitenland gestuurd, meldt de Zuid-Koreaanse regering. De overheid werkt aan de beëindiging van een decennialang adoptieprogramma waardoor honderdduizenden kinderen onterecht van hun familie werden gescheiden en naar het buitenland werden gezonden. Sinds het einde van de Korea-oorlog in 1953 zijn met hulp ",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2645716",
-     "bron": "NOS",
-     "tijd": "11:14",
-     "sorteer": "2026-12-29T11:14:37+01:00"
-    },
-    {
-     "titel": "Live: VN-Veiligheidsraad bijeen over aanval op Cuba, opnieuw felle kritiek van China en Rusland",
+     "titel": "Live: Oekraïense stad Kryvy Rih volledig zonder stroom, 223 mijnwerkers ondergronds vast na Russische aanvallen, kort voor nieuwjaarsbestand",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/cuba-trump-amerika-castro~b34ee7cf/",
+     "link": "https://www.volkskrant.nl/buitenland/live-oekraiense-stad-kryvy-rih-volledig-zonder-stroom-223-mijnwerkers-ondergronds-vast-na-russische-aanvallen-kort-voor-nieuwjaarsbestand~bbecbf32/",
      "bron": "de Volkskrant",
-     "tijd": "17:12",
-     "sorteer": "2026-12-29T16:12:00+00:00"
+     "tijd": "06:25",
+     "sorteer": "2026-12-30T05:25:00+00:00"
     },
     {
-     "titel": "Poetin verplicht vanaf maart alleen grote ‘gelukkige’ gezinnen in reclames, vanwege geboortetekort in Rusland",
+     "titel": "Californië zet zich schrap voor zwaar stormweer: kans op overstromingen en aardverschuivingen",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/poetin-verplicht-vanaf-maart-alleen-grote-gelukkige-gezinnen-in-reclames-vanwege-geboortetekort-in-rusland~bdc7e048/",
+     "link": "https://www.volkskrant.nl/buitenland/californie-zet-zich-schrap-voor-zwaar-stormweer-kans-op-overstromingen-en-aardverschuivingen~bb59a30b/",
      "bron": "de Volkskrant",
-     "tijd": "17:05",
-     "sorteer": "2026-12-29T16:05:00+00:00"
+     "tijd": "06:16",
+     "sorteer": "2026-12-30T05:16:36+00:00"
     },
     {
-     "titel": "Brazilië laat Russische spion vrij die door Nederlandse AIVD werd ontmaskerd",
+     "titel": "Dodental Leverkusen opgelopen tot zeven, nog één persoon vermist",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.trouw.nl/buitenland/brazilie-laat-russische-spion-vrij-die-door-nederlandse-aivd-werd-ontmaskerd~b0a6d90b/",
+     "link": "https://www.trouw.nl/buitenland/dodental-leverkusen-opgelopen-tot-zeven-nog-een-persoon-vermist~b82f3136/",
      "bron": "Trouw",
-     "tijd": "17:49",
-     "sorteer": "2026-12-29T16:49:00+00:00"
+     "tijd": "06:36",
+     "sorteer": "2026-12-30T05:36:00+00:00"
     }
    ]
   },
@@ -159,76 +137,67 @@
    "emoji": "🇳🇱",
    "items": [
     {
-     "titel": "Nijmegenaar (18) hoeft niet terug de cel in na zeer heftige woningoverval",
-     "context": "Een 18-jarige Nijmegenaar is door de rechtbank Gelderland veroordeeld tot 270 dagen jeugddetentie, waarvan 219 dagen voorwaardelijk, voor een zeer heftige woningoverval in Ubbergen. Daarbij werden de ouders van een jong gezin vastgebonden en met de dood bedreigd en beroofd, terwijl hun kinderen boven lagen te slapen. Omdat de jongen al 51 dagen in voorarrest heeft gezeten, hoeft hij niet terug naa",
+     "titel": "Brand legt loods met caravans en boten in Friesland in de as",
+     "context": "In Gorredijk (Friesland) is een loods met boten en caravans in vlammen opgegaan. Vanwege de rook werd midden in de nacht een NL-alert verstuurd. Vier brandweerploegen zijn ingezet. Om de vlammen van bovenaf te bestrijden, is ook een hoogwerker ingezet, evenals een drone. De brandweer besloot al gauw om de loods aan De Kalkovens gecontroleerd te laten uitbranden. Dat ging gepaard met harde knallen,",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645765",
+     "link": "https://nos.nl/l/2645815",
      "bron": "NOS",
-     "tijd": "16:39",
-     "sorteer": "2026-12-29T16:39:44+01:00"
+     "tijd": "03:43",
+     "sorteer": "2026-12-30T03:43:09+01:00"
     },
     {
-     "titel": "Ondanks controles bij de grens kopen Nederlanders vuurwerk in Duitsland",
-     "context": "Terwijl in Nederland sinds 1 augustus dit jaar een vuurwerkverbod geldt, is de verkoop van vuurwerk in Duitsland afgelopen nacht om 00.00 uur begonnen. Veel Nederlanders gingen daarom de grens over, maar lang niet iedereen wist het aangeschafte vuurwerk thuis te brengen: RTV Drenthe meldt dat de politie vannacht in totaal 580 kilo vuurwerk heeft afgepakt. Ook in Groningen controleerde de politie r",
+     "titel": "Honderden protesteren bij Amerikaanse consulaat Amsterdam tegen aanval op Cuba",
+     "context": "In Amsterdam hebben honderden mensen bij het Amerikaanse consulaat op het Museumplein geprotesteerd tegen de aanval op Cuba. Het protest was een initiatief van het Solidariteitsnetwerk voor Cuba, gesteund door onder meer Extinction Rebellion en de Nederlandse Communistische Partij. Volgens de actievoerders reageert Nederland veel te slap op de aanval, die internationaal is veroordeeld als een sche",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645759",
+     "link": "https://nos.nl/l/2645812",
      "bron": "NOS",
-     "tijd": "15:56",
-     "sorteer": "2026-12-29T15:56:58+01:00"
+     "tijd": "00:40",
+     "sorteer": "2026-12-30T00:40:31+01:00"
     },
     {
-     "titel": "Cava wint bubbeltjesstrijd van champagne: 'Prijs is doorslaggevend'",
-     "context": "Nederlanders kopen steeds meer mousserende wijnen. Vorig jaar importeerde Nederland in totaal 26 miljoen liter 'bubbeltjeswijnen', meldt het Centraal Bureau voor de Statistiek (CBS). Dat is 12 procent meer dan drie jaar eerder. De Spaanse cava wint daarbij terrein ten koste van de Franse champagne. Sinds een aantal jaar wordt de Nederlandse 'bubbeltjeslijst' aangevoerd door cava. Vorig jaar ging h",
+     "titel": "Nederlandse automobilist crasht bij achtervolging, vuurwerk in auto gevonden",
+     "context": "Een Nederlandse automobilist is gewond geraakt toen hij bij de grens met Duitsland aan de politie probeerde te ontkomen. Duitse media berichten dat de man van 34 bij Bunde, net over de grens bij de provincie Groningen, van de weg raakte en in een greppel belandde. De Nederlander was volgens Die Zeit vanuit Duitsland onderweg terug naar Nederland toen de Nederlandse politie hem in de buurt van Bad ",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645756",
+     "link": "https://nos.nl/l/2645811",
      "bron": "NOS",
-     "tijd": "15:24",
-     "sorteer": "2026-12-29T15:24:14+01:00"
+     "tijd": "00:23",
+     "sorteer": "2026-12-30T00:23:15+01:00"
     },
     {
-     "titel": "Geen strafrechtelijk onderzoek naar wapenfabrikant Destinus",
-     "context": "Het Openbaar Ministerie start geen strafrechtelijk onderzoek naar wapenfabrikant Destinus. Volgens het OM zijn er \"onvoldoende concrete feiten en omstandigheden\" om tot vervolging over te gaan. Destinus kwam vorige maand in het nieuws toen het naar buiten bracht dat er raketten en drones van het bedrijf waren gebruikt bij een grote aanval van Oekraïne op de Krimbrug. In een post op LinkedIn meldde",
+     "titel": "Aanloop naar eerste oud en nieuw met vuurwerkverbod: minder overlast, maar niet overal",
+     "context": "Verschillende gemeenten tellen dit jaar aanzienlijk minder meldingen van vuurwerkoverlast. Of er echt minder wordt geknald in aanloop naar de jaarwisseling is niet zeker, maar gemeenten verspreid over het land zeggen tegen de NOS dat bewoners in ieder geval minder overlast ervaren. Tegelijkertijd zijn er ook plaatsen waar juist meer overlast wordt geregistreerd. Voorbeelden van gemeenten waar het ",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645746",
+     "link": "https://nos.nl/l/2645801",
      "bron": "NOS",
-     "tijd": "14:07",
-     "sorteer": "2026-12-29T14:07:46+01:00"
+     "tijd": "22:22",
+     "sorteer": "2026-12-29T22:22:59+01:00"
     },
     {
-     "titel": "OM: verdachte schoot cipier Marcel (61) niet in opwelling dood op terras Amsterdam",
-     "context": "Amin D. handelde niet in een opwelling toen hij op vrijdag 25 september de 61-jarige gevangenbewaarder Marcel doodschoot op een terras in Amsterdam-Noord. Dat denkt het Openbaar Ministerie en de rechtbank in Amsterdam ziet er genoeg aanwijzingen voor. Vandaag begon de rechtszaak tegen de 37-jarige verdachte. Het slachtoffer was een medewerker van het Justitieel Complex Zaanstad, waar D. in 2021 en",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2645737",
-     "bron": "NOS",
-     "tijd": "13:07",
-     "sorteer": "2026-12-29T13:07:12+01:00"
-    },
-    {
-     "titel": "Traanwater en luchtdrukwapens voor politie tijdens oud en nieuw. Wat kunnen ze ermee?",
+     "titel": "Aantal ontheffingen voor vuurwerk opgelopen tot zo’n zeventig",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/binnenland/traanwater-en-luchtdrukwapens-voor-politie-tijdens-oud-en-nieuw-wat-kunnen-ze-ermee~b979fdb8/",
+     "link": "https://www.volkskrant.nl/binnenland/aantal-ontheffingen-voor-vuurwerk-opgelopen-tot-zo-n-zeventig~b3e53590/",
      "bron": "de Volkskrant",
-     "tijd": "17:25",
-     "sorteer": "2026-12-29T16:25:00+00:00"
+     "tijd": "05:41",
+     "sorteer": "2026-12-30T04:41:56+00:00"
     },
     {
-     "titel": "Duitsland rekende op flinke toestroom Nederlanders bij vuurwerkverkoop, maar dat viel mee",
+     "titel": "2026 in grafieken: Trumps oorlogszucht, Palestijns leed, het wankele kabinet en de opmars van AI",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/binnenland/duitsland-rekende-op-flinke-toestroom-nederlanders-bij-vuurwerkverkoop-maar-dat-viel-mee~bc9928de/",
+     "link": "https://www.volkskrant.nl/binnenland/2026-in-grafieken-trumps-oorlogszucht-palestijns-leed-het-wankele-kabinet-en-de-opmars-van-ai~b7fed29c/",
      "bron": "de Volkskrant",
-     "tijd": "15:34",
-     "sorteer": "2026-12-29T14:34:00+00:00"
+     "tijd": "20:21",
+     "sorteer": "2026-12-29T19:21:00+00:00"
     },
     {
-     "titel": "Als Defensie meer vrouwen wil, moet er iets veranderen. ‘Alles is hier nog rond de man gebouwd’",
+     "titel": "Vuurwerkverbod, en nu? Drie initiatieven voor een vrolijk uiteinde",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.trouw.nl/binnenland/als-defensie-meer-vrouwen-wil-moet-er-iets-veranderen-alles-is-hier-nog-rond-de-man-gebouwd~bac3d0d8/",
+     "link": "https://www.trouw.nl/binnenland/vuurwerkverbod-en-nu-drie-initiatieven-voor-een-vrolijk-uiteinde~be0ed347/",
      "bron": "Trouw",
-     "tijd": "08:54",
-     "sorteer": "2026-12-29T07:54:00+00:00"
+     "tijd": "22:00",
+     "sorteer": "2026-12-29T21:00:38+00:00"
     }
    ]
   },
@@ -238,6 +207,42 @@
    "emoji": "📍",
    "items": [
     {
+     "titel": "Fan in speciale trui bezoekt het tiende W.G. van de Hulstfestival in Hasselt",
+     "context": "Dik 131 kilometer heen en terug. Jan van de Wal is helemaal uit het Groningse Uithuizermeeden gekomen naar het W.G. van de Hulstfestival in Hasselt.",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/zwartewaterland/fan-in-speciale-trui-bezoekt-het-tiende-w-g-van-de-hulstfestival-in-hasselt~a6d8bd58/",
+     "bron": "de Stentor",
+     "tijd": "21:56",
+     "sorteer": "2026-12-29T20:56:56+00:00"
+    },
+    {
+     "titel": "‘Linksbuiten’ Julian Lelieveld geniet in Polen: ‘In het Pools kan ik nog net een koffietje bestellen’",
+     "context": "Anderhalf jaar achter de rug, nog anderhalf jaar voor de boeg. Julian Lelieveld hoor je niet klagen over zijn avontuur bij Wisla Krakau, een van de meest roemruchte clubs van Polen. De Hattemer werd er kampioen, werd voor de tweede keer vader. En hij won de derby tegen Cracovia, in de heetste wedstrijd van het seizoen.",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/voetbal/linksbuiten-julian-lelieveld-geniet-in-polen-in-het-pools-kan-ik-nog-net-een-koffietje-bestellen~a4ef05c6/",
+     "bron": "de Stentor",
+     "tijd": "20:00",
+     "sorteer": "2026-12-29T19:00:26+00:00"
+    },
+    {
+     "titel": "Hoe spreek jij Bathmen, Wijthmen en Bussloo uit? ‘Logisch is het allemaal niet’",
+     "context": "Heet Bathmen alleen Battem voor wie er woont? Of vindt Battem dat Bathmen altijd Battem (of juist Battum) zou moeten zijn? Bussloo is voor velen Bússloo, maar dan ligt volgens het dorp de klemtoon fout. En los van goed of fout: hoe zwaar wordt er aan getild?",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/deventer/hoe-spreek-jij-bathmen-wijthmen-en-bussloo-uit-logisch-is-het-allemaal-niet~ae8fed56/",
+     "bron": "de Stentor",
+     "tijd": "20:00",
+     "sorteer": "2026-12-29T19:00:00+00:00"
+    },
+    {
+     "titel": "Oliemolen is 250 jaar oud, vrijwilligers houden een uitbreiding van stadion scherp in de gaten",
+     "context": "Oliemolen De Passiebloem in Zwolle bestaat 250 jaar. In het verleden dreigde de molen te verdwijnen en ook nu doemt er nog steeds gevaar op. „We hopen dat de molen er over 250 jaar nog steeds staat.”",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/zwolle/oliemolen-is-250-jaar-oud-vrijwilligers-houden-een-uitbreiding-van-stadion-scherp-in-de-gaten~a645c498/",
+     "bron": "de Stentor",
+     "tijd": "19:00",
+     "sorteer": "2026-12-29T18:00:40+00:00"
+    },
+    {
      "titel": "Relatie voorbij, maar samenwonen niet: ex-geliefden delen hun erf nu met nieuwe partner en ouders",
      "context": "Hun relatie strandde, maar vertrekken? Geen denken aan. Sander en Charlotte waren 10 jaar samen, maar te verknocht aan hun stekje bij Zwolle om te vertrekken. Dus bleven ze er wonen. Nu delen ze het erf met Sanders nieuwe partner en zijn ouders.",
      "rubrieken": [],
@@ -245,42 +250,6 @@
      "bron": "de Stentor",
      "tijd": "17:00",
      "sorteer": "2026-12-29T16:00:21+00:00"
-    },
-    {
-     "titel": "Stemmen maar: waar in Zwolle haal jij de allerlekkerste oliebollen?",
-     "context": "Over smaak valt niet te twisten, maar we... of eigenlijk jullie doen het wel: bij welke oliebollenkraam in Zwolle haal jij de lekkerste oliebollen?",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/zwolle/stemmen-maar-waar-in-zwolle-haal-jij-de-allerlekkerste-oliebollen~af3a47b6/",
-     "bron": "de Stentor",
-     "tijd": "16:53",
-     "sorteer": "2026-12-29T15:53:40+00:00"
-    },
-    {
-     "titel": "Agent rijdt met 111 km/u door rood en veroorzaakt ernstig ongeluk: rechter straft hem veel zwaarder dan OM wilde",
-     "context": "Politieagent T.V. uit Zwolle is veroordeeld voor een ernstig verkeersongeval in Apeldoorn. Zonder zwaailicht en sirene reed hij met 111 kilometer per uur door rood en ramde hij een Tesla. De rechter rekent hem dat zwaar aan.",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/apeldoorn/agent-rijdt-met-111-km-u-door-rood-en-veroorzaakt-ernstig-ongeluk-rechter-straft-hem-veel-zwaarder-dan-om-wilde~a3c80afa/",
-     "bron": "de Stentor",
-     "tijd": "16:45",
-     "sorteer": "2026-12-29T15:45:00+00:00"
-    },
-    {
-     "titel": "’s Nachts raken putdeksels zoek in deze straat: ‘Als er iemand in valt, vergeef je jezelf dat niet’",
-     "context": "Het zoontje (2) van Niek Jager uit Hattem valt bijna in een open put als hij door zijn eigen buurt loopt. Het blijkt geen op zichzelf staand incident: dagen achtereen verdwijnen putdeksels in dezelfde buurt. Bewoners waarschuwen nu.",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/hattem/s-nachts-raken-putdeksels-zoek-in-deze-straat-als-er-iemand-in-valt-vergeef-je-jezelf-dat-niet~a41bae91/",
-     "bron": "de Stentor",
-     "tijd": "16:00",
-     "sorteer": "2026-12-29T15:00:00+00:00"
-    },
-    {
-     "titel": "Pianist Rik viert zijn verjaardag én zijn kater op nieuwjaarsdag in Kampen",
-     "context": "De kater van de oudejaarsavond verwerken op nieuwjaarsdag met het ‘katerconcert’ van de Bigband Kampen: in 2027 kan dat voor (ongeveer, dan) de vijftigste keer. Op 1 januari staan de deuren van de Stadsgehoorzaal vanaf 15.30 uur open voor het gratis concert.",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/kampen/pianist-rik-viert-zijn-verjaardag-en-zijn-kater-op-nieuwjaarsdag-in-kampen~ad288642/",
-     "bron": "de Stentor",
-     "tijd": "13:00",
-     "sorteer": "2026-12-29T12:00:00+00:00"
     },
     {
      "titel": "LINEA REKTA brengt verhaal over fascisme en extremisme naar Zwolse Spoorzone",
@@ -358,7 +327,7 @@
    "emoji": "⚽",
    "items": [],
    "voetbal": {
-    "bijgewerkt": "18:00",
+    "bijgewerkt": "07:00",
     "uitslagen": [],
     "stand": [
      {
@@ -515,30 +484,6 @@
    "emoji": "🌿",
    "items": [
     {
-     "titel": "Natuurjournaal 29 december 2026",
-     "toelichting": "Oranje boven, op en onder met oranje druppelzwam en gewoon meniezwammetje.",
-     "bron": "Nature Today",
-     "tijd": "06:45",
-     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36218",
-     "sorteer": "2026-12-29T05:45:00+00:00"
-    },
-    {
-     "titel": "Samenwerken voor meer vis in het IJsselmeergebied",
-     "toelichting": "Na jaren van achteruitgang is de visstand in het IJsselmeer bijna weer terug op het niveau van rond de eeuwwisseling. Een belangrijke reden: de drastische beperking van de visserij. “En het mooie is dat dit uiteindelijk ",
-     "bron": "Nature Today",
-     "tijd": "07:00",
-     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36232",
-     "sorteer": "2026-12-29T06:00:00+00:00"
-    },
-    {
-     "titel": "Klimmen, klauteren en verstoppertje spelen op het groene schoolplein",
-     "toelichting": "Waar kinderen op het betegelde schoolplein eerst vooral rondfietsten, spelen ze tegenwoordig in de wilgenhut, springen ze van grote keien en verstoppen ze zich achter de struiken. Directeur Bouline Lindemulder van basiss",
-     "bron": "Nature Today",
-     "tijd": "12:00",
-     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36192",
-     "sorteer": "2026-12-29T11:00:00+00:00"
-    },
-    {
      "titel": "Wat er voor de geboorte gebeurt in bloedstamcellen kan kinderleukemie helpen verklaren",
      "toelichting": "Bloedstamcellen beschermen zich voor de geboorte heel anders dan erna, zo blijkt uit onderzoek bij muizen. Ze maken dan ruim zes keer zoveel eiwitten als bij volwassen dieren en hebben een eigen manier om die stress op t",
      "bron": "Scientias",
@@ -553,41 +498,43 @@
    "emoji": "🌤️",
    "items": [],
    "weer": {
-    "nu": 7.5,
-    "gevoel": 4.9,
+    "nu": 9.5,
+    "gevoel": 6.8,
     "wind": "ZW 3",
     "station": "Heino",
-    "bericht": "Vanavond is het op veel plekken nog droog, maar vannacht gaat het regenen. Het koelt af tot 7-9 graden. Morgen bewolking en flink wat regen, vooral in het zuidoosten.",
-    "vandaag": "Vanavond is het op veel plekken nog droog, maar vannacht gaat het regenen. Vanavond neemt de bewolking verder toe en begint het in het westen te regenen.",
-    "temperatuur": "Het koelt af tot 7-9 graden.",
+    "bericht": "Een koufront trekt vandaag langzaam over het land naar het zuidoosten en brengt op veel plaatsen een bewolkt weerbeeld en perioden met regen. In het noordwesten zijn er later ook lange droge perioden.Vanochtend is het bewolkt en zijn er perioden met regen. Later wordt het in het noordwesten en mogelijk ook noorden van het land een tijdlang droog.",
+    "vandaag": "Een koufront trekt vandaag langzaam over het land naar het zuidoosten en brengt op veel plaatsen een bewolkt weerbeeld en perioden met regen. Vanochtend is het bewolkt en zijn er perioden met regen.",
+    "temperatuur": "",
     "zwolle": {
-     "zin": "Voor Zwolle zelf: lichte motregen, 6 tot 9 graden, 58% kans op neerslag, wind uit het zuidwesten, kracht 4.",
-     "max": 9,
+     "zin": "Voor Zwolle zelf: regen, 6 tot 10 graden, 100% kans op neerslag, wind uit het zuidwesten, kracht 5.",
+     "max": 10,
      "min": 6,
-     "regenkans": 58,
-     "omschrijving": "lichte motregen"
+     "regenkans": 100,
+     "omschrijving": "regen"
     },
-    "vooruit": "Eerst zacht, grijs en regenachtig. Vanaf Oudejaarsdag wat kouder met af en toe zon en enkele (winterse) buien. In de nachten geleidelijk een toenemende kans op lichte vorst met plaatselijk kans op gladheid.",
-    "omslag": null,
+    "vooruit": "Geleidelijk wat kouder met vanaf het weekeinde in de nacht en ochtend landinwaarts kans op lichte vorst en gladheid. Verder af en toe zon, enkele (winterse) buien en op Nieuwjaarsdag mogelijk enkele uren natte sneeuw.",
+    "omslag": "Nachtvorst in aantocht: zondag tot 0 graden.",
     "min": "5",
-    "max": "9",
+    "max": "10",
     "regenkans": 100,
     "zonkans": 0,
     "omschrijving": "Zwaar bewolkt en regen",
     "morgen": {
-     "omschrijving": "Zwaar bewolkt en regen",
-     "min": "5",
-     "max": "10",
+     "omschrijving": "Afwisselend bewolkt met (mogelijk) wat lichte regen",
+     "min": "4",
+     "max": "6",
      "regenkans": 100
     }
    }
   }
  ],
  "status": {
-  "ronde": "Avondbriefing",
-  "opgehaald": "18:00",
-  "blokken": 8,
-  "berichten": 30,
-  "problemen": []
+  "ronde": "Ochtendbriefing",
+  "opgehaald": "07:00",
+  "blokken": 7,
+  "berichten": 25,
+  "problemen": [
+   "Nature Today: timeout"
+  ]
  }
 }
