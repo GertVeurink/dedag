@@ -62,10 +62,475 @@
    "aantal": 2
   },
   {
+   "id": "overzicht",
+   "emoji": "🗓️",
+   "items": [],
+   "titel": "Het jaar 2026",
+   "aantal": "top 10",
+   "overzicht": {
+    "id": "2026-12",
+    "soort": "jaar",
+    "titel": "2026",
+    "maand": "december 2026",
+    "van": "2026-01-01",
+    "tm": "2026-12-31",
+    "tot": "2027-01-15",
+    "cijfers": {
+     "dagen": 70,
+     "koppen": 4491,
+     "vanaf": "2026-10-22",
+     "drukste": "2026-10-29",
+     "drukste_koppen": 85,
+     "bronnen": 12,
+     "bron": "NOS"
+    },
+    "top": [
+     {
+      "naam": "Oorlog in Oekraïne",
+      "zin": "Russische aanvallen en Oekraïense tegenaanvallen gingen door, met overleg in Abu Dhabi en een kort kerstbestand.",
+      "dagen": 61,
+      "bronnen": [
+       {
+        "titel": "Gesprekken over oorlog in Oekraïne van start in Abu Dhabi, Europa aan de zijlijn",
+        "bron": "NOS",
+        "link": "https://nos.nl/l/2638826"
+       },
+       {
+        "titel": "Trump: gevechtspauzes afgesproken rond Kerst en Nieuwjaar in Oekraïne",
+        "bron": "NOS",
+        "link": "https://nos.nl/l/2643434"
+       },
+       {
+        "titel": "Rusland valt Kyiv aan met raketten kort na aflopen kerstbestand",
+        "bron": "NOS",
+        "link": "https://nos.nl/l/2645367"
+       }
+      ]
+     },
+     {
+      "naam": "Iran-oorlog en Hormuz",
+      "zin": "De VS vielen Iraanse doelen aan en in de Straat van Hormuz raakten keer op keer tankers in brand.",
+      "dagen": 36,
+      "bronnen": [
+       {
+        "titel": "VS voeren reeks aanvallen uit op Iraans eiland Qeshm, vijf explosies gehoord",
+        "bron": "Trouw",
+        "link": "https://www.trouw.nl/buitenland/live-oorlog-midden-oosten-vs-voeren-reeks-aanvallen-uit-op-iraans-eiland-qeshm-vijf-explosies-gehoord~b4cda6da/"
+       },
+       {
+        "titel": "Iran: twee olietankers in brand door mijnen in Straat van Hormuz",
+        "bron": "Trouw",
+        "link": "https://www.trouw.nl/buitenland/live-oorlog-midden-oosten-iran-twee-olietankers-in-brand-door-mijnen-in-straat-van-hormuz~b4cda6da/"
+       },
+       {
+        "titel": "Iran valt twee tankers in Hormuz aan, hoogste aantal maandelijkse aanvallen sinds begin oorlog",
+        "bron": "de Volkskrant",
+        "link": "https://www.volkskrant.nl/buitenland/iran-valt-twee-tankers-in-hormuz-aan-hoogste-aantal-maandelijkse-aanvallen-sinds-begin-oorlog~b7968ae6/"
+       }
+      ]
+     },
+     {
+      "naam": "Eerste vuurwerkverbod",
+      "zin": "Nederland bereidde zich voor op de eerste jaarwisseling met vuurwerkverbod, met veel vondsten van illegaal vuurwerk.",
+      "dagen": 34,
+      "bronnen": [
+       {
+        "titel": "Politie houdt rekening met zware jaarwisseling, juist vanwege vuurwerkverbod",
+        "bron": "NOS",
+        "link": "https://nos.nl/l/2643886"
+       },
+       {
+        "titel": "Ruime steun voor vuurwerkverbod, een op de tien blijft afsteken",
+        "bron": "NOS",
+        "link": "https://nos.nl/l/2644043"
+       },
+       {
+        "titel": "Aanloop naar eerste oud en nieuw met vuurwerkverbod: minder overlast, maar niet overal",
+        "bron": "NOS",
+        "link": "https://nos.nl/l/2645801"
+       }
+      ]
+     },
+     {
+      "naam": "PEC Zwolle en Pastoor",
+      "zin": "Na een bekerblamage stelde PEC Zwolle Alex Pastoor aan als nieuwe trainer.",
+      "dagen": 27,
+      "bronnen": [
+       {
+        "titel": "Fluitconcert voor PEC Zwolle, dat beschamend onderuit gaat in de beker: ‘Intensiteit zit tussen je oren’",
+        "bron": "de Stentor",
+        "link": "https://www.destentor.nl/pec-zwolle/fluitconcert-voor-pec-zwolle-dat-beschamend-onderuit-gaat-in-de-beker-intensiteit-zit-tussen-je-oren~a4c609e1/"
+       },
+       {
+        "titel": "Met Alex Pastoor haalt PEC Zwolle een trainer binnen die weet hoe je een club in moeilijke tijden op de rails krijgt",
+        "bron": "de Stentor",
+        "link": "https://www.destentor.nl/pec-zwolle/met-alex-pastoor-haalt-pec-zwolle-een-trainer-binnen-die-weet-hoe-je-een-club-in-moeilijke-tijden-op-de-rails-krijgt~a472aa72/"
+       },
+       {
+        "titel": "Alex Pastoor is begonnen aan zijn klus bij PEC Zwolle: dit is waarom de club hem aanstelde",
+        "bron": "de Stentor",
+        "link": "https://www.destentor.nl/pec-zwolle/alex-pastoor-is-begonnen-aan-zijn-klus-bij-pec-zwolle-dit-is-waarom-de-club-hem-aanstelde~a784751f/"
+       }
+      ]
+     },
+     {
+      "naam": "Formatie in Israël",
+      "zin": "Na onbesliste verkiezingen vormde Eisenkot een minderheidskabinet, waarna aanhangers van Netanyahu demonstreerden.",
+      "dagen": 25,
+      "bronnen": [
+       {
+        "titel": "Eisenkot heeft Israëlisch minderheidskabinet rond, einde premierschap Netanyahu dichtbij",
+        "bron": "NOS",
+        "link": "https://nos.nl/l/2642642"
+       },
+       {
+        "titel": "Israël heeft een nieuwe regering, wat gaat premier Eisenkot anders doen?",
+        "bron": "NOS",
+        "link": "https://nos.nl/l/2643266"
+       },
+       {
+        "titel": "Weer geweld bij anti-Eisenkot-betoging in Tel Aviv, tientallen gewonden",
+        "bron": "NOS",
+        "link": "https://nos.nl/l/2645448"
+       }
+      ]
+     },
+     {
+      "naam": "Kabinetscrisis Jetten",
+      "zin": "De coalitie botste over het belastingplan en box 3, raakte in crisis en riep Buma te hulp.",
+      "dagen": 20,
+      "bronnen": [
+       {
+        "titel": "Coalitiepartijen onderling eens over belastingplan en box 3, vanochtend extra ministerraad",
+        "bron": "NOS politiek",
+        "link": "https://nos.nl/l/2637791"
+       },
+       {
+        "titel": "Crisisoverleg Jetten over toekomst coalitie, wachten op duidelijkheid VVD",
+        "bron": "NOS politiek",
+        "link": "https://nos.nl/l/2639247"
+       },
+       {
+        "titel": "Coalitie gaat ondanks verwijten met zijn drieën verder, hulp Buma ingeroepen",
+        "bron": "NOS politiek",
+        "link": "https://nos.nl/l/2639792"
+       }
+      ]
+     },
+     {
+      "naam": "Affaire Nvidia-topman Huang",
+      "zin": "Nvidia-topman Huang stapte op na een affaire met een vrouw met banden met een spionagedienst en moest in het Congres getuigen.",
+      "dagen": 18,
+      "bronnen": [
+       {
+        "titel": "Nvidia en topman Huang aangeklaagd in verband met spionagezaak, Trump neemt het voor hem op",
+        "bron": "de Volkskrant",
+        "link": "https://www.volkskrant.nl/buitenland/nvidia-en-topman-huang-aangeklaagd-in-verband-met-spionagezaak-trump-neemt-het-voor-hem-op~badee4af/"
+       },
+       {
+        "titel": "Opgestapte Nvidia-topman moet getuigen voor Senaat om affaires",
+        "bron": "NOS",
+        "link": "https://nos.nl/l/2639261"
+       },
+       {
+        "titel": "Nvidia-baas elf uur verhoord in Congres, geeft toe dat chips naar China zijn doorgesluisd",
+        "bron": "NOS",
+        "link": "https://nos.nl/l/2641918"
+       }
+      ]
+     },
+     {
+      "naam": "Asielopvang Zwolle e.o.",
+      "zin": "Zwolle moet 185 extra asielzoekers opvangen en ook Hattem en Heino kregen opgaven.",
+      "dagen": 18,
+      "bronnen": [
+       {
+        "titel": "College Zwolle hakt knoop door: AZC Meeuwenlaan blijft langer open",
+        "bron": "Weblog Zwolle",
+        "link": "https://1zwolle.nl/nieuws/213746/college-zwolle-hakt-knoop-door-azc-meeuwenlaan-blijft-langer-open.html"
+       },
+       {
+        "titel": "COA draait bij: toch 140 minderjarige vluchtelingen naar Summercamp Heino",
+        "bron": "de Stentor",
+        "link": "https://www.destentor.nl/olst-wijhe/coa-draait-bij-toch-140-minderjarige-vluchtelingen-naar-summercamp-heino~a53377ee/"
+       },
+       {
+        "titel": "Zwolle moet meer plekken regelen voor asielzoekers",
+        "bron": "Weblog Zwolle",
+        "link": "https://1zwolle.nl/nieuws/220371/zwolle-moet-meer-plekken-regelen-voor-asielzoekers.html"
+       }
+      ]
+     },
+     {
+      "naam": "Gaza na het bestand",
+      "zin": "Israël bleef aanvallen in Gaza uitvoeren ondanks het bestand, terwijl een stabilisatiemacht werd voorbereid.",
+      "dagen": 18,
+      "bronnen": [
+       {
+        "titel": "Zeker zes doden bij Israëlische aanval op ziekenhuis in Khan Younis in Gaza",
+        "bron": "de Volkskrant",
+        "link": "https://www.volkskrant.nl/buitenland/israel-hamas-iran-gaza-hormuz-trump~b65f9edd/"
+       },
+       {
+        "titel": "Grondtroepen Israël dringen verder door in Gaza, ondanks bestand",
+        "bron": "de Volkskrant",
+        "link": "https://www.volkskrant.nl/buitenland/grondtroepen-israel-dringen-verder-door-in-gaza-ondanks-bestand~bd96d2f5/"
+       },
+       {
+        "titel": "Stabilisatiemacht in Gaza zet komende maanden eerste 500 manschappen in",
+        "bron": "de Volkskrant",
+        "link": "https://www.volkskrant.nl/buitenland/stabilisatiemacht-in-gaza-zet-komende-maanden-eerste-500-manschappen-in~bf49a3cc/"
+       }
+      ]
+     },
+     {
+      "naam": "Verkiezingen en ommekeer Servië",
+      "zin": "De studentenbeweging won de verkiezingen in Servië, Vucic erkende zijn nederlaag en een munitiefabriek ontplofte.",
+      "dagen": 15,
+      "bronnen": [
+       {
+        "titel": "Afgetreden president Vucic erkent nederlaag: studentenbeweging wint verkiezingen Servië",
+        "bron": "NOS",
+        "link": "https://nos.nl/l/2636669"
+       },
+       {
+        "titel": "Servië schroeft veiligheidsmaatregelen op, dodental van explosies naar 14",
+        "bron": "NOS",
+        "link": "https://nos.nl/l/2643717"
+       },
+       {
+        "titel": "Studentenlijst Servië draagt voormalig hoofd nationale bank voor als premier",
+        "bron": "NOS",
+        "link": "https://nos.nl/l/2645103"
+       }
+      ]
+     }
+    ],
+    "blokken": [
+     {
+      "blok": "Internationaal",
+      "naam": "Oorlog in Oekraïne",
+      "dagen": 59
+     },
+     {
+      "blok": "Nationaal",
+      "naam": "Eerste vuurwerkverbod",
+      "dagen": 26
+     },
+     {
+      "blok": "Zwolle en omgeving",
+      "naam": "PEC Zwolle en Pastoor",
+      "dagen": 27
+     }
+    ],
+    "_uitleg": "Met de hand uitgezocht op 31 december 2026 uit jaaroverzichten en nieuwsberichten, want de briefings van voor december waren niet meer bewaard. De volgorde is een keuze, geen telling.",
+    "hele_periode": true,
+    "jaartop_hoe": "Gekozen uit jaaroverzichten, niet geteld",
+    "jaartop": [
+     {
+      "naam": "De oorlog met Iran",
+      "zin": "Op 28 februari vielen de VS en Israël Iran aan. Het bestand van april hield geen stand, en in december werden er nog steeds schepen geraakt bij Hormuz.",
+      "bronnen": [
+       {
+        "bron": "Al Jazeera",
+        "titel": "Twee schepen aangevallen bij Hormuz",
+        "link": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant"
+       },
+       {
+        "bron": "Wikipedia",
+        "titel": "Het bestand in de Iran-oorlog",
+        "link": "https://en.wikipedia.org/wiki/2026_Iran_war_ceasefire"
+       }
+      ]
+     },
+     {
+      "naam": "Het kabinet-Jetten",
+      "zin": "Op 23 februari begon een minderheidskabinet van D66, VVD en CDA. In november haalde het Belastingplan het met 76 tegen 74 stemmen.",
+      "bronnen": [
+       {
+        "bron": "NOS",
+        "titel": "Kabinet-Jetten officieel beëdigd",
+        "link": "https://nos.nl/artikel/2603685-kabinet-jetten-officieel-beedigd-en-kan-aan-de-slag"
+       },
+       {
+        "bron": "Salaris Vanmorgen",
+        "titel": "Belastingplan aangenomen",
+        "link": "https://www.salarisvanmorgen.nl/2026/11/13/pakket-belastingplan-2027-aangenomen-door-tweede-kamer/"
+       }
+      ]
+     },
+     {
+      "naam": "Code rood voor hitte",
+      "zin": "Op 26 juni gaf het KNMI voor het eerst code rood voor extreme hitte. In Ell werd het 39,4 graden, een junirecord.",
+      "bronnen": [
+       {
+        "bron": "KNMI",
+        "titel": "2026: van gladheid en sneeuw naar extreme hitte",
+        "link": "https://www.knmi.nl/over-het-knmi/nieuws/weeroverzicht-2026"
+       }
+      ]
+     },
+     {
+      "naam": "De Democraten winnen",
+      "zin": "Bij de Amerikaanse verkiezingen van 3 november wonnen de Democraten het Huis en de Senaat.",
+      "bronnen": [
+       {
+        "bron": "CNBC",
+        "titel": "Uitslagen van de midterms",
+        "link": "https://www.cnbc.com/2026/11/04/2026-midterm-election-results-live-updates.html"
+       }
+      ]
+     },
+     {
+      "naam": "Oekraïne, het vijfde jaar",
+      "zin": "De oorlog ging door, zonder vredesakkoord. In december wisselden beide landen elk 1.002 krijgsgevangenen uit, de grootste ruil tot dan toe.",
+      "bronnen": [
+       {
+        "bron": "VRT",
+        "titel": "Grootste ruil in bijna vijf jaar oorlog",
+        "link": "https://www.vrt.be/vrtnws/nl/2026/12/15/oekraine-rusland-gevangenenruil/"
+       }
+      ]
+     },
+     {
+      "naam": "De VS pakken Maduro op",
+      "zin": "In januari namen Amerikaanse troepen de Venezolaanse president en zijn vrouw gevangen.",
+      "bronnen": [
+       {
+        "bron": "Channel 4 News",
+        "titel": "Jaaroverzicht, deel 1",
+        "link": "https://channel4news.substack.com/p/2026-year-in-review-part-one"
+       }
+      ]
+     },
+     {
+      "naam": "Ebola in Congo",
+      "zin": "De WHO riep op 17 mei een internationale noodsituatie uit. Het werd de grootste uitbraak die Congo ooit meldde.",
+      "bronnen": [
+       {
+        "bron": "WHO",
+        "titel": "Ebola door het Bundibugyo-virus",
+        "link": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON614"
+       }
+      ]
+     },
+     {
+      "naam": "Twintig medailles",
+      "zin": "TeamNL won op de Winterspelen in Italië 10 keer goud, 7 keer zilver en 3 keer brons.",
+      "bronnen": [
+       {
+        "bron": "TeamNL",
+        "titel": "Alle medailles van Milaan",
+        "link": "https://www.teamnl.org/artikelen/2026/02/alle-medailles-van-teamnl-op-de-winterspelen-in-milaan"
+       }
+      ]
+     },
+     {
+      "naam": "Lokale partijen groeien",
+      "zin": "Bij de gemeenteraadsverkiezingen van 18 maart ging een derde van de stemmen naar lokale lijsten. De opkomst was 53,75 procent.",
+      "bronnen": [
+       {
+        "bron": "Kiesraad",
+        "titel": "Uitslag gemeenteraden 2026",
+        "link": "https://www.verkiezingsuitslagen.nl/verkiezingen/detail/GR20260318"
+       }
+      ]
+     },
+     {
+      "naam": "Weer naar de maan",
+      "zin": "In april vlogen vier astronauten met Artemis II om de maan, voor het eerst sinds 1972.",
+      "bronnen": [
+       {
+        "bron": "Channel 4 News",
+        "titel": "Jaaroverzicht, deel 1",
+        "link": "https://channel4news.substack.com/p/2026-year-in-review-part-one"
+       }
+      ]
+     }
+    ],
+    "streek_titel": "Zwolle in 2026",
+    "streek": [
+     {
+      "naam": "Winters begin",
+      "zin": "In januari lag Zwolle onder de sneeuw en vielen veel treinen uit.",
+      "bronnen": [
+       {
+        "bron": "RTV Focus",
+        "titel": "Winters begin",
+        "link": "https://www.rtvfocuszwolle.nl/zwolle-onder-een-witte-deken-stad-piept-en-kraakt-maar-geniet-van-winterweer/"
+       }
+      ]
+     },
+     {
+      "naam": "Swollwacht de grote winnaar",
+      "zin": "De partij ging in maart van drie naar acht zetels in de gemeenteraad.",
+      "bronnen": [
+       {
+        "bron": "RTV Focus",
+        "titel": "Swollwacht de grote winnaar",
+        "link": "https://www.rtvfocuszwolle.nl/uitslag-gemeenteraadsverkiezingen-zwolle-2026-swollwacht-grote-winnaar-coalitie-krijgt-klap/"
+       }
+      ]
+     },
+     {
+      "naam": "De halve marathon terug",
+      "zin": "Bijna vijfduizend lopers in juni, na de afgelasting van 2025.",
+      "bronnen": [
+       {
+        "bron": "RTV Focus",
+        "titel": "De halve marathon terug",
+        "link": "https://www.rtvfocuszwolle.nl/vincent-kiptoo-wint-halve-marathon-zwolle-2026/"
+       }
+      ]
+     },
+     {
+      "naam": "Spoolderbergbrug weer open",
+      "zin": "Op 13 juli, twee weken eerder dan gepland.",
+      "bronnen": [
+       {
+        "bron": "ZwolleZuidNieuws",
+        "titel": "Spoolderbergbrug weer open",
+        "link": "https://zwollezuidnieuws.nl/nieuws/8271-spoolderbergbrug-gaat-maandag-weer-open-twee-weken-eerder-dan-gepland"
+       }
+      ]
+     },
+     {
+      "naam": "Luttenbergstraat dicht",
+      "zin": "Sinds 26 oktober, voor de bouw van een nieuwe mobiliteitshub.",
+      "bronnen": [
+       {
+        "bron": "RTV Focus",
+        "titel": "Luttenbergstraat dicht",
+        "link": "https://www.rtvfocuszwolle.nl/laatste-autos-luttenbergstraat-zwolle-afgesloten-2026/"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
    "id": "internationaal",
    "titel": "Internationaal",
    "emoji": "🌍",
    "items": [
+    {
+     "titel": "Brits gezin mag geen dieren meer houden na verwaarlozen van ruim tachtig honden",
+     "context": "Een Brits gezin heeft een levenslang verbod op het houden van dieren gekregen, na het verwaarlozen van ruim tachtig honden en twee katten. De dieren leefden in vieze omstandigheden en hadden te weinig voedsel en water. Sommige honden hadden geïnfecteerde wonden. Eén hond had een onbehandelde gebroken poot. De rechter oordeelde gisteren dat het echtpaar, Delphine (60) en David (61) Parkes, en hun 2",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2646003",
+     "bron": "NOS",
+     "tijd": "14:58",
+     "sorteer": "2026-12-31T14:58:56+01:00"
+    },
+    {
+     "titel": "Trump ondertekent wet die Chinese auto's tot minstens 2042 in de ban doet",
+     "context": "President Trump heeft een wet ondertekend die de import en verkoop van Chinese auto's in de VS tot 2042 verbiedt. Naast deze wet voor personenauto's, wordt een verbod op de import van zware vrachtwagens en bussen uit China verlengd tot 2032. Congresleden maakten zich zorgen dat de auto-import uit China een bedreiging zou kunnen vormen voor de werkgelegenheid in de VS. Als Chinese autofabrikanten e",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2645991",
+     "bron": "NOS",
+     "tijd": "13:36",
+     "sorteer": "2026-12-31T13:36:21+01:00"
+    },
     {
      "titel": "Ethiopië beschuldigt Sudan van aanval op grensdorp met burgerslachtoffers",
      "context": "In de grensregio tussen Ethiopië en Sudan zijn opnieuw dodelijke beschietingen gemeld. De Ethiopische regering beschuldigt het Sudanese regeringsleger ervan een Ethiopisch dorp te hebben aangevallen. Daarbij zouden talloze burgerslachtoffers zijn gevallen. De Sudanese autoriteiten doen de aantijgingen af als onzin. De militaire spanningen tussen de twee buurlanden zijn recent hoog opgelopen . Er z",
@@ -77,7 +542,7 @@
     },
     {
      "titel": "Man schiet Roma meisje (9) dood in Hongarije, had mogelijk racistisch motief",
-     "context": "In het westen van Hongarije is gisteravond een 9-jarige meisje doodgeschoten. Het slachtoffer was volgens premier Magyar afkomstig uit de Roma gemeenschap, de grootste etnische minderheid van het land. Een 56-jarige man is opgepakt als verdachte. Magyar zegt op sociale media dat de schutter mogelijk een racistisch motief had. De 56-jarige zou voorafgaand aan de schietpartij racistische bedreiginge",
+     "context": "In het westen van Hongarije is gisteravond een 9-jarig meisje doodgeschoten. Het slachtoffer was volgens premier Magyar afkomstig uit de Roma gemeenschap, de grootste etnische minderheid van het land. Een 56-jarige man is opgepakt als verdachte. Magyar zegt op sociale media dat de schutter mogelijk een racistisch motief had. De 56-jarige zou voorafgaand aan de schietpartij racistische bedreigingen",
      "rubrieken": [],
      "link": "https://nos.nl/l/2645966",
      "bron": "NOS",
@@ -85,8 +550,8 @@
      "sorteer": "2026-12-31T09:59:23+01:00"
     },
     {
-     "titel": "Tientallen doden en vermisten in Indiaas dorp na lawine, hoop op overlevenden klein",
-     "context": "In een dorp in het Indiase deel van Kasjmir worden tientallen mensen vermist na een lawine. In het afgelegen dorp Sheikh zijn huizen bedolven onder de sneeuw. Er zijn al 28 lichamen geborgen en de lokale autoriteiten zeggen dat de hoop op het vinden van overlevenden erg klein is. In het Himalayagebied is de afgelopen dagen veel sneeuw gevallen. In Noord-India heeft dat geleid tot meerdere lawines.",
+     "titel": "Zeker 28 doden en tientallen vermisten in Indiaas dorp na lawine",
+     "context": "In een dorp in het Indiase deel van Kashmir zijn na een lawine de lichamen van 28 mensen geborgen. Tientallen mensen worden nog vermist, zeggen de lokale autoriteiten. In het afgelegen dorp Sheikh bij de grens met Pakistan zijn huizen bedolven onder de sneeuw. Er is weinig hoop dat er nog overlevenden worden gevonden. In het Himalayagebied is de afgelopen dagen veel sneeuw gevallen. In Noord-India",
      "rubrieken": [],
      "link": "https://nos.nl/l/2645960",
      "bron": "NOS",
@@ -94,31 +559,22 @@
      "sorteer": "2026-12-31T09:35:43+01:00"
     },
     {
-     "titel": "Bus met toeristen stort in ravijn in Turkije, 23 doden",
-     "context": "Bij een busongeluk in het oosten van Turkije zijn 23 mensen om het leven gekomen. De bus met toeristen raakte in de provincie Erzurum van de weg en stortte zo'n 50 meter naar beneden in een ravijn: Zeker 25 inzittenden zijn gewond geraakt. De Turkse minister van Binnenlandse Zaken, Mustafa Çiftçi, spreekt op X van 23 omgekomen landgenoten. Of alle slachtoffers de Turkse nationaliteit hebben, is ni",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2645949",
-     "bron": "NOS",
-     "tijd": "08:31",
-     "sorteer": "2026-12-31T08:31:37+01:00"
-    },
-    {
-     "titel": "Live: Chinese advocaat zou seks hebben gehad met Amerikaanse diplomaten om namens Beijing te spioneren",
+     "titel": "Cameraman Al Jazeera gedood in Soedan, burgeroorlog groeit uit tot regionaal conflict",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/liveblog-politiek-vs-trump-amerika~be80fb9e/",
+     "link": "https://www.volkskrant.nl/buitenland/cameraman-al-jazeera-gedood-in-soedan-burgeroorlog-groeit-uit-tot-regionaal-conflict~b6d42460/",
      "bron": "de Volkskrant",
-     "tijd": "11:46",
-     "sorteer": "2026-12-31T10:46:00+00:00"
+     "tijd": "14:52",
+     "sorteer": "2026-12-31T13:52:00+00:00"
     },
     {
-     "titel": "CNN: Cubaanse drones en raketten vormen volgens CIA geen bedreiging voor de VS",
+     "titel": "Enorme lawine bedelft dorp in Kasjmir onder de sneeuw, zeker 31 doden",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/cnn-cubaanse-drones-en-raketten-vormen-volgens-cia-geen-bedreiging-voor-de-vs~b32201e3/",
+     "link": "https://www.volkskrant.nl/buitenland/enorme-lawine-bedelft-dorp-in-kasjmir-onder-de-sneeuw-zeker-31-doden~b8c2477e/",
      "bron": "de Volkskrant",
-     "tijd": "08:41",
-     "sorteer": "2026-12-31T07:41:00+00:00"
+     "tijd": "14:28",
+     "sorteer": "2026-12-31T13:28:28+00:00"
     },
     {
      "titel": "Rusland en Oekraïne ronden tweedaagse gevangenenruil af",
@@ -136,6 +592,15 @@
    "titel": "Nederland",
    "emoji": "🇳🇱",
    "items": [
+    {
+     "titel": "Dit jaar twee keer zoveel datalekken door cyberaanvallen gemeld",
+     "context": "Het aantal datalekken door cyberaanvallen is in 2026 verdubbeld. Dat blijkt uit een eerste grove analyse van de Autoriteit Persoonsgegevens (AP). De AP ontving dit jaar \"meer dan 5000 meldingen\", laat een woordvoerder weten na vragen van de NOS. Vorig jaar waren dat er nog zo'n 2500. \"Een ruimschootse verdubbeling\", zegt hij. Datalekken zijn een breed begrip. Die variëren van een verkeerd bezorgde",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2645989",
+     "bron": "NOS",
+     "tijd": "13:10",
+     "sorteer": "2026-12-31T13:10:57+01:00"
+    },
     {
      "titel": "Weer 'vuurwerkmitrailleurs' in Floradorp en Schilderswijk? Bewoners weten het niet",
      "context": "\"Normaal gesproken moet je hier om 22.00 uur wel weg zijn\". Dat zegt een oliebollenverkoper in de Haagse Transvaal, waar vorig jaar hulpverleners werden bekogeld met zwaar vuurwerk. Of dit soort excessen op oudjaarsavond weer gaan gebeuren, is de vraag. In de Transvaal en de Schilderswijk in Den Haag wordt tot nu toe veel minder vuurwerk afgestoken dan vorige jaren, zeggen bewoners en winkeliers u",
@@ -164,15 +629,6 @@
      "sorteer": "2026-12-31T06:47:20+01:00"
     },
     {
-     "titel": "Dode bij steekincident in Vollenhove, een van verdachten ook gewond",
-     "context": "In Vollenhove in Overijssel is vannacht iemand overleden na een steekincident. Rond 02.15 uur vannacht kregen de hulpdiensten een melding van een steekincident aan de Achter de Hare. Er is eerste hulp verleend, maar die mocht niet baten. Het slachtoffer is ter plekke overleden. Kort na het steekincident heeft de politie twee verdachten aangehouden. Een van hen was ook gewond en is naar het ziekenh",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2645935",
-     "bron": "NOS",
-     "tijd": "05:28",
-     "sorteer": "2026-12-31T05:28:22+01:00"
-    },
-    {
      "titel": "Live: In eilandstaat Kiribati is als eerste het nieuwe jaar begonnen",
      "context": "",
      "rubrieken": [],
@@ -191,13 +647,13 @@
      "sorteer": "2026-12-31T05:25:18+00:00"
     },
     {
-     "titel": "En dat is één! 2027 begint als eerste in Kiribati",
+     "titel": "2027 begonnen in Oceanië en Oost-Rusland",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.trouw.nl/binnenland/live-jaarwisseling-2027-begonnen-in-nieuw-zeeland~bc4cbc8c/",
+     "link": "https://www.trouw.nl/binnenland/live-jaarwisseling-2027-begonnen-in-oceanie-en-oost-rusland~bc4cbc8c/",
      "bron": "Trouw",
-     "tijd": "11:57",
-     "sorteer": "2026-12-31T10:57:00+00:00"
+     "tijd": "14:15",
+     "sorteer": "2026-12-31T13:15:00+00:00"
     }
    ]
   },
@@ -206,6 +662,24 @@
    "titel": "Zwolle en omgeving",
    "emoji": "📍",
    "items": [
+    {
+     "titel": "Van ijssalon tot pindakaaswinkel: deze bekende Zwolse zaken sloten in 2026 de deuren",
+     "context": "Loop je door de stad en kun je ineens je favoriete hotspot niet meer vinden? Kan kloppen. Van Davo tot 101winkels en van Lisa’s Deli tot de pindakaaswinkel: een greep uit bekende zaken in Zwolle die in 2026 verdwenen.",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/zwolle/van-ijssalon-tot-pindakaaswinkel-deze-bekende-zwolse-zaken-sloten-in-2026-de-deuren~a7235162e/",
+     "bron": "de Stentor",
+     "tijd": "14:30",
+     "sorteer": "2026-12-31T13:30:05+00:00"
+    },
+    {
+     "titel": "Heb jij gewonnen in de kerstquiz 2026 van de Stentor? Check het hier!",
+     "context": "20 vragen, 20 juiste antwoorden. En 10 winnaars. De kerstquiz van de Stentor telde veel deelnemers. Maar van de enkele tientallen inzenders met alleen goede antwoorden kunnen er maar een paar winnen. Dit zijn ze.",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/zwolle/heb-jij-gewonnen-in-de-kerstquiz-2026-van-de-stentor-check-het-hier~a72b5009/",
+     "bron": "de Stentor",
+     "tijd": "13:00",
+     "sorteer": "2026-12-31T12:00:05+00:00"
+    },
     {
      "titel": "Zwollenaren in de rij voor oliebollen: hier haal je volgens jullie de lekkerste",
      "context": "Bij welke oliebollenkramen in Zwolle scoor je de lekkerste oliebollen? Hoewel over smaak niet te twisten valt, vroegen we aan jullie bij welke kramen je de lekkerste gefrituurde lekkernij haalt. Dit is de uitslag.",
@@ -234,22 +708,32 @@
      "sorteer": "2026-12-31T07:15:33+00:00"
     },
     {
-     "titel": "Van nieuwjaarsduik tot gratis vuurwerkshow: dit doe je tussen 31 december - 3 januari in Zwolle",
-     "context": "Ga je naar een oud-en-nieuwfeest, bekijk je de gratis vuurwerkshow of breng je nog snel een bezoek aan het wintercircus? We zetten op een rij wat je in Zwolle kunt doen tussen 31 december en 3 januari.",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/zwolle/van-nieuwjaarsduik-tot-gratis-vuurwerkshow-dit-doe-je-tussen-31-december-3-januari-in-zwolle~a3834067/",
-     "bron": "de Stentor",
-     "tijd": "07:00",
-     "sorteer": "2026-12-31T06:00:36+00:00"
+     "titel": "Stadspartij Zwolle wil meer duidelijkheid over bomenkap",
+     "context": "Stadspartij Zwolle wil dat de gemeente inwoners beter informeert over bomen die mogelijk worden gekapt. Aanleiding is een gemeentelijke publicatie over een aanvraag voor het ... Lees meer",
+     "rubrieken": [
+      "Algemeen",
+      "Politiek",
+      "Bomenkap",
+      "Stadspartij Zwolle",
+      "Zwolle"
+     ],
+     "link": "https://1zwolle.nl/nieuws/221604/stadspartij-zwolle-wil-meer-duidelijkheid-over-bomenkap.html",
+     "bron": "Weblog Zwolle",
+     "tijd": "15:05",
+     "sorteer": "2026-12-31T14:05:00+00:00"
     },
     {
-     "titel": "Als Angenietha deze tunnel bij Zwolle inrijdt, krijgt ze schrik van haar leven",
-     "context": "Angenietha van der Molen (61) schrikt zich een ongeluk als haar auto in Zwolle wordt bekogeld met een steen. Op dezelfde plek werden twee jaar geleden vier minderjarigen opgepakt voor hetzelfde. De politie houdt de locatie extra in de gaten.",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/zwolle/als-angenietha-deze-tunnel-bij-zwolle-inrijdt-krijgt-ze-schrik-van-haar-leven~a8686de9/",
-     "bron": "de Stentor",
-     "tijd": "07:00",
-     "sorteer": "2026-12-31T06:00:00+00:00"
+     "titel": "Overleden persoon gevonden in auto aan Beyerinckstraat in Kampen",
+     "context": "In een auto aan de Beyerinckstraat in Kampen is donderdagochtend een overleden persoon aangetroffen. Dat bevestigt politiewoordvoerder José Aalbers. De brandweer werd opgeroepen om de ... Lees meer",
+     "rubrieken": [
+      "112",
+      "beyerinckstraat",
+      "Kampen"
+     ],
+     "link": "https://1zwolle.nl/nieuws/221726/overleden-persoon-gevonden-in-auto-aan-beyerinckstraat-in-kampen.html",
+     "bron": "Weblog Zwolle",
+     "tijd": "13:29",
+     "sorteer": "2026-12-31T12:29:45+00:00"
     },
     {
      "titel": "135 melkbussen knallen tegelijk: Kampen verbreekt eigen carbidrecord",
@@ -278,34 +762,6 @@
      "bron": "Weblog Zwolle",
      "tijd": "11:00",
      "sorteer": "2026-12-31T10:00:00+00:00"
-    },
-    {
-     "titel": "Dodelijk ongeval met vrachtwagen",
-     "context": "De N35 tussen Zwolle en Heino is ter hoogte van Laag Zuthem volledig afgesloten na een ernstig ongeval met een vrachtwagen. Bij het ongeval is ... Lees meer",
-     "rubrieken": [
-      "112",
-      "Zwolle"
-     ],
-     "link": "https://1zwolle.nl/nieuws/221699/dodelijk-ongeval-met-vrachtwagen.html",
-     "bron": "Weblog Zwolle",
-     "tijd": "09:47",
-     "sorteer": "2026-12-31T08:47:03+00:00"
-    },
-    {
-     "titel": "Een halve eeuw aan zichtbaarheid: COC Zwolle bestaat 50 jaar",
-     "context": "Op een winteravond in december 1976 kwamen een handvol mensen bijeen voor de eerste bijeenkomst van wat later COC Zwolle zou worden. Onder hen zaten ... Lees meer",
-     "rubrieken": [
-      "Algemeen",
-      "Cultuur",
-      "50 jaar COC Zwolle",
-      "COC Zwolle",
-      "Nieuws",
-      "Zwolle"
-     ],
-     "link": "https://1zwolle.nl/nieuws/221593/een-halve-eeuw-aan-zichtbaarheid-coc-zwolle-bestaat-50-jaar.html",
-     "bron": "Weblog Zwolle",
-     "tijd": "21:02",
-     "sorteer": "2026-12-30T20:02:00+00:00"
     }
    ]
   },
@@ -329,7 +785,7 @@
    "emoji": "⚽",
    "items": [],
    "voetbal": {
-    "bijgewerkt": "12:30",
+    "bijgewerkt": "15:33",
     "uitslagen": [],
     "stand": [
      {
@@ -531,13 +987,13 @@
    "emoji": "🌤️",
    "items": [],
    "weer": {
-    "nu": 5.8,
-    "gevoel": 2.0,
-    "wind": "ZW 4",
+    "nu": 5.4,
+    "gevoel": 1.6,
+    "wind": "ZW 3",
     "station": "Heino",
-    "bericht": "Wolken en de zon wisselen elkaar deze laatste dag van het jaar 2026 af en er vallen een paar buien. Bij buien kunnen korrelhagel en een klap onweer voorkomen en er is een kleine kans op een vlok natte sneeuw.Vanmiddag trekken vanuit het westen nieuwe buien het land binnen. Bij die buien is er kans op korrelhagel en een klap onweer, heel lokaal is ook een vlok natte sneeuw te zien.",
-    "vandaag": "Vanmiddag trekken vanuit het westen nieuwe buien het land binnen.",
-    "temperatuur": "",
+    "bericht": "Wolken en de zon wisselen elkaar deze laatste dag van het jaar 2026 af en er trekken een paar buien over het land. Bij buien kunnen korrelhagel en een klap onweer voorkomen en er is een kleine kans op een vlok natte sneeuw. De jaarwisseling verloopt guur.",
+    "vandaag": "Vanmiddag trekken vanuit het westen buien het land binnen.",
+    "temperatuur": "Tussen de buien door is het maximaal 7 of 8 graden.",
     "zwolle": {
      "zin": "Voor Zwolle zelf: regen, 3 tot 7 graden, 94% kans op neerslag, ruim 3 uur zon, wind uit het zuidwesten, kracht 5.",
      "max": 7,
@@ -563,9 +1019,9 @@
  ],
  "status": {
   "ronde": "Middagbriefing",
-  "opgehaald": "12:30",
+  "opgehaald": "15:33",
   "blokken": 8,
-  "berichten": 29,
+  "berichten": 30,
   "problemen": []
  }
 }
