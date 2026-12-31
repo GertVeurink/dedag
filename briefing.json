@@ -1,6 +1,6 @@
 {
- "naam": "Avondbriefing",
- "datum": "2026-12-30",
+ "naam": "Ochtendbriefing",
+ "datum": "2026-12-31",
  "blokken": [
   {
    "id": "duiding",
@@ -9,51 +9,51 @@
    "items": [],
    "duiding": [
     {
-     "titel": "Eerste jaarwisseling zonder vrij vuurwerk",
-     "tekst": "Dit is de eerste jaarwisseling met een vuurwerkverbod (11). Sommige gemeenten krijgen minder meldingen van overlast, andere juist meer, en er zijn zo'n zeventig ontheffingen (12). In Kampen wordt tot en met vanavond met carbid geschoten (21). Bij de Duitse grens crashte een Nederlander die de politie ontvluchtte, met vuurwerk in de auto (10).",
+     "titel": "Trump en CIA over Cuba",
+     "tekst": "Trump noemde Cubaanse drones na de aanval van maandag een direct gevaar. Volgens CNN, dat zich baseert op drie ingewijden, concludeert de CIA juist dat die drones het Amerikaanse vasteland niet kunnen bereiken. In Miami willen Cubaanse Amerikanen het regime weg, maar over het hoe en de prijs zijn ze verdeeld.",
      "verwijzingen": [
       {
-       "titel": "Nederlandse automobilist crasht bij achtervolging, vuurwerk in auto gevonden",
-       "link": "https://nos.nl/l/2645811",
+       "titel": "CNN: Cubaanse drones kunnen VS niet bereiken, blijkt uit recente CIA-analyse",
+       "link": "https://nos.nl/l/2645934",
        "bron": "NOS",
-       "tijd": "00:23"
+       "tijd": "05:08"
       },
       {
-       "titel": "Aanloop naar eerste oud en nieuw met vuurwerkverbod: minder overlast, maar niet overal",
-       "link": "https://nos.nl/l/2645801",
+       "titel": "Na de bommen op Cuba verlangt Little Havana naar 'Cuba Libre': 'Ik hoop het nog mee te maken'",
+       "link": "https://nos.nl/l/2645930",
        "bron": "NOS",
-       "tijd": "22:22"
-      },
-      {
-       "titel": "Aantal ontheffingen voor vuurwerk opgelopen tot zo’n zeventig",
-       "link": "https://www.volkskrant.nl/binnenland/aantal-ontheffingen-voor-vuurwerk-opgelopen-tot-zo-n-zeventig~b3e53590/",
-       "bron": "de Volkskrant",
-       "tijd": "05:41"
-      },
-      {
-       "titel": "Diehard carbidschieters knallen bij de Noordweg",
-       "link": "https://1zwolle.nl/nieuws/221558/diehard-carbidschieters-knallen-bij-de-noordweg.html",
-       "bron": "Weblog Zwolle",
-       "tijd": "14:00"
+       "tijd": "23:38"
       }
      ],
      "geschreven": "07:00"
     },
     {
-     "titel": "Digitale inbraken, ook in Zwolle",
-     "tekst": "Zwolle en zes andere Overijsselse gemeenten kunnen voorlopig geen uitkeringen uitbetalen door een beveiligingsincident bij de BNG (22). Bij Google heeft een hacker rond kerst de code van twee AI-modellen gestolen uit een testomgeving (3).",
+     "titel": "Regen en wind rond oudjaar",
+     "tekst": "Den Haag stak de vreugdevuren een dag eerder aan omdat er harde wind werd verwacht. Voor oud en nieuw worden buien, hagel en wind gemeld. De A28 tussen Harderwijk en Elspeet staat door de regen deels onder water en blijft tot vanmiddag 13.00 uur gedeeltelijk dicht. De vuurwerkshow in de Wezenlanden zendt 1Zwolle live uit.",
      "verwijzingen": [
       {
-       "titel": "Hacker breekt in bij Google en steelt softwarecode van twee AI-modellen",
-       "link": "https://nos.nl/l/2645805",
+       "titel": "Vreugdevuren Den Haag vervroegd aangestoken, ook vuurwerk al de lucht in",
+       "link": "https://nos.nl/l/2645931",
        "bron": "NOS",
-       "tijd": "22:40"
+       "tijd": "00:29"
       },
       {
-       "titel": "Overijsselse gemeenten kunnen geen uitkeringen betalen na ‘beveiligingsincident’",
-       "link": "https://1zwolle.nl/nieuws/221572/overijsselse-gemeenten-kunnen-geen-uitkeringen-betalen-na-beveiligingsincident.html",
+       "titel": "Buien, hagel en wind tijdens oud en nieuw, vreugdevuren vervroegd",
+       "link": "https://www.trouw.nl/binnenland/buien-hagel-en-wind-tijdens-oud-en-nieuw-vreugdevuren-vervroegd~b040660d/",
+       "bron": "Trouw",
+       "tijd": "06:07"
+      },
+      {
+       "titel": "Ondergelopen A28 langer dicht dan gedacht, reparatie loopt uit tot donderdag 13.00 uur",
+       "link": "https://www.destentor.nl/nunspeet/ondergelopen-a28-langer-dicht-dan-gedacht-reparatie-loopt-uit-tot-donderdag-13-00-uur~a7c940c3/",
+       "bron": "de Stentor",
+       "tijd": "21:35"
+      },
+      {
+       "titel": "1Zwolle zendt vuurwerkshow in Park de Wezenlanden live uit",
+       "link": "https://1zwolle.nl/nieuws/221649/1zwolle-zendt-vuurwerkshow-in-park-de-wezenlanden-live-uit.html",
        "bron": "Weblog Zwolle",
-       "tijd": "11:53"
+       "tijd": "12:21"
       }
      ],
      "geschreven": "07:00"
@@ -67,76 +67,67 @@
    "emoji": "🌍",
    "items": [
     {
-     "titel": "Spaanse kardinaal weg als aartsbisschop na beschuldigingen seksueel wangedrag",
-     "context": "De prominente kardinaal Cristóbal López Romero is afgetreden als aartsbisschop van Rabat, de hoofdstad van Marokko. Het ontslag van de Spanjaard, die vorig jaar nog werd gezien als mogelijke opvolger van paus Franciscus, volgt op beschuldigingen van seksueel wangedrag tegenover vijf vrouwen. In juli onthulde het Franse persbureau AFP de beschuldigingen aan zijn adres. Een slachtoffer verklaarde si",
+     "titel": "CNN: Cubaanse drones kunnen VS niet bereiken, blijkt uit recente CIA-analyse",
+     "context": "De Amerikaanse inlichtingendienst CIA zegt in een recente analyse dat Cuba's zelfgemaakte drones niet in staat zijn het Amerikaanse vasteland te bereiken. Dat meldt CNN op basis van drie ingewijden. Deze CIA-informatie van de afgelopen twee maanden gaat lijnrecht in tegen woorden van president Trump. Die stelde na de aanval op Cuba van maandag dat Cubaanse drones een direct gevaar vormden voor de ",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645887",
+     "link": "https://nos.nl/l/2645934",
      "bron": "NOS",
-     "tijd": "16:03",
-     "sorteer": "2026-12-30T16:03:29+01:00"
+     "tijd": "05:08",
+     "sorteer": "2026-12-31T05:08:32+01:00"
     },
     {
-     "titel": "Noorse 'euthanasieactivist' veroordeeld wegens aanzetten tot vier zelfdodingen",
-     "context": "Een Noorse man is in hoger beroep veroordeeld wegens het aanzetten tot vier zelfdodingen in Zweden. Volgens het hof van beroep heeft Steinar Wangen vier mensen psychologisch beïnvloed om hen suïcide te laten plegen. Hij zit momenteel al een celstraf uit wegens de moord op een vrouw. Zelfverklaard euthanasieactivist Wangen was eerder door een Zweedse rechtbank vrijgesproken. Er bestond geen twijfel",
+     "titel": "Na de bommen op Cuba verlangt Little Havana naar 'Cuba Libre': 'Ik hoop het nog mee te maken'",
+     "context": "Daags na de Amerikaanse aanvallen op faciliteiten in de haven van Havana is de vraag die Cubanen in Miami bezighoudt: hoe nu verder? Vrijwel alle Amerikaanse Cubanen zien het regime liever vandaag dan morgen vertrekken. Maar hoe, en tegen welke prijs, daarover zijn de meningen verdeeld. In Little Havana, hartje Miami, is het feest voorbij. Toeristen vullen de straten, maken foto's van de oudere Cu",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645884",
+     "link": "https://nos.nl/l/2645930",
      "bron": "NOS",
-     "tijd": "15:37",
-     "sorteer": "2026-12-30T15:37:43+01:00"
+     "tijd": "23:38",
+     "sorteer": "2026-12-30T23:38:14+01:00"
     },
     {
-     "titel": "30/12 in Nieuwsuur: Beursjaar 2026 • Oorlogsfotograaf wil spiegel voorhouden • Oekraïense evacuaties",
-     "context": "Beursjaar 2026 Het optimisme over kunstmatige intelligentie stuwde de beurskoersen in de eerste helft van het jaar, maar in de tweede helft sloeg de stemming om. Wat zit er achter die omslag? Met econoom Mathijs Bouman blikken we in de studio terug op het beursjaar en de bredere economische ontwikkelingen. Oorlogsfotograaf wil spiegel voorhouden Oorlogsfotograaf Lynsey Addario is een veteraan van ",
+     "titel": "Nieuw bestand tussen Rusland en Oekraïne ingegaan, na dag vol wapengekletter",
+     "context": "Om 22.01 uur Nederlandse tijd is een nieuw bestand ingegaan in de oorlog tussen Rusland en Oekraïne. Het gaat om het tweede van de drie staakt-het-vurens waarover deze maand afspraken werden gemaakt. Het bestand duurt 48 uur, dus tot 22.01 uur op nieuwjaarsdag. Het is nog onduidelijk in hoeverre beide partijen zich gaan houden aan de afspraak om de wapens neer te leggen. Het vorige bestand, met Ke",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645870",
+     "link": "https://nos.nl/l/2645921",
      "bron": "NOS",
-     "tijd": "13:21",
-     "sorteer": "2026-12-30T13:21:12+01:00"
+     "tijd": "22:05",
+     "sorteer": "2026-12-30T22:05:43+01:00"
     },
     {
-     "titel": "Nazi-marslied klinkt uit kersttram in Gdansk, medewerkers ontslagen",
-     "context": "Een video op sociale media waarop te horen is hoe een militair marslied uit een Poolse kersttram klinkt, heeft tot veel opschudding geleid. Het gaat om Erika , een bekend marslied uit 1938 dat veelvuldig door de nazi's tijdens de Tweede Wereldoorlog werd gebruikt. Het nummer werd op 27 december afgespeeld in de kersttram van de Poolse stad Gdansk, bij de halte Strzyża, schrijven Poolse media. Op b",
+     "titel": "Verdachte Leverkusen wilde flat laten instorten, verdenking uitgebreid tot achtvoudige moord",
+     "context": "Het Openbaar Ministerie heeft de verdenking uitgebreid tegen een bewoner van de flat in Leverkusen die maandagnacht instortte. De 56-jarige man werd tot vandaag verdacht van het veroorzaken van een explosie met dodelijk gevolg. Hij wordt nu verdacht van het plegen van een achtvoudige moord. Bij het onderzoeken van de telefoons van de man zou zijn gebleken dat hij op zoek is geweest naar een manier",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645869",
+     "link": "https://nos.nl/l/2645920",
      "bron": "NOS",
-     "tijd": "13:19",
-     "sorteer": "2026-12-30T13:19:50+01:00"
+     "tijd": "21:57",
+     "sorteer": "2026-12-30T21:57:39+01:00"
     },
     {
-     "titel": "Europa treedt vanaf vandaag op tegen ontbossing: geen bomen om voor chocola",
-     "context": "De consumptie in Europa mag niet bijdragen aan ontbossing , waar dan ook ter wereld. Dat is het idee achter de nieuwe Europese bossenwet EUDR die vandaag ingaat. De wet richt zich op zeven productgroepen: hout, soja, rundvlees, cacao, rubber, palmolie en koffie. Wil je als groot bedrijf bijvoorbeeld cacao importeren, dan moet je vanaf vandaag aantonen dat er voor je bonbons geen bomen zijn gesneuv",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2645868",
-     "bron": "NOS",
-     "tijd": "13:00",
-     "sorteer": "2026-12-30T13:00:01+01:00"
-    },
-    {
-     "titel": "‘De overheid behoort niet tot de top van de cybersecurity. Daarin hebben we zeker stappen te maken’",
+     "titel": "Met ‘gebroken hart’ zwaait onmachtige António Guterres af als VN-leider. Wat valt hem te verwijten?",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/de-overheid-behoort-niet-tot-de-top-van-de-cybersecurity-daarin-hebben-we-zeker-stappen-te-maken~b981d0b1/",
+     "link": "https://www.volkskrant.nl/buitenland/met-gebroken-hart-zwaait-onmachtige-antonio-guterres-af-als-vn-leider-wat-valt-hem-te-verwijten~b55a2f8b/",
      "bron": "de Volkskrant",
-     "tijd": "17:37",
-     "sorteer": "2026-12-30T16:37:54+00:00"
+     "tijd": "05:00",
+     "sorteer": "2026-12-31T04:00:14+00:00"
     },
     {
-     "titel": "Live: Israël zegt voertuig met wapens voor Hezbollah te hebben getroffen in Noord-Libanon",
+     "titel": "Russen drijven spot met hun eigen onderdanigheid en geven zich massaal op voor virtuele executie door de staat",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/live-israel-zegt-voertuig-met-wapens-voor-hezbollah-te-hebben-getroffen-in-noord-libanon~bef8db53/",
+     "link": "https://www.volkskrant.nl/buitenland/russen-drijven-spot-met-hun-eigen-onderdanigheid-en-geven-zich-massaal-op-voor-virtuele-executie-door-de-staat~b4b1cecf/",
      "bron": "de Volkskrant",
-     "tijd": "17:11",
-     "sorteer": "2026-12-30T16:11:00+00:00"
+     "tijd": "05:00",
+     "sorteer": "2026-12-31T04:00:11+00:00"
     },
     {
-     "titel": "Met verkiezingen in het zicht schort Italië zijn militaire steun aan Oekraïne op",
+     "titel": "Vier landen boycotten Nieuwjaarsconcert door Russische dirigent",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.trouw.nl/buitenland/met-verkiezingen-in-het-zicht-schort-italie-zijn-militaire-steun-aan-oekraine-op~b166ebb7f/",
+     "link": "https://www.trouw.nl/buitenland/live-oorlog-oekraine-vier-landen-boycotten-nieuwjaarsconcert-door-russische-dirigent~ba2815bb/",
      "bron": "Trouw",
-     "tijd": "16:28",
-     "sorteer": "2026-12-30T15:28:28+00:00"
+     "tijd": "06:45",
+     "sorteer": "2026-12-31T05:45:00+00:00"
     }
    ]
   },
@@ -146,76 +137,67 @@
    "emoji": "🇳🇱",
    "items": [
     {
-     "titel": "Vreugdevuren in Scheveningen en Duindorp om wind vervroegd naar vanavond",
-     "context": "De vreugdevuren in Scheveningen en Duindorp zijn vervroegd naar vanavond. Dat meldt de gemeente Den Haag. De weersverwachting laat het verbranden van de hoge stapels met pallets op het strand tijdens de jaarwisseling niet toe, voornamelijk door de wind die wordt verwacht. Burgemeester Van Zanen van Den Haag heeft besloten de vreugdevuren te vervroegen naar 23.00 uur vanavond in overleg met de bouw",
+     "titel": "Verdachte van moord Sherwin Peterhof aangehouden in Guyana",
+     "context": "De politie heeft in Guyana een 48-jarige Rotterdammer aangehouden die wordt verdacht van betrokkenheid bij de gewelddadige dood van Sherwin Peterhof. De man, Hugo R., was voortvluchtig en werd internationaal gezocht. R. werd afgelopen dinsdag opgepakt in Georgetown, de hoofdstad van Guyana. De politie kwam zijn mogelijke verblijfplaats op het spoor na tips die binnenkwamen na een nieuwe oproep in ",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645872",
+     "link": "https://nos.nl/l/2645939",
      "bron": "NOS",
-     "tijd": "13:56",
-     "sorteer": "2026-12-30T13:56:44+01:00"
+     "tijd": "06:47",
+     "sorteer": "2026-12-31T06:47:20+01:00"
     },
     {
-     "titel": "30/12 in Nieuwsuur: Beursjaar 2026 • Oorlogsfotograaf wil spiegel voorhouden • Oekraïense evacuaties",
-     "context": "Beursjaar 2026 Het optimisme over kunstmatige intelligentie stuwde de beurskoersen in de eerste helft van het jaar, maar in de tweede helft sloeg de stemming om. Wat zit er achter die omslag? Met econoom Mathijs Bouman blikken we in de studio terug op het beursjaar en de bredere economische ontwikkelingen. Oorlogsfotograaf wil spiegel voorhouden Oorlogsfotograaf Lynsey Addario is een veteraan van ",
+     "titel": "Dode bij steekincident in Vollenhove, een van verdachten ook gewond",
+     "context": "In Vollenhove in Overijssel is vannacht iemand overleden na een steekincident. Rond 02.15 uur vannacht kregen de hulpdiensten een melding van een steekincident aan de Achter de Hare. Er is eerste hulp verleend, maar die mocht niet baten. Het slachtoffer is ter plekke overleden. Kort na het steekincident heeft de politie twee verdachten aangehouden. Een van hen was ook gewond en is naar het ziekenh",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645870",
+     "link": "https://nos.nl/l/2645935",
      "bron": "NOS",
-     "tijd": "13:21",
-     "sorteer": "2026-12-30T13:21:12+01:00"
+     "tijd": "05:28",
+     "sorteer": "2026-12-31T05:28:22+01:00"
     },
     {
-     "titel": "Justitie in Emiraten klaagt copiloot Flydubai aan voor kaping en terreur",
-     "context": "De copiloot die eind september een vliegtuig van Flydubai van Dubai naar Tel Aviv wilde laten neerstorten, is aangeklaagd voor vliegtuigkaping, poging tot moord en het promoten van terrorisme. Dat meldt het Openbaar Ministerie van de Verenigde Arabische Emiraten (VAE) aan het staatspersbureau van de Emiraten. Uit onderzoek van het OM blijkt dat er sprake was van een vooropgezet terroristisch compl",
+     "titel": "Politie vindt ruim 3000 kilo sier- en knalvuurwerk, 68-jarige man aangehouden",
+     "context": "De politie heeft ruim 3000 kilo vuurwerk gevonden in een bedrijfspand in Wateringen. Een 68-jarige man uit Den Haag is aangehouden voor het bezitten en verhandelen van illegaal vuurwerk. In het pand werden onder meer siervuurwerk en F3-vuurwerk aangetroffen, meldt de politie. Dat is middelzwaar vuurwerk dat verboden is om af te steken. De gemeente spreekt van F2-vuurwerk. Dat is een categorie lich",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645866",
+     "link": "https://nos.nl/l/2645933",
      "bron": "NOS",
-     "tijd": "12:36",
-     "sorteer": "2026-12-30T12:36:07+01:00"
+     "tijd": "03:16",
+     "sorteer": "2026-12-31T03:16:17+01:00"
     },
     {
-     "titel": "Dertig jaar na 'Spraakwater': hoe een nummer de Nederlandse hiphop voorgoed veranderde",
-     "context": "Kees de Koning (55) herinnert het zich nog goed, het moment dat hij het nummer Spraakwater van Extince voor het eerst hoorde. Het was in de laatste maanden van 1995. \"Wat ik hoorde was een aardverschuiving. In hiphop was dit met de Nederlandse taal nooit eerder vertoond. Woorden schieten nog altijd tekort.\" De Koning werkt halverwege de jaren 90 als dj bij het iconische hiphop-radioprogramma Dutch",
+     "titel": "Vreugdevuren Den Haag vervroegd aangestoken, ook vuurwerk al de lucht in",
+     "context": "De vreugdevuren op de stranden van Scheveningen en Duindorp zijn gisteravond laat al aangestoken. Dat is een dag eerder dan de bedoeling was. Traditioneel worden de enorme stapels pallets op oudjaarsavond in brand gezet, maar vanwege de verwachte harde wind moest dat van de gemeente Den Haag een dag eerder. De organisatoren van de vuren waren niet blij met het besluit, maar respecteerden het wel. ",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2645854",
+     "link": "https://nos.nl/l/2645931",
      "bron": "NOS",
-     "tijd": "11:30",
-     "sorteer": "2026-12-30T11:30:01+01:00"
+     "tijd": "00:29",
+     "sorteer": "2026-12-31T00:29:07+01:00"
     },
     {
-     "titel": "Watersnoodheld Peter Hossfeld (100), die met noodzender hulp inschakelde, overleden",
-     "context": "Watersnoodheld Peter Hossfeld is overleden, meldt het Watersnoodmuseum in Ouwerkerk. De radiotechnicus legde tijdens de Watersnoodramp van 1953 met een noodzender als eerste contact met de buitenwereld en redde zo indirect honderden levens. Hossfeld is 100 jaar geworden. Tijdens de rampnacht van 31 januari op 1 februari 1953 overstroomden grote delen van Zeeland. Door het uitvallen van telefoonver",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2645845",
-     "bron": "NOS",
-     "tijd": "10:41",
-     "sorteer": "2026-12-30T10:41:47+01:00"
-    },
-    {
-     "titel": "Deadline voor een nieuwe verzekering nadert, maar meeste mensen zijn blijvers",
+     "titel": "Journalisten melden recordaantal bedreigingen en geweldsincidenten",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/binnenland/deadline-voor-een-nieuwe-verzekering-nadert-maar-meeste-mensen-zijn-blijvers~ba13609d/",
+     "link": "https://www.volkskrant.nl/binnenland/journalisten-melden-recordaantal-bedreigingen-en-geweldsincidenten~b27d7a3e/",
      "bron": "de Volkskrant",
-     "tijd": "16:33",
-     "sorteer": "2026-12-30T15:33:33+00:00"
+     "tijd": "06:25",
+     "sorteer": "2026-12-31T05:25:18+00:00"
     },
     {
-     "titel": "In Brummen werken ze al decennia aan de perfecte carbiddreun: ‘Dat ding gaat zo onmeunig hard af!’",
+     "titel": "Van het onzekere lot van 1.300 geiten tot de stinkende ginkgo’s – opmerkelijk nieuws uit 2026 met een staartje",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/binnenland/in-brummen-werken-ze-al-decennia-aan-de-perfecte-carbiddreun-dat-ding-gaat-zo-onmeunig-hard-af~bee84b9d/",
+     "link": "https://www.volkskrant.nl/binnenland/van-het-onzekere-lot-van-1-300-geiten-tot-de-stinkende-ginkgo-s-opmerkelijk-nieuws-uit-2026-met-een-staartje~b89d2270/",
      "bron": "de Volkskrant",
-     "tijd": "16:26",
-     "sorteer": "2026-12-30T15:26:56+00:00"
+     "tijd": "05:00",
+     "sorteer": "2026-12-31T04:00:11+00:00"
     },
     {
-     "titel": "Ook al is het vuurwerkverbod lastig te handhaven, het zet wel een nieuwe norm",
+     "titel": "Buien, hagel en wind tijdens oud en nieuw, vreugdevuren vervroegd",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.trouw.nl/binnenland/ook-al-is-het-vuurwerkverbod-lastig-te-handhaven-het-zet-wel-een-nieuwe-norm~b646d61f/",
+     "link": "https://www.trouw.nl/binnenland/buien-hagel-en-wind-tijdens-oud-en-nieuw-vreugdevuren-vervroegd~b040660d/",
      "bron": "Trouw",
-     "tijd": "14:26",
-     "sorteer": "2026-12-30T13:26:45+00:00"
+     "tijd": "06:07",
+     "sorteer": "2026-12-31T05:07:00+00:00"
     }
    ]
   },
@@ -224,6 +206,33 @@
    "titel": "Zwolle en omgeving",
    "emoji": "📍",
    "items": [
+    {
+     "titel": "Ondergelopen A28 langer dicht dan gedacht, reparatie loopt uit tot donderdag 13.00 uur",
+     "context": "Wie tussen Harderwijk en Elspeet rijdt, ongeacht in welke richting, moet nog tot donderdagmiddag rekening houden met vertraging. De linkerrijstroken zijn al sinds woensdag afgesloten. Overvloedige regen is de boosdoener. Ze staan onder water.",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/nunspeet/ondergelopen-a28-langer-dicht-dan-gedacht-reparatie-loopt-uit-tot-donderdag-13-00-uur~a7c940c3/",
+     "bron": "de Stentor",
+     "tijd": "21:35",
+     "sorteer": "2026-12-30T20:35:00+00:00"
+    },
+    {
+     "titel": "Minister noemt stroomstoring Raalte wake-upcall voor Nederland: ‘Geen paniek, hier was teamwork’",
+     "context": "Een stroomstoring legde een flink deel van Raalte plat. Twee weken later wil de minister met eigen ogen zien hoe Salland deze crisissituatie aanpakte. „Dit is voor het hele land een wake-upcall geweest, het kan overal gebeuren.”",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/raalte/minister-noemt-stroomstoring-raalte-wake-upcall-voor-nederland-geen-paniek-hier-was-teamwork~a28e4cde/",
+     "bron": "de Stentor",
+     "tijd": "20:00",
+     "sorteer": "2026-12-30T19:00:00+00:00"
+    },
+    {
+     "titel": "Henk (69) uit Zwolle droeg altijd een rugzak met zich mee, pas op zijn uitvaart ontdekken zijn dochters wat erin zit",
+     "context": "„Jullie hebben het goed gedaan samen”, zegt Henk Rabel (69) uit Zwolle tegen zijn dochters, vlak voordat hij sterft. Liefde laat hij liever zien: door de ramen te lappen en dagelijks te bellen. Pas op zijn uitvaart horen ze wat hij al die jaren in zijn rugzak meedroeg.",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/zwolle/henk-69-uit-zwolle-droeg-altijd-een-rugzak-met-zich-mee-pas-op-zijn-uitvaart-ontdekken-zijn-dochters-wat-erin-zit~afb583cd/",
+     "bron": "de Stentor",
+     "tijd": "18:00",
+     "sorteer": "2026-12-30T17:00:00+00:00"
+    },
     {
      "titel": "Woningcorporaties bouwen voor het derde jaar op rij meer sociale huurwoningen in Zwolle dan ze er slopen",
      "context": "Woningcorporaties hebben vorig jaar in Zwolle meer sociale huurwoningen gebouwd dan gesloopt, blijkt uit cijfers van het ministerie van Binnenlandse Zaken over 2025. Dat is voor het derde jaar op rij.",
@@ -243,31 +252,20 @@
      "sorteer": "2026-12-30T12:56:00+00:00"
     },
     {
-     "titel": "Zijn alle tumorcellen weg? Isala test apparaat dat dit al tijdens kankeroperatie laat zien",
-     "context": "Niet meer een week wachten op de uitslag, maar meteen duidelijkheid. Ziekenhuis Isala test een apparaat dat met behulp van AI al tijdens een kankeroperatie kan ‘zien’ of alle tumorcellen weg zijn. Dat kan een tweede operatie voorkomen.",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/zwolle/zijn-alle-tumorcellen-weg-isala-test-apparaat-dat-dit-al-tijdens-kankeroperatie-laat-zien~aab8bf3e/",
-     "bron": "de Stentor",
-     "tijd": "12:00",
-     "sorteer": "2026-12-30T11:00:56+00:00"
-    },
-    {
-     "titel": "Uitkeringen worden overgemaakt, gemeenten halen opgelucht adem: ‘We hebben keihard gewerkt’",
-     "context": "Goed nieuws voor de ruim 2700 inwoners van Deventer die afhankelijk zijn van een uitkering: de betalingen zijn de deur uit. In andere gemeenten als Dalfsen werken ze nog hard aan een oplossing na het veiligheidsincident bij BNG Bank.",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/deventer/uitkeringen-worden-overgemaakt-gemeenten-halen-opgelucht-adem-we-hebben-keihard-gewerkt~ac4a9de6/",
-     "bron": "de Stentor",
-     "tijd": "11:48",
-     "sorteer": "2026-12-30T10:48:00+00:00"
-    },
-    {
-     "titel": "Afgelopen week 38 meldingen van de gemeente over bouw, bomenkap en natuur in Zwolle",
-     "context": "In de afgelopen week heeft de gemeente Zwolle in totaal 38 vergunningaanvragen verwerkt. Kijk in de lijst hieronder wat er in jouw buurt speelt.",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/zwolle/afgelopen-week-38-meldingen-van-de-gemeente-over-bouw-bomenkap-en-natuur-in-zwolle~aa38fe61/",
-     "bron": "de Stentor",
-     "tijd": "11:05",
-     "sorteer": "2026-12-30T10:05:38+00:00"
+     "titel": "Een halve eeuw aan zichtbaarheid: COC Zwolle bestaat 50 jaar",
+     "context": "Op een winteravond in december 1976 kwamen een handvol mensen bijeen voor de eerste bijeenkomst van wat later COC Zwolle zou worden. Onder hen zaten ... Lees meer",
+     "rubrieken": [
+      "Algemeen",
+      "Cultuur",
+      "50 jaar COC Zwolle",
+      "COC Zwolle",
+      "Nieuws",
+      "Zwolle"
+     ],
+     "link": "https://1zwolle.nl/nieuws/221593/een-halve-eeuw-aan-zichtbaarheid-coc-zwolle-bestaat-50-jaar.html",
+     "bron": "Weblog Zwolle",
+     "tijd": "21:02",
+     "sorteer": "2026-12-30T20:02:00+00:00"
     },
     {
      "titel": "‘Herman Brood was een bijzondere kunstenaar’",
@@ -310,18 +308,6 @@
      "bron": "Weblog Zwolle",
      "tijd": "12:10",
      "sorteer": "2026-12-30T11:10:00+00:00"
-    },
-    {
-     "titel": "Rijstrook afgesloten bij verkeersplein",
-     "context": "Rijkswaterstaat heeft bij verkeersplein Zwolle-Zuid een rijstrook afgesloten nadat bleek dat het asfalt in de bocht richting de A28 te glad is. Op deze locatie ... Lees meer",
-     "rubrieken": [
-      "Algemeen",
-      "Zwolle"
-     ],
-     "link": "https://1zwolle.nl/nieuws/221635/rijstrook-afgesloten-bij-verkeersplein.html",
-     "bron": "Weblog Zwolle",
-     "tijd": "10:22",
-     "sorteer": "2026-12-30T09:22:46+00:00"
     }
    ]
   },
@@ -345,7 +331,7 @@
    "emoji": "⚽",
    "items": [],
    "voetbal": {
-    "bijgewerkt": "18:00",
+    "bijgewerkt": "07:00",
     "uitslagen": [],
     "stand": [
      {
@@ -502,20 +488,12 @@
    "emoji": "🌿",
    "items": [
     {
-     "titel": "Natuurjournaal 30 december 2026",
-     "toelichting": "Madeliefje meestal vaakst geteld tijdens Eindejaars Plantenjacht, maar ook vogelmuur staat vaak hoog.",
+     "titel": "Natuurjournaal 31 december 2026",
+     "toelichting": "Glanzende schubben van de reuzenzeerups en ander vuurwerk in zee. Gelukkig Nieuwjaar!",
      "bron": "Nature Today",
      "tijd": "06:45",
-     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36233",
-     "sorteer": "2026-12-30T05:45:00+00:00"
-    },
-    {
-     "titel": "Herstel Sterkselsche Aa",
-     "toelichting": "In het beekdal van de Sterkselsche Aa lagen vroeger zure heiden, basenrijke natte schraallanden en voedselrijke moerassen naast elkaar. Hoe ontstond die afwisseling en wat is er nog van over? Stichting Bargerveen onderzo",
-     "bron": "Nature Today",
-     "tijd": "07:00",
-     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36226",
-     "sorteer": "2026-12-30T06:00:00+00:00"
+     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36230",
+     "sorteer": "2026-12-31T05:45:00+00:00"
     },
     {
      "titel": "De stille achteruitgang van onze houtzwammen",
@@ -524,6 +502,14 @@
      "tijd": "12:00",
      "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36234",
      "sorteer": "2026-12-30T11:00:00+00:00"
+    },
+    {
+     "titel": "Sponzen om PFAS uit water te zuiveren",
+     "toelichting": "Het kabinet investeert 23,3 miljoen euro in nieuwe biotechprojecten. Een van die projecten is het ‘Mopping up PFAS with Sponges’-project van het Instituut Biologie Leiden (Universiteit Leiden) in samenwerking met onderzo",
+     "bron": "Nature Today",
+     "tijd": "07:00",
+     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36239",
+     "sorteer": "2026-12-31T06:00:00+00:00"
     },
     {
      "titel": "Frisse kleur, minder frisse lucht: verse verf blijkt PFAS te kunnen afgeven",
@@ -547,37 +533,41 @@
    "emoji": "🌤️",
    "items": [],
    "weer": {
-    "nu": 7.9,
-    "gevoel": 5.9,
-    "wind": "ZZW 2",
+    "nu": 6.4,
+    "gevoel": 3.1,
+    "wind": "ZW 3",
     "station": "Heino",
-    "bericht": "Een koufront trekt vandaag langzaam over het land naar het zuidoosten en brengt op veel plaatsen een bewolkt weerbeeld en perioden met regen. In het noordwesten zijn er later ook lange droge perioden.Vanmiddag regent het op veel plekken langdurig, met soms tussendoor ook even stevige regen. In het in het noordwesten en noorden is het daarentegen grotendeels droog met misschien wat zon.",
-    "vandaag": "Een koufront trekt vandaag langzaam over het land naar het zuidoosten en brengt op veel plaatsen een bewolkt weerbeeld en perioden met regen. Vanmiddag regent het op veel plekken langdurig, met soms tussendoor ook even stevige regen.",
+    "bericht": "Wolken en de zon wisselen elkaar deze laatste dag van het jaar 2026 af en er vallen een paar buien. Bij buien kunnen korrelhagel en een klap onweer voorkomen en er is een kleine kans op een vlok natte sneeuw.Vanochtend trekken de buien van de nacht via het oosten het land uit. Daarna is het een tijdje droog en wisselen wolken en de zon elkaar af.",
+    "vandaag": "Vanochtend trekken de buien van de nacht via het oosten het land uit. Vanmiddag trekken vanuit het westen nieuwe buien het land binnen.",
     "temperatuur": "",
-    "zwolle": null,
-    "vooruit": "Geleidelijk wat kouder met vanaf het weekeinde in de nacht en ochtend landinwaarts kans op lichte vorst en gladheid. Verder af en toe zon, enkele (winterse) buien en op Nieuwjaarsdag mogelijk enkele uren natte sneeuw.",
+    "zwolle": {
+     "zin": "Voor Zwolle zelf: regen, 3 tot 7 graden, 88% kans op neerslag, ruim 3 uur zon, wind uit het zuidwesten, kracht 4.",
+     "max": 7,
+     "min": 3,
+     "regenkans": 88,
+     "omschrijving": "regen"
+    },
+    "vooruit": "Op Nieuwjaarsdag vooral in het zuiden en midden enkele uren natte sneeuw. Daarna af en toe zon, een enkele (winterse) bui en in de nacht en ochtend landinwaarts lichte vorst. Dinsdag mogelijk wederom natte sneeuw en daarna wordt het waarschijnlijk zachter.",
     "omslag": "Nachtvorst in aantocht: zondag tot 0 graden.",
-    "min": "5",
-    "max": "10",
+    "min": "2",
+    "max": "6",
     "regenkans": 100,
-    "zonkans": 0,
+    "zonkans": 10,
     "omschrijving": "Zwaar bewolkt en regen",
     "morgen": {
      "omschrijving": "Zwaar bewolkt en regen",
-     "min": "3",
-     "max": "6",
+     "min": "2",
+     "max": "4",
      "regenkans": 100
     }
    }
   }
  ],
  "status": {
-  "ronde": "Avondbriefing",
-  "opgehaald": "18:00",
-  "blokken": 8,
-  "berichten": 31,
-  "problemen": [
-   "weer Dalfsen: HTTP 503"
-  ]
+  "ronde": "Ochtendbriefing",
+  "opgehaald": "07:00",
+  "blokken": 7,
+  "berichten": 29,
+  "problemen": []
  }
 }
