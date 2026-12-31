@@ -152,6 +152,27 @@
   table.stand tr.pec td { background: var(--accent-zacht); font-weight: 600; }
   .vbvoet { padding: 10px 16px; color: var(--ink-3); font-size: 13px; }
 
+  /* Het maandoverzicht (31 december 2026). Bij Dagstart zijn het schermen waar
+     je doorheen tikt; hier staat alles onder elkaar in één blok, want dat
+     leest rustiger en niemand hoeft te weten waar je moet tikken. */
+  .overzicht { padding: 4px 16px 16px; }
+  .ovkop { font: 600 21px/1.25 var(--serif); margin: 20px 0 4px; }
+  .ovkop:first-child { margin-top: 12px; }
+  .ovbij { color: var(--ink-3); font-size: 14px; margin: 0 0 8px; }
+  .overzicht ol { list-style: none; margin: 0; padding: 0; }
+  .overzicht li {
+    display: grid; grid-template-columns: 38px 1fr; align-items: baseline;
+    padding: 11px 0; border-bottom: 1px solid var(--line);
+  }
+  .overzicht li:last-child { border-bottom: 0; }
+  .ovnr { font: 600 26px/1 var(--serif); color: var(--accent); }
+  .ovnaam { font-weight: 600; font-size: 18px; line-height: 1.3; }
+  .overzicht li p { grid-column: 2; margin: 3px 0 0; color: var(--ink-2); font-size: 16px; line-height: 1.45; }
+  .overzicht li a { grid-column: 2; color: var(--accent); font-size: 14px; margin-top: 4px; justify-self: start; padding: 3px 0; }
+  .ovbalk { grid-column: 2; height: 7px; border-radius: 4px; background: var(--panel-2); margin-top: 8px; }
+  .ovbalk i { display: block; height: 100%; border-radius: 4px; background: var(--accent); }
+  .ovdagen { grid-column: 2; color: var(--ink-3); font-size: 14px; margin-top: 4px; }
+
   .weer { padding: 14px 16px; }
   .weer .groot { font: 600 19px/1.4 var(--serif); }
   .weer p { margin: 8px 0 0; }
@@ -397,6 +418,59 @@ function bewaarUi() {
   try { localStorage.setItem('dedag.ui', JSON.stringify(ui)); } catch (e) {}
 }
 
+/* Het overzicht van de maand of het jaar. De nummers één staan hier bovenaan
+   en niet onderaan: aftellen is leuk als je tikt, niet als je leest. */
+function tekenOverzicht(blok) {
+  const o = blok.overzicht;
+  const vak = el('div', 'overzicht');
+  const kop = (titel, bij) => {
+    vak.appendChild(el('div', 'ovkop', titel));
+    if (bij) vak.appendChild(el('p', 'ovbij', bij));
+  };
+  const rij = (lijst, nr, x) => {
+    const li = el('li');
+    li.appendChild(el('span', 'ovnr', String(nr)));
+    li.appendChild(el('span', 'ovnaam', x.naam));
+    if (x.zin) li.appendChild(el('p', '', x.zin));
+    lijst.appendChild(li);
+    return li;
+  };
+  const metBron = (li, x) => {
+    const b = (x.bronnen || []).find((b) => /^https:/.test(b.link || ''));
+    if (!b) return;
+    const a = el('a', '', 'Lees meer bij ' + b.bron);
+    a.href = b.link; a.target = '_blank'; a.rel = 'noopener';
+    li.appendChild(a);
+  };
+  if ((o.jaartop || []).length) {
+    kop('De top 10 van ' + o.titel, (o.jaartop_hoe || 'Geteld over het hele jaar') + '.');
+    const ol = el('ol');
+    o.jaartop.forEach((x, i) => metBron(rij(ol, i + 1, x), x));
+    vak.appendChild(ol);
+  }
+  if ((o.streek || []).length) {
+    kop(o.streek_titel);
+    const ol = el('ol');
+    o.streek.forEach((x) => metBron(rij(ol, '\u2022', x), x));
+    vak.appendChild(ol);
+  }
+  const c = o.cijfers || {};
+  kop('Het vaakst in De Dag', 'Van de ' + c.dagen + ' dagen vanaf ' +
+    langeDatum(c.vanaf).replace(/^\S+ /, '') + '. Hoe langer de streep, hoe meer dagen.');
+  const ol = el('ol');
+  const meest = Math.max(1, ...o.top.map((x) => x.dagen));
+  o.top.forEach((x, i) => {
+    const li = rij(ol, i + 1, x);
+    const balk = el('div', 'ovbalk'), vol = el('i');
+    vol.style.width = Math.max(3, Math.round(100 * x.dagen / meest)) + '%';
+    balk.appendChild(vol);
+    li.appendChild(balk);
+    li.appendChild(el('div', 'ovdagen', x.dagen + (x.dagen === 1 ? ' dag' : ' dagen')));
+  });
+  vak.appendChild(ol);
+  return vak;
+}
+
 /* De laatst getekende briefing, zodat een tik op een kop alles opnieuw kan
    neerzetten zonder het bestand nog eens op te halen. */
 let laatste = null;
@@ -429,6 +503,7 @@ function teken(d) {
       }));
     if (open) {
       if (blok.duiding) kaart.appendChild(tekenDuiding(blok));
+      if (blok.overzicht) kaart.appendChild(tekenOverzicht(blok));
       if (blok.weer) kaart.appendChild(tekenWeer(blok));
       if (blok.voetbal) kaart.appendChild(tekenVoetbal(blok));
       if ((blok.items || []).length) kaart.appendChild(tekenItems(blok));
