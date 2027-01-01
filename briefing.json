@@ -1,5 +1,5 @@
 {
- "naam": "Ochtendbriefing",
+ "naam": "Middagbriefing",
  "datum": "2027-01-01",
  "blokken": [
   {
@@ -532,6 +532,33 @@
    "emoji": "🌍",
    "items": [
     {
+     "titel": "Zeker twaalf doden gemeld in Gaza door Israëlische aanvallen",
+     "context": "Bij Israëlische aanvallen op Gaza zijn volgens Palestijnse functionarissen zeker twaalf mensen gedood. Onder meer Gaza-Stad en het vluchtelingenkamp Nuseirat waren doelwit van luchtaanvallen. In Gaza-Stad kwamen zeker zeven mensen om het leven, allemaal van dezelfde familie. Volgens Al Jazeera zijn er ook twee kinderen onder de slachtoffers. In Nuseirat werd onder meer een voertuig getroffen door ",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2646079",
+     "bron": "NOS",
+     "tijd": "12:12",
+     "sorteer": "2027-01-01T12:12:13+01:00"
+    },
+    {
+     "titel": "Jongetje na dagen gered uit sneeuw na lawine in Indiaas dorp Kashmir",
+     "context": "In het Indiase deel van Kashmir is na een lawine een jongen van 6 of 7 jaar oud levend onder de sneeuw vandaan gehaald. Dat melden de lokale autoriteiten. Hij had meerdere dagen onder de sneeuw vastgezeten in de Gurez-vallei. Nadat hij was gered, was hij volgens lokale media in shock. De politie meldt dat er inmiddels 31 lichamen zijn geborgen. Volgens de laatste cijfers van het Indiase leger zijn",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2646072",
+     "bron": "NOS",
+     "tijd": "10:38",
+     "sorteer": "2027-01-01T10:38:49+01:00"
+    },
+    {
+     "titel": "Hof Californië handhaaft doodstraf, voorstel om straffen om te zetten afgewezen",
+     "context": "De doodstraffen van honderden gevangenen in Californië worden niet omgezet in levenslang. Het Hooggerechtshof van de staat heeft een verzoek van gouverneur Gavin Newsom afgewezen. Newsom kondigde begin november aan dat hij de doodstraffen van alle 548 terdoodveroordeelden in de Amerikaanse staat wil omzetten in levenslange gevangenisstraffen zonder uitzicht op vervroegde vrijlating. Voor 382 van h",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2646066",
+     "bron": "NOS",
+     "tijd": "09:26",
+     "sorteer": "2027-01-01T09:26:38+01:00"
+    },
+    {
      "titel": "Nachtelijke herdenking in Crans-Montana, jaar na fatale cafébrand",
      "context": "In het Zwitserse bergdorp Crans-Montana is stilgestaan bij de dodelijke cafébrand van een jaar geleden. Honderden overlevenden en nabestaanden waren afgekomen op de nachtelijke herdenking, kort na de jaarwisseling. In de nieuwjaarsnacht van 2026 kwamen 41 bezoekers van de bar Le Constellation om het leven toen brand uitbrak. Hun namen en foto's staan op een monument in het dorp. Bij de brand raakt",
      "rubrieken": [],
@@ -541,58 +568,22 @@
      "sorteer": "2027-01-01T03:58:03+01:00"
     },
     {
-     "titel": "Skiongeluk in Oostenrijk eist leven van 14-jarige Nederlandse jongen",
-     "context": "Een 14-jarige Nederlandse jongen is overleden aan de gevolgen van een skiongeluk in de Oostenrijkse deelstaat Tirol. Dat meldt de politie van Tirol. Het ongeluk gebeurde gisterochtend rond 09.20 uur in het skigebied Fiss-Ladis. De jongen was aan het skiën op een zwarte piste, samen met zijn moeder en vrienden. Volgens de Oostenrijkse politie ging de jongen waarschijnlijk te snel op de steile helli",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2646034",
-     "bron": "NOS",
-     "tijd": "22:06",
-     "sorteer": "2026-12-31T22:06:59+01:00"
-    },
-    {
-     "titel": "Iconische 'Marlboro-man' Peter Walker overleden",
-     "context": "Peter Walker, die in de jaren 50 het boegbeeld werd van de Marlboro-sigaretten, is overleden. Hij is 99 jaar geworden. De reclame met de zogenoemde 'Marlboro-man' werd iconisch en zette het merk op de kaart als dé sigaret voor de echte man. Gekleed als cowboy en gezeten op een paard moest Walker met zijn toegeknepen blik het merk een masculiener imago geven. Als ware hij Lucky Luke keek hij uit ov",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2646030",
-     "bron": "NOS",
-     "tijd": "20:17",
-     "sorteer": "2026-12-31T20:17:46+01:00"
-    },
-    {
-     "titel": "Dodental na lawine in Kashmir naar 65, reddingsoperatie verloopt stroef",
-     "context": "Het dodental van de lawine in het Indiase deel van Kashmir is opgelopen naar 65, melden de Indiase autoriteiten. Nog altijd worden veel mensen vermist, al worden geen aantallen meer genoemd. Vanochtend was er nog sprake van tientallen vermisten. Het dorpje Gund Gul Sheikh in de Gurez-vallei in de Himalaya is volgens berichten het hardst getroffen. Hoogstwaarschijnlijk werd het dorpje twee of drie ",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2646022",
-     "bron": "NOS",
-     "tijd": "17:29",
-     "sorteer": "2026-12-31T17:29:30+01:00"
-    },
-    {
-     "titel": "Russische oorlogskas loopt EU-miljarden mis na importverbod op vloeibaar gas",
-     "context": "Vanaf morgen mogen EU-landen geen vloeibaar gas (lng) meer importeren vanuit Rusland, bijna vijf jaar na de grootschalige Russische inval in Oekraïne. De stap maakt EU-landen, die dit jaar nog voor miljarden euro's Russisch gas kochten, afhankelijker van de Verenigde Staten. De Oekraïense Valeria Izjyk lobbyt al enige tijd in Brussel voor maatregelen als deze. Ze is het er dan ook mee eens. \"Het s",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2646011",
-     "bron": "NOS",
-     "tijd": "16:11",
-     "sorteer": "2026-12-31T16:11:43+01:00"
-    },
-    {
-     "titel": "Live: Hooggerechtshof Californië niet akkoord met omzetten doodstraffen naar levenslang",
+     "titel": "Live: Zeldzame rust in Oekraïense steden tijdens bestand, maar burgerdoden en gevechten aan het front",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/liveblog-politiek-vs-trump-amerika~be80fb9e/",
+     "link": "https://www.volkskrant.nl/buitenland/live-zeldzame-rust-in-oekraiense-steden-tijdens-bestand-maar-burgerdoden-en-gevechten-aan-het-front~bbecbf32/",
      "bron": "de Volkskrant",
-     "tijd": "05:41",
-     "sorteer": "2027-01-01T04:41:00+00:00"
+     "tijd": "11:44",
+     "sorteer": "2027-01-01T10:44:00+00:00"
     },
     {
-     "titel": "Live: Trump geeft opdracht om importheffing op auto’s Canada te verhogen tot 35 procent",
+     "titel": "Live: Israël doodt dertien Palestijnen bij aanvallen op Gaza",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/live-trump-geeft-opdracht-om-importheffing-op-auto-s-canada-te-verhogen-tot-35-procent~b15e7a0a/",
+     "link": "https://www.volkskrant.nl/buitenland/live-israel-doodt-dertien-palestijnen-bij-aanvallen-op-gaza~bef8db53/",
      "bron": "de Volkskrant",
-     "tijd": "00:52",
-     "sorteer": "2026-12-31T23:52:00+00:00"
+     "tijd": "11:40",
+     "sorteer": "2027-01-01T10:40:00+00:00"
     },
     {
      "titel": "Trump beweert dat volgens Israël Cubaanse drones Mar-a-Lago konden raken",
@@ -611,76 +602,76 @@
    "emoji": "🇳🇱",
    "items": [
     {
-     "titel": "2027 ingeluid met feest, incidenten en tóch veel vuurwerk",
-     "context": "Bij de eerste jaarwisseling sinds het ingaan van het vuurwerkverbod is toch veel vuurwerk afgestoken. Van Leeuwarden tot Maastricht en van Den Haag tot Enschede gingen pijlen de lucht in, zo is te zien op beelden. Ook is op veel plaatsen knalvuurwerk afgestoken. Voor het eerst was vrijwel geen vuurwerk toegestaan in Nederland. Uitgezonderd waren klein vuurwerk, zoals sterretjes en sierfonteintjes,",
+     "titel": "Hack bij sollicitatieplatform treft ook politie: opsporingsonderzoek gestart",
+     "context": "Ook de politie is slachtoffer van de hack bij het sollicitatieplatform Ubeeo. Gisteren bleek dat cybercriminelen mogelijk gegevens van vele tienduizenden sollicitanten in handen hebben gekregen. De politie laat weten als werkgever te bekijken wat de impact op de organisatie is. Verder is er een onderzoek gestart naar de hack. Dat kan ook zonder dat er formeel aangifte is gedaan, zegt de woordvoerd",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2646051",
+     "link": "https://nos.nl/l/2646080",
      "bron": "NOS",
-     "tijd": "05:55",
-     "sorteer": "2027-01-01T05:55:10+01:00"
+     "tijd": "12:14",
+     "sorteer": "2027-01-01T12:14:09+01:00"
     },
     {
-     "titel": "Vuurwerkdode in Oldenzaal bij eerste jaarwisseling met vuurwerkverbod",
-     "context": "In Oldenzaal is iemand om het leven gekomen door een vuurwerkincident, meldt de politie. Het incident gebeurde rond 21.00 uur. De exacte toedracht is niet bekendgemaakt. De regionale krant Tubantia meldt dat het gaat om een vader van drie kinderen. Hij zou bij een groepje hebben gehoord dat zwaar vuurwerk zou hebben afgestoken. De krant baseert zich op buurtbewoners. De politie doet forensisch ond",
+     "titel": "Dode in vakantiewoning Ameland, verdachte opgepakt",
+     "context": "De politie heeft vanochtend een dode gevonden in een vakantiewoning op Ameland. Een persoon die op dat moment in de woning aanwezig was, is aangehouden. Na een melding van een geweldsincident in het dorp Buren ging de politie naar de vakantiewoning toe. Daar werd de overleden persoon gevonden. De aangehouden persoon wordt gezien als verdachte, schrijft Omrop Fryslân . De politie doet onderzoek naa",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2646035",
+     "link": "https://nos.nl/l/2646078",
      "bron": "NOS",
-     "tijd": "22:30",
-     "sorteer": "2026-12-31T22:30:28+01:00"
+     "tijd": "12:07",
+     "sorteer": "2027-01-01T12:07:24+01:00"
     },
     {
-     "titel": "Bank NIBC haalt website offline vanwege 'aanhoudende cyberactiviteit'",
-     "context": "De website van de NIBC-bank is uit voorzorg offline gehaald vanwege \"aanhoudende cyberactiviteiten\". Een woordvoerder van NIBC zegt dat de bank daarmee \"het zekere voor het onzekere\" neemt. Op de site staat alleen een korte verklaring. Gisteren maakte de bank zijn spaarrekeningen voor de tweede keer in korte tijd ontoegankelijk, omdat er sprake was van \"verhoogde cyberactiviteit\". Wat dat precies ",
+     "titel": "Geen nieuwjaarsduik, maar naar een clubfeest: 'Knallend het nieuwe jaar in'",
+     "context": "New Year's Marathon of The First Dance of 2027: wie tijdens oudjaarsnacht het feesten heeft overgeslagen, kan vandaag in genoeg clubs terecht om het nieuwe jaar in te luiden. En dat zijn er dit jaar in de grote steden opvallend veel. Nieuwjaarsdag valt op een vrijdag, waardoor voor velen het lange weekend pas net is begonnen. Evenementenlocatie Reborn Whitehouse in Scheveningen is pas een jaar ope",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2646033",
+     "link": "https://nos.nl/l/2646075",
      "bron": "NOS",
-     "tijd": "21:37",
-     "sorteer": "2026-12-31T21:37:30+01:00"
+     "tijd": "11:30",
+     "sorteer": "2027-01-01T11:30:01+01:00"
     },
     {
-     "titel": "Zes mensen gered bij brand in Den Haag",
-     "context": "De brandweer heeft zes mensen gered uit een portiekwoning in het centrum van Den Haag. In de kelderbox van het pand aan de Oog in 't Zeilstraat was brand ontstaan. De brand ontstond even voor 19.00 uur. \"Het was een zoekplaatje waar de brand precies woedde\", zegt een woordvoerder van de brandweer. De geredde mensen zijn door de brandweer naar buiten gebracht. Bij twee van hen gebeurde dat met een ",
+     "titel": "Man (40) uit Oldenzaal kwam om door mortierbom, stak hem zelf af",
+     "context": "De man van 40 die gisteren om het leven kwam door vuurwerk in het Twentse Oldenzaal probeerde een mortierbom aan te steken. Dat meldt de politie. De mortierbom, ook wel shell genoemd, ontplofte volgens de politie \"vrijwel direct na het afsteken\". De man was op slag dood. Er wordt verder geen strafrechtelijk onderzoek ingesteld naar zijn overlijden. Volgens RTV Oost en de regionale krant Tubantia g",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2646032",
+     "link": "https://nos.nl/l/2646071",
      "bron": "NOS",
-     "tijd": "21:19",
-     "sorteer": "2026-12-31T21:19:32+01:00"
+     "tijd": "10:32",
+     "sorteer": "2027-01-01T10:32:01+01:00"
     },
     {
-     "titel": "Gegevens van vele tienduizenden sollicitanten mogelijk in handen van hackers, losgeld geëist",
-     "context": "Na een hack bij sollicitatieplatform Ubeeo zijn mogelijk gegevens van vele tienduizenden sollicitanten in handen gekomen van cybercriminelen. Volgens Ubeeo is de aanval opgeëist door iemand die lid zegt te zijn van hackersgroep ShinyHunters. Een woordvoerder zegt dat er losgeld is geëist en dat er wordt gedreigd om gegevens te publiceren. De hack bij Ubeeo kwam gisteren aan het licht. Dat Rotterda",
+     "titel": "Ook maatregelen Rabobank om cyberdreiging, tijdelijk geen spaarrekening openen of aanpassen",
+     "context": "Door een aanhoudende cyberdreiging kunnen klanten van de Rabobank tijdelijk geen spaarrekening openen of aanpassen. Volgens de bank is deze beslissing genomen uit voorzorg. Andere diensten van de bank zijn nog beschikbaar. Zo kunnen klanten nog wel geld opnemen of spaargeld inleggen. De bank geeft verder geen toelichting en verwijst alleen naar de \"aanhoudende dreigingen\". Forse toename cyberaanva",
      "rubrieken": [],
-     "link": "https://nos.nl/l/2646025",
+     "link": "https://nos.nl/l/2646070",
      "bron": "NOS",
-     "tijd": "17:46",
-     "sorteer": "2026-12-31T17:46:40+01:00"
+     "tijd": "10:07",
+     "sorteer": "2027-01-01T10:07:11+01:00"
     },
     {
-     "titel": "Toen mannen volhielden dat schansspringen ‘medisch ongepast’ was voor vrouwen",
+     "titel": "Live: Te vroeg ontplofte mortierbom oorzaak van vuurwerkdode in Oldenzaal • Oogziekenhuis meldt minder gewonden",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/binnenland/toen-mannen-volhielden-dat-schansspringen-medisch-ongepast-was-voor-vrouwen~b8c86412/",
+     "link": "https://www.volkskrant.nl/binnenland/live-te-vroeg-ontplofte-mortierbom-oorzaak-van-vuurwerkdode-in-oldenzaal-oogziekenhuis-meldt-minder-gewonden~b27d6b010/",
      "bron": "de Volkskrant",
-     "tijd": "05:00",
-     "sorteer": "2027-01-01T04:00:42+00:00"
+     "tijd": "11:57",
+     "sorteer": "2027-01-01T10:57:00+00:00"
     },
     {
-     "titel": "Nog steeds vuurwerk, noodbevelen, arrestaties en ME-charges tijdens eerste vuurwerkloze jaarwisseling. Maar veel minder",
+     "titel": "Eerste ‘vuurwerkvrije’ jaarwisseling: nog steeds veel vuurwerk, noodbevelen, arrestaties en ME-charges, maar minder dan voorheen",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/binnenland/nog-steeds-vuurwerk-noodbevelen-arrestaties-en-me-charges-tijdens-eerste-vuurwerkloze-jaarwisseling-maar-veel-minder~b3545da8/",
+     "link": "https://www.volkskrant.nl/binnenland/eerste-vuurwerkvrije-jaarwisseling-nog-steeds-veel-vuurwerk-noodbevelen-arrestaties-en-me-charges-maar-minder-dan-voorheen~b3545da8/",
      "bron": "de Volkskrant",
-     "tijd": "03:56",
-     "sorteer": "2027-01-01T02:56:00+00:00"
+     "tijd": "07:05",
+     "sorteer": "2027-01-01T06:05:00+00:00"
     },
     {
-     "titel": "Beduidend minder vuurwerk afgestoken dan andere jaren, dode door vuurwerkincident in Oldenzaal",
+     "titel": "Iets minder vuurwerkslachtoffers, Oogziekenhuis ziet sterke afname van oogletsel",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.trouw.nl/binnenland/live-jaarwisseling-beduidend-minder-vuurwerk-afgestoken-dan-andere-jaren-dode-door-vuurwerkincident-in-oldenzaal~bc4cbc8c/",
+     "link": "https://www.trouw.nl/binnenland/nog-altijd-veel-incidenten-op-oudjaarsavond-maar-ook-bemoedigende-signalen-na-vuurwerkverbod~b66e94d7/",
      "bron": "Trouw",
-     "tijd": "01:50",
-     "sorteer": "2027-01-01T00:50:00+00:00"
+     "tijd": "09:20",
+     "sorteer": "2027-01-01T08:20:00+00:00"
     }
    ]
   },
@@ -689,6 +680,24 @@
    "titel": "Zwolle en omgeving",
    "emoji": "📍",
    "items": [
+    {
+     "titel": "Schaatsen of niet? Dit is het weerbericht voor januari",
+     "context": "De kerstman is vertrokken, de oliebollen zijn op en het vuurwerk is gedoofd. Met andere woorden: het nieuwe jaar is begonnen! Wat heeft het weer voor Zwolle in petto deze maand? Donny de Koning, meteoroloog bij Weeronline, blikt vooruit.",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/zwolle/weerbericht-januari-2027-zwolle~abd911de/",
+     "bron": "de Stentor",
+     "tijd": "10:00",
+     "sorteer": "2027-01-01T09:00:00+00:00"
+    },
+    {
+     "titel": "Van evenementen tot andere bustijden: dit heeft 2027 in petto voor Zwolle",
+     "context": "Hallo 2027! Het nieuwe jaar betekent veel veranderingen voor Zwolle en dus ook voor jou als Zwollenaar. Van hogere verkeersboetes tot veranderingen in de ov-dienstregeling: we zetten alles voor je op een rij.",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/zwolle/veranderingen-2027-voor-zwolle~a0271614/",
+     "bron": "de Stentor",
+     "tijd": "09:00",
+     "sorteer": "2027-01-01T08:00:27+00:00"
+    },
     {
      "titel": "Met onweer in de lucht begint vuurwerkshow in Zwolle ‘gewoon’, elders in stad minder vuurwerk",
      "context": "Met het onweer nog in de lucht en veel regen begint een grote vuurwerkshow in Zwolle ‘gewoon’ precies aan het begin van het nieuwe jaar. Op andere plekken in de stad ging er volgens inwoners minder vuurwerk de lucht in dan vorig jaar.",
@@ -717,22 +726,18 @@
      "sorteer": "2026-12-31T18:00:00+00:00"
     },
     {
-     "titel": "Bankstoring treft ook Zwolle, maar uitkeringen en leefgeld komen toch nog voor de jaarwisseling",
-     "context": "Een uitkering die niet op de rekening verschijnt. Voor veel mensen betekent dat direct zorgen over boodschappen of de huur. Dat dreigde aan het einde van het jaar in Zwolle te gebeuren, maar de gemeente wist de betalingen op het laatste moment toch uit te voeren.",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/zwolle/bankstoring-treft-ook-zwolle-maar-uitkeringen-en-leefgeld-komen-toch-nog-voor-de-jaarwisseling~ae422d4b/",
-     "bron": "de Stentor",
-     "tijd": "16:00",
-     "sorteer": "2026-12-31T15:00:00+00:00"
-    },
-    {
-     "titel": "Van ijssalon tot pindakaaswinkel: deze bekende Zwolse zaken sloten in 2026 de deuren",
-     "context": "Loop je door de stad en kun je ineens je favoriete hotspot niet meer vinden? Kan kloppen. Van Davo tot 101winkels en van Lisa’s Deli tot de pindakaaswinkel: een greep uit bekende zaken in Zwolle die in 2026 verdwenen.",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/zwolle/van-ijssalon-tot-pindakaaswinkel-deze-bekende-zwolse-zaken-sloten-in-2026-de-deuren~a7235162e/",
-     "bron": "de Stentor",
-     "tijd": "14:30",
-     "sorteer": "2026-12-31T13:30:05+00:00"
+     "titel": "Lever je kerstboom in en maak kans op een cadeaubon",
+     "context": "Wat doe je met je kerstboom na de feestdagen? Inwoners van de gemeente Kampen kunnen hun boom op woensdag 6 januari 2027 inleveren tijdens de ... Lees meer",
+     "rubrieken": [
+      "Algemeen",
+      "Inzamellocaties",
+      "Kampen",
+      "Kerstbomenactie"
+     ],
+     "link": "https://1zwolle.nl/nieuws/221664/lever-je-kerstboom-in-en-maak-kans-op-een-cadeaubon.html",
+     "bron": "Weblog Zwolle",
+     "tijd": "09:03",
+     "sorteer": "2027-01-01T08:03:00+00:00"
     },
     {
      "titel": "Uit de hand gelopen vreugdevuur zorgt voor brandweerinzet",
@@ -769,17 +774,6 @@
      "bron": "Weblog Zwolle",
      "tijd": "01:38",
      "sorteer": "2027-01-01T00:38:32+00:00"
-    },
-    {
-     "titel": "Lange wachtrijen voor oliebollen? Niet bij deze drive-thru: ‘Je krijgt ze gewoon door je autoraampje’",
-     "context": "Op de laatste dag van het jaar willen we allemaal oliebollen. Bij sommige bakkers staan er urenlange rijen om nog een paar gefrituurde lekkernijen te ... Lees meer",
-     "rubrieken": [
-      "Algemeen"
-     ],
-     "link": "https://1zwolle.nl/nieuws/221745/lange-wachtrijen-voor-oliebollen-niet-bij-de-oliebollendrive-thru-je-krijgt-ze-gewoon-door-je-autoraampje.html",
-     "bron": "Weblog Zwolle",
-     "tijd": "16:55",
-     "sorteer": "2026-12-31T15:55:53+00:00"
     }
    ]
   },
@@ -803,7 +797,7 @@
    "emoji": "⚽",
    "items": [],
    "voetbal": {
-    "bijgewerkt": "07:00",
+    "bijgewerkt": "12:30",
     "uitslagen": [],
     "stand": [
      {
@@ -960,18 +954,42 @@
    "emoji": "🌿",
    "items": [
     {
+     "titel": "Natuurjournaal 1 januari 2027",
+     "toelichting": "Een vliegende start van het jaar met vleermuizen en de zilvermeeuw.",
+     "bron": "Nature Today",
+     "tijd": "06:45",
+     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36240",
+     "sorteer": "2027-01-01T05:45:00+00:00"
+    },
+    {
+     "titel": "Roesjes in de winter",
+     "toelichting": "De meeste vlinders overwinteren als eitje, rups of pop. Dat geldt voor veel dagvlinders, maar ook voor veel nachtvlinders. Van de nachtvlinders is het roesje echter een bekende vlinderoverwinteraar. Die kun je nu vinden,",
+     "bron": "Nature Today",
+     "tijd": "07:00",
+     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36235",
+     "sorteer": "2027-01-01T06:00:00+00:00"
+    },
+    {
+     "titel": "Meer biodiversiteit in agrarisch landschap dankzij houtige landschapselementen",
+     "toelichting": "Met de wintermaanden is het weer de tijd van het jaar voor beheer van houtige landschapselementen. Deze zijn onmisbaar voor de biodiversiteit in het agrarisch landschap. Ze zorgen voor een leefwereld én voedsel voor voge",
+     "bron": "Nature Today",
+     "tijd": "12:00",
+     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36236",
+     "sorteer": "2027-01-01T11:00:00+00:00"
+    },
+    {
+     "titel": "Niet alleen wat je eet, maar ook hoe: zo worden insecten smakelijker",
+     "toelichting": "Het eten van insecten kan een duurzaam alternatief zijn voor dierlijke eiwitbronnen. Toch voelen veel mensen weerstand bij de gedachte om deze beestjes op hun bord te krijgen. Spaanse wetenschappers onderzochten hoe die ",
+     "bron": "Scientias",
+     "tijd": "08:30",
+     "link": "https://scientias.nl/niet-alleen-wat-je-eet-maar-ook-hoe-zo-worden-insecten-smakelijker/"
+    },
+    {
      "titel": "Eerste jaarwisseling met landelijk vuurwerkverbod: krijgen vogels nu eindelijk rust?",
      "toelichting": "Voor het eerst blijft de Nederlandse nieuwjaarsnacht officieel vrij van vuurpijlen en knalvuurwerk uit particuliere handen. Voor dieren klinkt dat als een verademing, maar of het echt stil wordt in de lucht, is allermins",
      "bron": "Scientias",
      "tijd": "11:02",
      "link": "https://scientias.nl/eerste-jaarwisseling-met-landelijk-vuurwerkverbod-krijgen-vogels-nu-eindelijk-rust/"
-    },
-    {
-     "titel": "1 januari is écht een goed moment om je leven te veranderen",
-     "toelichting": "Meer bewegen, gezonder eten, minder op je telefoon zitten: misschien heb je je lijstje met goede voornemens voor 2027 al klaar. En ja, 1 januari is de uitgelezen dag om daarmee te beginnen. Natuurlijk is 1 januari in fei",
-     "bron": "Scientias",
-     "tijd": "08:30",
-     "link": "https://scientias.nl/waarom-1-januari-echt-een-goed-moment-is-om-je-leven-te-veranderen/"
     }
    ]
   },
@@ -981,22 +999,22 @@
    "emoji": "🌤️",
    "items": [],
    "weer": {
-    "nu": 4.2,
-    "gevoel": 0.5,
-    "wind": "ZZW 3",
+    "nu": 4.7,
+    "gevoel": 1.7,
+    "wind": "ZZO 3",
     "station": "Heino",
-    "bericht": "Allereerst iedereen natuurlijk een heel gelukkig en boeiend 2027 toegewenst! Het weer is meteen al interessant. Later vandaag dringt een gebied met regen het land binnen en is er regionaal ook kans op natte sneeuw.Vanochtend wisselen wolken en de zon elkaar af en valt eerst nog een enkele bui, mogelijk met korrelhagel. Later in de ochtend is het een tijdje droog.",
-    "vandaag": "Later vandaag dringt een gebied met regen het land binnen en is er regionaal ook kans op natte sneeuw. Vanochtend wisselen wolken en de zon elkaar af en valt eerst nog een enkele bui, mogelijk met korrelhagel.",
-    "temperatuur": "De van zuidwest naar zuid draaiende wind neemt geleidelijk af en de temperaturen liggen aan het einde van de ochtend tussen 4 en 6 graden.",
+    "bericht": "Het weer is op deze eerste dag van het nieuwe jaar meteen boeiend. Vanmiddag gaat het vanuit het zuiden regenen en regionaal is er ook kans op natte sneeuw. Misschien kleurt het aan het eind van de dag lokaal zelfs even wit!Vanmiddag krijgen we te maken met de invloed van een lagedrukgebied dat via het noorden van Frankrijk en België naar het oosten trekt.",
+    "vandaag": "Vanmiddag gaat het vanuit het zuiden regenen en regionaal is er ook kans op natte sneeuw. Misschien kleurt het aan het eind van de dag lokaal zelfs even wit!Vanmiddag krijgen we te maken met de invloed van een lagedrukgebied dat via het noorden van Frankrijk en België naar het oosten trekt.",
+    "temperatuur": "De middagtemperatuur komt uit tussen 4 en 7 graden, maar tijdens natte sneeuw ligt de temperatuur maar net boven het vriespunt.",
     "zwolle": {
-     "zin": "Voor Zwolle zelf: lichte regen, 2 tot 5 graden, 100% kans op neerslag, wind uit het zuiden, kracht 4.",
+     "zin": "Voor Zwolle zelf: regen, 2 tot 5 graden, 100% kans op neerslag, weinig zon, wind uit het zuiden, kracht 4.",
      "max": 5,
      "min": 2,
      "regenkans": 100,
-     "omschrijving": "lichte regen"
+     "omschrijving": "regen"
     },
     "vooruit": "Af en toe zon, enkele (winterse) buien en in de nacht en ochtend landinwaarts lichte vorst en op maandag en dinsdag mogelijk mist. Vanaf dinsdag hogere temperaturen, af en toe regen en later weer buien. Langs de kust vrij veel wind.",
-    "omslag": "Nachtvorst in aantocht: zondag tot 0 graden.",
+    "omslag": "Nachtvorst in aantocht: maandag tot -1 graden.",
     "min": "2",
     "max": "5",
     "regenkans": 100,
@@ -1005,19 +1023,17 @@
     "morgen": {
      "omschrijving": "Afwisselend bewolkt met (mogelijk) wat lichte regen",
      "min": "2",
-     "max": "5",
+     "max": "6",
      "regenkans": 100
     }
    }
   }
  ],
  "status": {
-  "ronde": "Ochtendbriefing",
-  "opgehaald": "07:00",
-  "blokken": 7,
-  "berichten": 28,
-  "problemen": [
-   "Nature Today: timeout"
-  ]
+  "ronde": "Middagbriefing",
+  "opgehaald": "12:30",
+  "blokken": 8,
+  "berichten": 30,
+  "problemen": []
  }
 }
