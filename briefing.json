@@ -1,5 +1,5 @@
 {
- "naam": "Ochtendbriefing",
+ "naam": "Middagbriefing",
  "datum": "2027-01-02",
  "blokken": [
   {
@@ -551,8 +551,17 @@
    "emoji": "🌍",
    "items": [
     {
-     "titel": "VS en Israël vallen opnieuw Iran aan, explosies op meerdere plekken",
-     "context": "De Verenigde Staten en Israël hebben nieuwe aanvallen uitgevoerd op Iran, meldt de Amerikaanse president Trump. Op verschillende plekken in Iran zijn explosies gehoord. Er waren ontploffingen in de hoofdstad Teheran, in het zuiden en in Mashhad, de op een na grootste stad van Iran, in het noordoosten. Bij een van die aanvallen zou Saeed Jalili zijn gedood. Hij was tot 2013 hoofdonderhandelaar voor",
+     "titel": "Demonstrant gooit verf over schilderij Van Gogh uit protest tegen Israël",
+     "context": "Een Amerikaanse man heeft op nieuwjaarsdag rode verf gegooid op De Sterrennacht van Vincent van Gogh. Dat wereldberoemde schilderij hangt in het Museum of Modern Art (MoMA) in New York. De man van 27 jaar gooide de verf uit protest tegen het Israëlische geweld tegen kinderen in Gaza en de militaire steun van de VS aan Israël. \"Mijn geweldloze actie lijkt schokkend, maar het is niets vergeleken bij",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2646157",
+     "bron": "NOS",
+     "tijd": "10:41",
+     "sorteer": "2027-01-02T10:41:10+01:00"
+    },
+    {
+     "titel": "Opnieuw aanvallen in het Midden-Oosten, oorlog tussen VS-Israël en Iran voortgezet",
+     "context": "De Verenigde Staten en Israël hebben nieuwe aanvallen uitgevoerd op Iran. De Amerikaanse president Trump meldde dat al even na middernacht. Op verschillende plekken in Iran waren toen explosies gehoord, onder meer van ontploffingen in de hoofdstad Teheran, in het zuiden en in Mashhad, de op een na grootste stad van Iran, in het noordoosten. Bij een van die aanvallen is de Iraanse adviseur Saeed Ja",
      "rubrieken": [],
      "link": "https://nos.nl/l/2646137",
      "bron": "NOS",
@@ -578,49 +587,31 @@
      "sorteer": "2027-01-01T22:21:36+01:00"
     },
     {
-     "titel": "Oekraïne en Rusland beschuldigen elkaar van schenden nieuwjaarsbestand",
-     "context": "Oekraïne en Rusland beschuldigen elkaar van het schenden van het tijdelijke bestand, dat om 22.01 uur Nederlandse tijd op nieuwjaarsavond afliep. Meteen na het aflopen van het bestand meldden Oekraïense autoriteiten dat Rusland raketaanvallen uitvoert op de Oekraïense hoofdstad Kyiv. Ook andere gebieden in het noorden en midden van het land zouden bestookt worden. Het 48-urige bestand ging woensda",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2646129",
-     "bron": "NOS",
-     "tijd": "21:07",
-     "sorteer": "2027-01-01T21:07:51+01:00"
-    },
-    {
-     "titel": "Jaar na exit Maduro: oliedeals met VS, minder repressie, maar geen verkiezingen",
-     "context": "Voor Venezuela loopt een bewogen jaar ten einde. Dat begon met explosies in hoofdstad Caracas, in de vroege ochtend van 3 januari, de dag dat de VS president Maduro en zijn echtgenote ontvoerde naar New York. Een halfjaar later volgde een dubbele aardbeving met zeker 6500 doden tot gevolg. Hoe is het nu in Venezuela, waar de overgebleven regering van Maduro onder Amerikaanse druk allerlei concessi",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2646127",
-     "bron": "NOS",
-     "tijd": "20:29",
-     "sorteer": "2027-01-01T20:29:02+01:00"
-    },
-    {
-     "titel": "Venezuela hoopt een jaar na Trumps inval nog altijd op democratie: ‘Het gaat slechter sinds ze die klootzak Maduro hebben meegenomen’",
+     "titel": "Live: VS en Israël treffen bunker Iraanse opperste leider en huizen van andere Iraanse kopstukken",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/venezuela-hoopt-een-jaar-na-trumps-inval-nog-altijd-op-democratie-het-gaat-slechter-sinds-ze-die-klootzak-maduro-hebben-meegenomen~bcce9a8b/",
+     "link": "https://www.volkskrant.nl/buitenland/live-vs-en-israel-treffen-bunker-iraanse-opperste-leider-en-huizen-van-andere-iraanse-kopstukken~bef8db53/",
      "bron": "de Volkskrant",
-     "tijd": "05:00",
-     "sorteer": "2027-01-02T04:00:27+00:00"
+     "tijd": "12:16",
+     "sorteer": "2027-01-02T11:16:00+00:00"
     },
     {
-     "titel": "‘Het vaderland of de dood’: Cubaanse regering spreekt vol bravoure, terwijl het volk in spanning zit",
+     "titel": "VS raakt honderden Iraanse doelen, Iran reageert met bommen in de regio: dit weten we over de nieuwe aanvallen op Iran",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/buitenland/het-vaderland-of-de-dood-cubaanse-regering-spreekt-vol-bravoure-terwijl-het-volk-in-spanning-zit~b08ab671/",
+     "link": "https://www.volkskrant.nl/buitenland/vs-raakt-honderden-iraanse-doelen-iran-reageert-met-bommen-in-de-regio-dit-weten-we-over-de-nieuwe-aanvallen-op-iran~b15d6131/",
      "bron": "de Volkskrant",
-     "tijd": "05:00",
-     "sorteer": "2027-01-02T04:00:00+00:00"
+     "tijd": "10:37",
+     "sorteer": "2027-01-02T09:37:00+00:00"
     },
     {
-     "titel": "VS en Israël hervatten aanvallen op Iran; ‘honderden doelen getroffen’",
+     "titel": "D66 keurt nieuwe aanvallen op Iran af, ook CDA kritisch",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.trouw.nl/buitenland/live-oorlog-midden-oosten-vs-en-israel-hervatten-aanvallen-op-iran-honderden-doelen-getroffen~b4cda6da/",
+     "link": "https://www.trouw.nl/buitenland/live-oorlog-midden-oosten-d66-keurt-nieuwe-aanvallen-op-iran-af-ook-cda-kritisch~b4cda6da/",
      "bron": "Trouw",
-     "tijd": "04:45",
-     "sorteer": "2027-01-02T03:45:00+00:00"
+     "tijd": "12:14",
+     "sorteer": "2027-01-02T11:14:00+00:00"
     }
    ]
   },
@@ -629,6 +620,15 @@
    "titel": "Nederland",
    "emoji": "🇳🇱",
    "items": [
+    {
+     "titel": "Nieuwjaarsfeest op Curaçao eindigt in grote brand bij populaire strandclub",
+     "context": "Wat een van de gezelligste dagen van het jaar had moeten worden, is op Curaçao geëindigd in een grote brand. Kort na de traditionele nieuwjaarsduik bij strandclub Zanzibar in Jan Thiel zijn drie winkels volledig uitgebrand. Duizenden eilandbewoners en vakantiegangers, onder wie veel Nederlanders, hadden er het nieuwe jaar ingeluid. De dj draaide nog muziek en bezoekers zaten na te genieten van de ",
+     "rubrieken": [],
+     "link": "https://nos.nl/l/2646148",
+     "bron": "NOS",
+     "tijd": "07:46",
+     "sorteer": "2027-01-02T07:46:19+01:00"
+    },
     {
      "titel": "Oud-militair Bol Kerrebijn (99) overleden, laatste KNIL-veteraan van Bronbeek",
      "context": "De KNIL-veteraan Bol Kerrebijn is op 99-jarige leeftijd overleden. Hij was de laatste oud-militair van het Koninklijk Nederlandsch-Indisch Leger die in het militaire veteranenhuis Bronbeek in Arnhem woonde. Kerrebijn overleed afgelopen nacht, kort na de jaarwisseling. Commandant Van Kuijck van het tehuis Bronbeek omschrijft hem als markant en uniek. \"Hij heeft bijna een eeuw 'gedragen', in zijn bl",
@@ -657,22 +657,22 @@
      "sorteer": "2027-01-01T18:23:34+01:00"
     },
     {
-     "titel": "Schade aan vernielde dorpsdino Boxtel ruim 30.000 euro: 'Dit is zo verdrietig'",
-     "context": "De schade aan een dinosaurus op een rotonde in Boxtel loopt op tot ruim 30.000 euro. Dat zegt de directeur van Oertijdmuseum in Boxtel, de eigenaar van de enorme dinosaurus die op oudjaarsavond werd vernield. Het beeld staat sinds 2017 op de rotonde in de Brabantse plaats. De dino werd geplaatst ter promotie van het Oertijdmuseum, dat in Boxtel is gevestigd. Op beelden die online worden gedeeld is",
-     "rubrieken": [],
-     "link": "https://nos.nl/l/2646110",
-     "bron": "NOS",
-     "tijd": "17:49",
-     "sorteer": "2027-01-01T17:49:31+01:00"
-    },
-    {
      "titel": "Van Weel: bocht ingezet naar nieuwe, veiligere manier van Nieuwjaar vieren",
      "context": "Minister Van Weel van Justitie ziet behalve \"verschrikkelijke\" incidenten ook positieve punten in de eerste jaarwisseling met het vuurwerkverbod. \"We hebben denk ik het begin ingezet van de bocht naar een wezenlijke verandering. Naar een nieuwe, veiligere manier van Nieuwjaar vieren\", is zijn voorlopige beeld op 1 januari. De minister benadrukt dat er minder vuurwerk is afgestoken en dat ook de aa",
      "rubrieken": [],
      "link": "https://nos.nl/l/2646101",
-     "bron": "NOS",
+     "bron": "NOS politiek",
      "tijd": "16:26",
      "sorteer": "2027-01-01T16:26:13+01:00"
+    },
+    {
+     "titel": "VS raakt honderden Iraanse doelen, Iran reageert met bommen in de regio: dit weten we over de nieuwe aanvallen op Iran",
+     "context": "",
+     "rubrieken": [],
+     "link": "https://www.volkskrant.nl/buitenland/vs-raakt-honderden-iraanse-doelen-iran-reageert-met-bommen-in-de-regio-dit-weten-we-over-de-nieuwe-aanvallen-op-iran~b15d6131/",
+     "bron": "de Volkskrant",
+     "tijd": "10:37",
+     "sorteer": "2027-01-02T09:37:00+00:00"
     },
     {
      "titel": "Misschien komt er nooit meer een Elfstedentocht, maar is dat nou zo erg?",
@@ -684,22 +684,13 @@
      "sorteer": "2027-01-02T04:00:28+00:00"
     },
     {
-     "titel": "‘Cash thuis hebben is ook gevaarlijk, want dieven weten dat mensen geld bewaren’",
+     "titel": "In een broodjeszaak kun je alleen zijn, eenzaam ben je er nooit",
      "context": "",
      "rubrieken": [],
-     "link": "https://www.volkskrant.nl/binnenland/cash-thuis-hebben-is-ook-gevaarlijk-want-dieven-weten-dat-mensen-geld-bewaren~b1242f9d/",
-     "bron": "de Volkskrant",
-     "tijd": "17:51",
-     "sorteer": "2027-01-01T16:51:45+00:00"
-    },
-    {
-     "titel": "Dry january steeds populairder, maar volhouden is de echte uitdaging",
-     "context": "",
-     "rubrieken": [],
-     "link": "https://www.trouw.nl/binnenland/dry-january-steeds-populairder-maar-volhouden-is-de-echte-uitdaging~b96a10ba/",
+     "link": "https://www.trouw.nl/binnenland/in-een-broodjeszaak-kun-je-alleen-zijn-eenzaam-ben-je-er-nooit~bbe00f90/",
      "bron": "Trouw",
-     "tijd": "22:00",
-     "sorteer": "2027-01-01T21:00:18+00:00"
+     "tijd": "08:00",
+     "sorteer": "2027-01-02T07:00:00+00:00"
     }
    ]
   },
@@ -708,6 +699,42 @@
    "titel": "Zwolle en omgeving",
    "emoji": "📍",
    "items": [
+    {
+     "titel": "Wereldwinkels zijn in de regio bij bosjes omgevallen, maar deze vestiging blijft fier overeind",
+     "context": "Het doek valt voor de ene na de andere wereldwinkel. Nu gaat ook de vestiging in Dalfsen dicht. Alleen Ommen houdt in de regio nog de deur open. Hoe lukt dat? En is er nog toekomst voor de beweging die een halve eeuw geleden eerlijke handel op de kaart zette?",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/ommen/wereldwinkels-zijn-in-de-regio-bij-bosjes-omgevallen-maar-deze-vestiging-blijft-fier-overeind~a1406a0c/",
+     "bron": "de Stentor",
+     "tijd": "11:00",
+     "sorteer": "2027-01-02T10:00:44+00:00"
+    },
+    {
+     "titel": "Op deze dag zie je tot wel 100 vallende sterren per uur boven Zwolle",
+     "context": "Wie gek is op vallende sterren, kan zich alvast verheugen op een meteorenzwerm. Boven Zwolle kun je, met een beetje geluk, tot wel honderd vallende sterren per uur spotten. Dat wordt genieten!",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/zwolle/meteorenzwerm-bootiden-2027-zwolle~a5feeb2d/",
+     "bron": "de Stentor",
+     "tijd": "10:00",
+     "sorteer": "2027-01-02T09:00:00+00:00"
+    },
+    {
+     "titel": "Van lasers op fietspad tot ‘uitkijkpost’: 7 x de populairste Zwolse mysteries van 2026",
+     "context": "In de rubriek ‘Mysteries’ zoekt indebuurt Zwolle naar antwoorden op bijzondere vraagstukken in Zwolle. In dit artikel zetten we de best gelezen mysteries van 2026 voor je op een rij.",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/zwolle/van-lasers-op-fietspad-tot-uitkijkpost-7-x-de-populairste-zwolse-mysteries-van-2026~a048eb95/",
+     "bron": "de Stentor",
+     "tijd": "09:00",
+     "sorteer": "2027-01-02T08:00:20+00:00"
+    },
+    {
+     "titel": "Verhuizing asielzoekers en nieuwe evenementen: dit staat Zwolle in 2027 te wachten",
+     "context": "Zo’n 800 nieuwe huizen, op meer plekken betaald parkeren en veel nieuwe muziekevenementen. Zwolle staat van alles te wachten in 2027. We zetten de belangrijkste ontwikkelingen op een rij.",
+     "rubrieken": [],
+     "link": "https://www.destentor.nl/zwolle/verhuizing-asielzoekers-en-nieuwe-evenementen-dit-staat-zwolle-in-2027-te-wachten~ac970111/",
+     "bron": "de Stentor",
+     "tijd": "07:00",
+     "sorteer": "2027-01-02T06:00:59+00:00"
+    },
     {
      "titel": "In Syrië hield Nada (31) zich staande in de oorlog, hier knokt ze voor een baan in het ziekenhuis",
      "context": "Ze leerde tijdens de oorlog in Syrië om sterk te zijn. Nada Yosbashi (31) werkte als wondverpleegkundige in het ziekenhuis en studeerde bij kaarslicht als de elektriciteit weer eens uitviel. Haar wilskracht heeft ze hard nodig om hier haar vak weer op te pakken. De weg naar een baan in het ziekenhuis blijkt vol hindernissen.",
@@ -718,40 +745,19 @@
      "sorteer": "2027-01-01T20:00:39+00:00"
     },
     {
-     "titel": "Bij deze nieuwjaarsduik staat de trailer er niet voor niets: zo is Harry er toch nog bij",
-     "context": "„Zullen we de Alpe d’Huez eens opfietsen?” Met een biertje op besloten twee Lemelervelders een jaar of twaalf geleden, zoals zoveel mannen op een dorpsfeest, tot een uitdaging. De volgende dag zetten ze door. Inmiddels telt Team Sukerbiet vijftig leden en haalde het in die jaren meer dan zeven ton op.",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/dalfsen/bij-deze-nieuwjaarsduik-staat-de-trailer-er-niet-voor-niets-zo-is-harry-er-toch-nog-bij~af595791/",
-     "bron": "de Stentor",
-     "tijd": "19:00",
-     "sorteer": "2027-01-01T18:00:26+00:00"
-    },
-    {
-     "titel": "Jackpot gewonnen? Deze 7 miljoenenwoningen in Zwolle kun je dan kopen",
-     "context": "Ben jij de geluksvogel van de jackpot van de (oudejaars)loterij? Gefeliciteerd, we zochten alvast zeven nieuwe miljoenenwoningen voor je uit in Zwolle. Spoiler: 2 woningen stonden een jaar geleden ook te koop.",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/zwolle/jackpot-gewonnen-deze-7-miljoenenwoningen-in-zwolle-kun-je-dan-kopen~a9e443b6/",
-     "bron": "de Stentor",
-     "tijd": "14:30",
-     "sorteer": "2027-01-01T13:30:16+00:00"
-    },
-    {
-     "titel": "Effect van vuurwerkverbod zichtbaar op spoedeisende hulp, toch liggen er nog kinderen met zware verwondingen",
-     "context": "Ziekenhuizen in deze regio beleefden over het algemeen een drukke jaarwisseling met vuurwerkslachtoffers. Toch is het eerste beeld positief: ze zien minder vuurwerkslachtoffers op de eerste hulp dan in voorgaande jaren.",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/binnenland/effect-van-vuurwerkverbod-zichtbaar-op-spoedeisende-hulp-toch-liggen-er-nog-kinderen-met-zware-verwondingen~a10f02a7/",
-     "bron": "de Stentor",
-     "tijd": "10:58",
-     "sorteer": "2027-01-01T09:58:00+00:00"
-    },
-    {
-     "titel": "Schaatsen of niet? Dit is het weerbericht voor januari",
-     "context": "De kerstman is vertrokken, de oliebollen zijn op en het vuurwerk is gedoofd. Met andere woorden: het nieuwe jaar is begonnen! Wat heeft het weer voor Zwolle in petto deze maand? Donny de Koning, meteoroloog bij Weeronline, blikt vooruit.",
-     "rubrieken": [],
-     "link": "https://www.destentor.nl/zwolle/weerbericht-januari-2027-zwolle~abd911de/",
-     "bron": "de Stentor",
-     "tijd": "10:00",
-     "sorteer": "2027-01-01T09:00:00+00:00"
+     "titel": "Zwolle Ontrafeld #11: Romeinse god waakt over de Luttekestraat",
+     "context": "Welke verborgen geschiedenis schuilt er achter al die opvallende straatnamen, gevels en plekken in Zwolle? Omdat straatstenen niet kunnen praten, ging de redactie van 1Zwolle ... Lees meer",
+     "rubrieken": [
+      "Algemeen",
+      "Cultuur",
+      "Luttekestraat",
+      "Zwolle",
+      "Zwolle Ontrafeld"
+     ],
+     "link": "https://1zwolle.nl/nieuws/221670/zwolle-ontrafeld-11-romeinse-god-waakt-over-de-luttekestraat.html",
+     "bron": "Weblog Zwolle",
+     "tijd": "11:11",
+     "sorteer": "2027-01-02T10:11:00+00:00"
     },
     {
      "titel": "Auto raakt van de weg bij verboden inhaalactie",
@@ -778,27 +784,13 @@
      "sorteer": "2027-01-01T12:21:32+00:00"
     },
     {
-     "titel": "Lever je kerstboom in en maak kans op een cadeaubon",
-     "context": "Wat doe je met je kerstboom na de feestdagen? Inwoners van de gemeente Kampen kunnen hun boom op woensdag 6 januari 2027 inleveren tijdens de ... Lees meer",
-     "rubrieken": [
-      "Algemeen",
-      "Inzamellocaties",
-      "Kampen",
-      "Kerstbomenactie"
-     ],
-     "link": "https://1zwolle.nl/nieuws/221664/lever-je-kerstboom-in-en-maak-kans-op-een-cadeaubon.html",
-     "bron": "Weblog Zwolle",
-     "tijd": "09:03",
-     "sorteer": "2027-01-01T08:03:00+00:00"
-    },
-    {
-     "titel": "Burgemeester Poepjes tevreden over vuurwerkevenementen: 'Extreem rustig'",
-     "context": "De twee vuurwerkevenementen waarvoor burgemeester Sietske Poepjes van Olst-Wijhe een ontheffing verleende, zijn rustig verlopen. Het was zelfs 'extreem rustig', vertelt de burgemeester. Ze kijkt tevreden terug op de jaarwisseling.",
+     "titel": "Iraanse gemeenschap in Twente leeft tussen 'hoop en vrees' na nieuwe aanvallen",
+     "context": "Door nieuwe aanvallen van de VS op Iran is de oorlog tussen de twee landen weer hervat. Dat zorgt voor gemengde gevoelens bij de Iraanse gemeenschap in Twente. Zo ook bij de Enschedese Zohre Sharifi, afkomstig uit Iran, zij zegt tussen 'hoop en vrees' te leven.",
      "rubrieken": [],
-     "link": "https://www.oost.nl/nieuws/3736676/burgemeester-poepjes-tevreden-over-vuurwerkevenementen-extreem-rustig",
+     "link": "https://www.oost.nl/nieuws/3736768/iraanse-gemeenschap-in-twente-leeft-tussen-hoop-en-vrees-na-nieuwe-aanvallen",
      "bron": "RTV Oost",
-     "tijd": "20:04",
-     "sorteer": "2027-01-01T19:04:16+00:00"
+     "tijd": "12:06",
+     "sorteer": "2027-01-02T11:06:06+00:00"
     }
    ]
   },
@@ -822,7 +814,7 @@
    "emoji": "⚽",
    "items": [],
    "voetbal": {
-    "bijgewerkt": "07:00",
+    "bijgewerkt": "12:30",
     "uitslagen": [],
     "stand": [
      {
@@ -987,14 +979,6 @@
      "sorteer": "2027-01-02T05:45:00+00:00"
     },
     {
-     "titel": "Meer biodiversiteit in agrarisch landschap dankzij houtige landschapselementen",
-     "toelichting": "Met de wintermaanden is het weer de tijd van het jaar voor beheer van houtige landschapselementen. Deze zijn onmisbaar voor de biodiversiteit in het agrarisch landschap. Ze zorgen voor een leefwereld én voedsel voor voge",
-     "bron": "Nature Today",
-     "tijd": "12:00",
-     "link": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36236",
-     "sorteer": "2027-01-01T11:00:00+00:00"
-    },
-    {
      "titel": "Mos: hoe een kleine plant een grote rol kan spelen in de stad",
      "toelichting": "Dat het aanbrengen van planten in een stad goed is voor de gezondheid, weten we al langer. Zo kan het in een versteende stad een stuk warmer zijn dan in landelijk gebied. Maar waar tot nog toe vooral werd gekeken naar de",
      "bron": "Nature Today",
@@ -1024,22 +1008,22 @@
    "emoji": "🌤️",
    "items": [],
    "weer": {
-    "nu": 2.0,
-    "gevoel": -0.3,
-    "wind": "WNW 2",
+    "nu": 2.7,
+    "gevoel": -0.1,
+    "wind": "WZW 2",
     "station": "Heino",
-    "bericht": "Wolken en de zon wisselen elkaar vandaag af en er vallen af en toe buien. Tijdens buien is er door de koude bovenlucht kans op winterse neerslag en op onweer. Tussen de buien door wordt het 4 tot 7 graden, gedurende buien is het kouder.Vanochtend wisselen wolken en de zon elkaar af en vallen een paar buien, mogelijk met korrelhagel, natte sneeuw en een klap onweer.",
-    "vandaag": "Wolken en de zon wisselen elkaar vandaag af en er vallen af en toe buien. Vanochtend wisselen wolken en de zon elkaar af en vallen een paar buien, mogelijk met korrelhagel, natte sneeuw en een klap onweer.",
-    "temperatuur": "Tussen de buien door wordt het 4 tot 7 graden, gedurende buien is het kouder.",
+    "bericht": "Wolken en de zon wisselen elkaar vanmiddag af en er vallen af en toe buien. Tijdens de buien valt er regen, en plaatselijk korte tijd (natte) sneeuw, korrelhagel en een klein beetje onweer. Tijdens droge momenten wordt het 4 tot 7 graden, tijdens de buien is het kouder.Vanmiddag wisselen natte en droge momenten elkaar af, waarbij het net iets vaker droog is.",
+    "vandaag": "Wolken en de zon wisselen elkaar vanmiddag af en er vallen af en toe buien. Vanmiddag wisselen natte en droge momenten elkaar af, waarbij het net iets vaker droog is.",
+    "temperatuur": "Tijdens droge momenten wordt het 4 tot 7 graden, tijdens de buien is het kouder.",
     "zwolle": {
-     "zin": "Voor Zwolle zelf: lichte motregen, 2 tot 5 graden, 78% kans op neerslag, ruim 4 uur zon, wind uit het westen, kracht 3.",
+     "zin": "Voor Zwolle zelf: lichte motregen, 2 tot 5 graden, 85% kans op neerslag, ruim 4 uur zon, wind uit het westen, kracht 3.",
      "max": 5,
      "min": 2,
-     "regenkans": 78,
+     "regenkans": 85,
      "omschrijving": "lichte motregen"
     },
     "vooruit": "Af en toe zon, enkele (winterse) buien en in de nacht en ochtend landinwaarts lichte vorst en op maandag en dinsdag mogelijk mist. Dinsdag af en toe regen en in het oosten nog kans op natte sneeuw. Vanaf woensdag hogere temperaturen en wisselvallig met perioden met regen en later weer buien. Langs de kust vrij veel wind.",
-    "omslag": "Nachtvorst in aantocht: maandag tot -1 graden.",
+    "omslag": "Nachtvorst in aantocht: morgen tot 0 graden.",
     "min": "1",
     "max": "6",
     "regenkans": 100,
@@ -1047,7 +1031,7 @@
     "omschrijving": "Afwisselend bewolkt met (mogelijk) wat lichte regen",
     "morgen": {
      "omschrijving": "Afwisselend bewolkt met (mogelijk) wat lichte regen",
-     "min": "1",
+     "min": "0",
      "max": "6",
      "regenkans": 90
     }
@@ -1055,10 +1039,10 @@
   }
  ],
  "status": {
-  "ronde": "Ochtendbriefing",
-  "opgehaald": "07:00",
-  "blokken": 7,
-  "berichten": 31,
+  "ronde": "Middagbriefing",
+  "opgehaald": "12:30",
+  "blokken": 8,
+  "berichten": 29,
   "problemen": []
  }
 }
